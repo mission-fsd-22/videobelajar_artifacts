@@ -1,6 +1,6 @@
 # M3 — Bukti Playwright dan review visual
 
-**Status:** `planned`. **Trace:** `SC-01`–`SC-04`, `OUT-01`, `DEL-01` → M3 → `WP-05`/`WP-06` → bukti review dan keputusan akhir. Tanpa M3, website mungkin berjalan tetapi penerimaan yang disepakati belum terbukti.
+**Status:** `achieved` on code commit `df2905abcef5330f420ec4f64e680a9cee997923`; [closure decision](../../../checkpoints/M3-CLOSURE-001.md). **Trace:** `SC-01`–`SC-04`, `OUT-01`, `DEL-01` → M3 → `WP-05`/`WP-06` → bukti review dan keputusan akhir.
 
 **Entry:** hasil `WP-01`–`WP-04` serta `WP-07`/`WP-08` dapat dibuka pada satu origin; D-02 sudah menetapkan reset state; runtime Playwright/Node dan browser pemeriksaan tersedia. Perbedaan versi aktual terhadap Stack v2 dicatat sebelum menafsirkan hasil.
 
