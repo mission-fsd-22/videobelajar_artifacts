@@ -1,6 +1,6 @@
 # Context Index
 
-Project Context aktif mencakup prototipe UI Figma videobelajar dengan interaksi klik.
+Project Context aktif mencakup prototipe UI Figma videobelajar dengan interaksi klik dan Beranda untuk Public serta Logged in.
 
 | Context | Dokumen aktif | Supporting | Navigasi | Format | Status | Source code commit |
 | --- | --- | --- | --- | --- | --- | --- |
