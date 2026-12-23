@@ -23,7 +23,7 @@ Resolution: Project v4, Stack v2, and IC-v1 were aligned and committed in artifa
 | --- | --- | --- | --- |
 | `WP-01` / [M1-WP01](../../M1-WP/M1-WP01.md) | Public Beranda shell; `approved` | None | 1, parallel-safe with `M1-WP02` |
 | `WP-02` / [M1-WP02](../../M1-WP/M1-WP02.md) | Login/Register pages; `approved` | None | 1, parallel-safe with `M1-WP01` |
-| `WP-07` / [M1-WP07](../../M1-WP/M1-WP07.md) | JSON-driven tabs/cards; `awaiting_review` | `M1-WP01` | 2 |
+| `WP-07` / [M1-WP07](../../M1-WP/M1-WP07.md) | JSON-driven tabs/cards; `approved` | `M1-WP01` | 2 |
 | `WP-08` / [M1-WP08](../../M1-WP/M1-WP08.md) | Category filter; `planned` | `M1-WP01`, `M1-WP07` | 3 |
 
 The frozen handoff is `H-M1-01` Beranda container → `H-M1-07` JSON-rendered categories/cards → `H-M1-08` filter result → M3 verification. `H-M1-02` provides Login/Register form and route contracts to M2. `M1-WP02` closes actual route reachability from `M1-WP01` after both pages exist; each ticket proves its own active page. The graph is bounded by the selected M1 work packages, not an implementation claim.
@@ -36,4 +36,4 @@ The frozen handoff is `H-M1-01` Beranda container → `H-M1-07` JSON-rendered ca
 - `M1-WP08`: active filter, use path `tab selection -> compare categories[].id/courses[].kategori -> visible cards and selected state`; predecessor `H-M1-07`.
 - `RD-M1-01` `reuse-existing`: `data/course-catalog.json` is the single existing master for both `M1-WP07` and `M1-WP08`; no second category list. `RD-M1-02` `keep-local`: Beranda course cards and account forms have different information and lifecycle; share established visual tokens/assets only, no generic card/form abstraction.
 - Security readiness: `SR-M1-01` browser input/output and JSON boundary in `M1-WP07`; `SR-M1-02` demo-account boundary in `M1-WP02`; `SR-M1-03` category state integrity in `M1-WP08`. UI readiness binds each ticket to [visual rules](../../../contexts/implementation/visual-rules.md), with scoped fresh captures at its code revision. Full cross-page Figma comparison remains M3.
-- `M1-WP07` is awaiting CK review of [GO checkpoint 001](../../../checkpoints/M1-WP07-GO-001.md). `M1-WP02` is approved by [CK verification 002](../../../feedback/M1-WP02-CK-002-9fe0ff2.md). After `M1-WP07` is approved, `M1-WP08` becomes eligible. Each predecessor handoff must be present in the committed implementation and checkpoint before dependent GO begins.
+- `M1-WP07` is approved by [CK verification 002](../../../feedback/M1-WP07-CK-002-3d2b55d.md). `M1-WP02` is approved by [CK verification 002](../../../feedback/M1-WP02-CK-002-9fe0ff2.md). `M1-WP08` is eligible for GO. Each predecessor handoff must be present in the committed implementation and checkpoint before dependent GO begins.
