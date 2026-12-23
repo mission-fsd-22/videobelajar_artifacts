@@ -3,11 +3,11 @@
 | Metadata | Nilai |
 | --- | --- |
 | Context ID / revisi | `IC-v1` |
-| Format / status | `implementation-context-creation@v1` / `needs-review` karena Project v3 dan Stack v1 belum memuat keputusan JSON/filter terbaru |
+| Format / status | `implementation-context-creation@v1` / `ready` untuk perencanaan M1; kebijakan data demo M2 masih terbuka |
 | Project state | `greenfield` |
-| Ticket-generation readiness | `not-ready` untuk M1 sampai Project/Stack disegarkan; M2 menunggu D-02 dan hasil M1; M3 menunggu implementasi |
-| Code repository / commit | `https://github.com/mission-fsd-22/videobelajar.git` / `fd0b0f9630c267b9abf80c7fdfbdc6cebdf87842` |
-| Sumber | [Project Context v3](../project/project-v3.md), [supporting v3](../project/supporting-project-v3.md), [Stack Context v1](../stack/stack-v1.md), [supporting v1](../stack/supporting-stack-v1.md) |
+| Ticket-generation readiness | `ready` untuk M1; M2 menunggu D-02 dan hasil M1; M3 menunggu implementasi |
+| Code repository / commit | `https://github.com/mission-fsd-22/videobelajar.git` / `3b7bd3cb6b5b4f96fb222436a3ccaa3b21b122d7` |
+| Sumber | [Project Context v4](../project/project-v4.md), [supporting v4](../project/supporting-project-v4.md), [Stack Context v2](../stack/stack-v2.md), [supporting v2](../stack/supporting-stack-v2.md) |
 
 ## Read first
 
@@ -16,7 +16,7 @@ Untuk pekerjaan pertama, baca [M1](milestones/M1-public-pages.md), [aturan visua
 ## Current execution
 
 - Milestone berikutnya: **M1 — Beranda Public, course card JSON/filter, dan halaman akses akun responsif**. Paket `WP-01`, `WP-02` paralel; `WP-07` mengikuti `WP-01`, lalu `WP-08` mengikuti keduanya.
-- Blocking source alignment untuk tiket M1: instruksi pengguna terbaru tentang JSON/filter belum masuk Project/Stack Context. Bukti pendahulu: Project v3, Stack v1, inventaris aset, requirement pada source commit di atas, dan instruksi pengguna terbaru.
+- Penyelarasan sumber M1 telah dicatat pada Project v4 dan Stack v2, termasuk JSON/filter, acuan visual, dan Jenis Kelamin. Source commit di atas memuat fixture dan enam screenshot acuan.
 - M2 memerlukan hasil `WP-01`/`WP-02` dan keputusan D-02 mengenai umur/reset data contoh sebelum `WP-03` dijadikan tiket. M3 memerlukan alur M2 yang sudah dapat dijalankan.
 
 ## Milestone registry
@@ -35,9 +35,9 @@ Untuk pekerjaan pertama, baca [M1](milestones/M1-public-pages.md), [aturan visua
 | D-02 | proposed | [Arsitektur](architecture.md#d-02-umur-dan-reset-data-contoh) | M2–M3; `WP-03`–`WP-05` |
 | D-03 | confirmed | [Arsitektur](architecture.md#d-03-batas-simulasi-akun) | M2–M3; `WP-03`–`WP-05` |
 | D-04 | confirmed | [Arsitektur](architecture.md#d-04-bukti-review) | M3; `WP-05`, `WP-06` |
-| D-05 | confirmed | [Arsitektur](architecture.md#d-05-fixture-course-dan-filter-kategori) | M1/M3; `WP-01`, `WP-07`, `WP-08`, `WP-05`; source refresh pending |
+| D-05 | confirmed | [Arsitektur](architecture.md#d-05-fixture-course-dan-filter-kategori) | M1/M3; `WP-01`, `WP-07`, `WP-08`, `WP-05`; selaras dengan Project v4/Stack v2 |
 | D-06 | confirmed | [Aturan visual](visual-rules.md) dan [Arsitektur](architecture.md#d-06-acuan-visual-figma) | M1/M3; `WP-01`, `WP-02`, `WP-05`, `WP-06`; enam screenshot tersedia |
-| D-07 | confirmed | [Arsitektur](architecture.md#d-07-jenis-kelamin-pada-register) | M1/M2/M3; `WP-02`, `WP-03`, `WP-05`, `WP-06`; Project/Stack refresh pending |
+| D-07 | confirmed | [Arsitektur](architecture.md#d-07-jenis-kelamin-pada-register) | M1/M2/M3; `WP-02`, `WP-03`, `WP-05`, `WP-06`; selaras dengan Project v4/Stack v2 |
 
 ## Change routing
 

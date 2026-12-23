@@ -2,9 +2,9 @@
 
 **Status:** `planned`. **Trace:** `SC-01`–`SC-04`, `OUT-01`, `DEL-01` → M3 → `WP-05`/`WP-06` → bukti review dan keputusan akhir. Tanpa M3, website mungkin berjalan tetapi penerimaan yang disepakati belum terbukti.
 
-**Entry:** hasil `WP-01`–`WP-04` serta `WP-07`/`WP-08` dapat dibuka pada satu origin; D-02 sudah menetapkan reset state; runtime Playwright/Node dan browser pemeriksaan tersedia. Perbedaan versi aktual terhadap Stack v1 dicatat sebelum menafsirkan hasil.
+**Entry:** hasil `WP-01`–`WP-04` serta `WP-07`/`WP-08` dapat dibuka pada satu origin; D-02 sudah menetapkan reset state; runtime Playwright/Node dan browser pemeriksaan tersedia. Perbedaan versi aktual terhadap Stack v2 dicatat sebelum menafsirkan hasil.
 
-**Outcome:** alur dan tampilan desktop/mobile diperiksa dengan Playwright; screenshot dibandingkan dengan enam screenshot acuan pengguna menurut [aturan visual](../visual-rules.md) untuk struktur, aset, tipografi, warna, spacing, komposisi, dan keterbacaan. Kekurangan dalam cakupan diperbaiki dan diuji ulang. Perbedaan kecil hanya dapat diterima sesuai keputusan pemilik kebutuhan yang tercantum pada Project v3.
+**Outcome:** alur dan tampilan desktop/mobile diperiksa dengan Playwright; screenshot dibandingkan dengan enam screenshot acuan pengguna menurut [aturan visual](../visual-rules.md) untuk struktur, aset, tipografi, warna, spacing, komposisi, dan keterbacaan. Kekurangan dalam cakupan diperbaiki dan diuji ulang. Perbedaan kecil hanya dapat diterima sesuai keputusan pemilik kebutuhan yang tercantum pada Project v4.
 
 **Batas/urutan:** `WP-05` membuat bukti yang dapat diulang; `WP-06` menggunakannya untuk perbaikan dan review. Pengujian alur dapat disiapkan ketika M2 berlangsung, tetapi bukti akhir harus berasal dari implementasi yang diperiksa. Kontrol deferred tidak menjadi syarat perilaku. Penilaian visual tetap memerlukan pemeriksaan manusia.
 

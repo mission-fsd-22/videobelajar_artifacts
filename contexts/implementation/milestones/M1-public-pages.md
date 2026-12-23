@@ -2,11 +2,11 @@
 
 **Status:** `planned`. **Trace:** `OUT-01`, `DEL-01`, `REQ-01`–`REQ-07`, `REQ-11`, `SC-02` dan instruksi pengguna terbaru tentang fixture JSON/filter kategori → M1 → `WP-01`/`WP-02`/`WP-07`/`WP-08` → pemeriksaan tampilan, navigasi, dan filter. Tanpa M1, pengguna belum dapat melihat website, mencapai form akun, atau menelusuri course berdasarkan kategori.
 
-**Entry:** Project v3 dan Stack v1 aktif; aset lokal tersedia; source commit dicatat di [index](../index.md). Tidak ada code atau data live untuk dipertahankan. `WP-01` dan `WP-02` dapat berjalan paralel karena hanya bertemu pada tautan navigasi yang ditetapkan Project Context. Tentukan target tautan secara konsisten saat integrasi.
+**Entry:** Project v4 dan Stack v2 aktif; aset lokal tersedia; source commit dicatat di [index](../index.md). Tidak ada code atau data live untuk dipertahankan. `WP-01` dan `WP-02` dapat berjalan paralel karena hanya bertemu pada tautan navigasi yang ditetapkan Project Context. Tentukan target tautan secara konsisten saat integrasi.
 
 **Outcome:** Beranda Public serta halaman Login/Register terbuka di desktop/mobile dengan komponen dan aset wajib, mengikuti [aturan visual Figma](../visual-rules.md). Satu fixture `data/course-catalog.json` pada repo kode menjadi master kategori sekaligus sumber course card. Tab dihasilkan dari `categories`; setiap card dihasilkan dari `courses` dan field `kategori` merujuk `categories.id`. Klik tab kategori menampilkan card yang cocok dan menyembunyikan yang lain; “Semua Kelas” menampilkan seluruh card menurut urutan desktop/mobile yang terlihat pada screenshot. Header Beranda Public menampilkan Login/Register menggantikan avatar desktop; pada mobile ikon menu membuka dua pilihan itu. Login/Register saling terhubung. Form belum menyimpan atau mencocokkan data di milestone ini. Perilaku dropdown hover tetap ditunda.
 
-**Penelitian/keputusan:** periksa kecocokan aset melalui `assets/asset-inventory.md` pada repo kode dan baca nilai layer/CSS snippet Figma saat akses tersedia. Nilai CSS yang belum diperiksa tidak diklaim berasal dari Figma. Tidak ada keputusan stack baru. Viewport mengikuti ukuran frame sumber yang sudah dibuktikan; breakpoint di antaranya ditetapkan agar konten tetap terbaca. Bila frame dan Project v3 bertentangan pada field atau perilaku, catat konflik tanpa menambah scope diam-diam.
+**Penelitian/keputusan:** periksa kecocokan aset melalui `assets/asset-inventory.md` pada repo kode dan baca nilai layer/CSS snippet Figma saat akses tersedia. Nilai CSS yang belum diperiksa tidak diklaim berasal dari Figma. Tidak ada keputusan stack baru. Viewport mengikuti ukuran frame sumber yang sudah dibuktikan; breakpoint di antaranya ditetapkan agar konten tetap terbaca. Bila frame dan Project v4 bertentangan pada field atau perilaku, catat konflik tanpa menambah scope diam-diam.
 
 **Gerbang dan handoff:** buka ketiga halaman dari satu origin, periksa komponen wajib, pasangan aset Figma, keterbacaan desktop/mobile, tombol Public pada desktop, akses Login/Register melalui menu mobile, dan hasil filter setiap tab. Pastikan card berasal dari JSON, “Semua Kelas” memulihkan seluruh daftar dalam urutan masing-masing viewport, dan kegagalan memuat JSON tidak menampilkan daftar menyesatkan. Enam screenshot acuan sudah tersedia; komparasi penuh tetap menjadi gerbang M3. Jika gagal, perbaiki paket terkait sebelum M2 bergantung pada antarmukanya. Handoff: DOM/form, navigasi, slot header untuk `WP-03`/`WP-04`, serta koleksi card/filter untuk `WP-05`. Risiko utama adalah kategori JSON tidak cocok dengan label tab, aset salah, konten terpotong, atau tautan tidak konsisten; perubahan mudah dibalik sebelum state akun ditambahkan.
 
@@ -17,11 +17,11 @@
 - **Trace/outcome:** `OUT-01`, `DEL-01`, `REQ-03`–`REQ-07`, `REQ-11`, `SC-02` → M1 → `WP-01` → screenshot/inspeksi Beranda Public dan navigasi header.
 - **Scope:** header berlogo dengan Login/Register menggantikan avatar pada desktop Public, ikon menu mobile dengan pilihan Login/Register, hero, wadah tab dan card course, newsletter form yang tampil, footer, aset lokal, layout desktop/mobile, dan navigasi header. Label tab serta isi card berasal dari `WP-07`; filter dari `WP-08`.
 - **Exclusions:** Login state, dropdown kategori saat hover, pemilihan kartu, submit newsletter, aksi avatar, backend.
-- **Dependencies:** tidak ada hard dependency; `WP-02` parallel-safe. Antarmuka target halaman disepakati dari Project v3.
+- **Dependencies:** tidak ada hard dependency; `WP-02` parallel-safe. Antarmuka target halaman disepakati dari Project v4.
 - **Interfaces:** menciptakan tautan Beranda→Login/Register, wadah card/tab yang dikonsumsi `WP-07`/`WP-08`, dan slot header Public/Logged in yang dikonsumsi `WP-04`; memuat aset lokal. Tidak ada perilaku/data/runtime sebelumnya yang harus dipertahankan (`greenfield`).
 - **Fixture/replacement:** not applicable.
 - **Evidence/handoff:** Beranda Public pada dua ukuran layar menunjukkan struktur, komposisi, dan pasangan aset sesuai [aturan visual](../visual-rules.md) tanpa pemotongan yang menghalangi; tombol desktop dan menu mobile mencapai halaman tujuan. Handoff wadah card/tab untuk `WP-07`/`WP-08`, slot header dan navigasi untuk `WP-04`, tampilan untuk `WP-05`.
-- **Trigger:** bila komponen Figma berbeda dari Project v3, catat konflik sebelum mengubah cakupan.
+- **Trigger:** bila komponen Figma berbeda dari Project v4, catat konflik sebelum mengubah cakupan.
 
 ### WP-02 — Login dan Register responsif dengan navigasi
 

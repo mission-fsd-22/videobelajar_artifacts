@@ -2,7 +2,7 @@
 
 ## Traceability
 
-Kode outcome mengikuti [supporting Stack v1](../stack/supporting-stack-v1.md#source-to-case-coverage-ledger) yang memetakan Project v3: `OUT-01` pengalaman website, `DEL-01` tiga halaman HTML/CSS, `REQ-01`–`REQ-11` komponen dan perilaku, `SC-01`–`SC-04` penerimaan. ID ini adalah alat penelusuran, bukan requirement baru.
+Kode outcome mengikuti [supporting Stack v2](../stack/supporting-stack-v2.md#source-to-case-coverage-ledger) yang memetakan Project v4: `OUT-01` pengalaman website, `DEL-01` tiga halaman HTML/CSS, `REQ-01`–`REQ-11` komponen dan perilaku, `SC-01`–`SC-04` penerimaan. ID ini adalah alat penelusuran, bukan requirement baru.
 
 | Outcome proyek | Milestone | Paket | Bukti akhir |
 | --- | --- | --- | --- |
