@@ -1,6 +1,6 @@
 # Context Index
 
-Project Context aktif mencakup website HTML/CSS responsif videobelajar dengan interaksi klik dan Beranda untuk Public serta Logged in. Figma menjadi referensi desain dan aset.
+Project Context aktif mencakup website HTML/CSS responsif videobelajar dengan validasi form, navigasi, dan Beranda untuk Public serta Logged in. Tampilan diperiksa secara visual terhadap template Figma.
 
 | Context | Dokumen aktif | Supporting | Navigasi | Format | Status | Source code commit |
 | --- | --- | --- | --- | --- | --- | --- |

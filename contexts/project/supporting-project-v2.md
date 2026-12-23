@@ -16,6 +16,7 @@ Pasangan dokumen: [Project Context v2](project-v2.md)
 - Klarifikasi pengguna: tombol dan navigasi antarhalaman harus dapat diklik; istilah peran yang dipakai adalah **Public** dan **Logged in**. **Claim state:** `user-intent`.
 - Klarifikasi pengguna berikutnya: Beranda tersedia untuk Public dan Logged in; header Public menampilkan tombol Login dan Register sebagai transisi, sedangkan header Logged in menampilkan avatar box. **Claim state:** `user-intent`.
 - Instruksi pengguna terbaru: objective proyek adalah membuat HTML/CSS, bukan membuat Figma. Instruksi ini mengganti keputusan deliverable prototipe Figma pada v1. **Claim state:** `user-intent`.
+- Klarifikasi pengguna pada review ini: form cukup divalidasi, tombol mengarah ke halaman yang akan ditentukan, dan tidak ada data yang disimpan pada tahap ini. Tampilan akan diperiksa secara visual terhadap template Figma; Playwright dapat digunakan nanti. **Claim state:** `user-intent`.
 - `C:\Workspace\videobelajar\docs\requirement\slide-2-4-mission-card-3.md`: misi tiga halaman responsif dan komponen wajibnya. **Claim state:** `documented`.
 - `C:\Workspace\videobelajar\docs\requirement\figma-requirements.md`: hasil pemeriksaan contoh desain Figma, termasuk frame desktop/mobile, detail visual, dan keterbatasan interaksi yang diamati. **Claim state:** `documented`; desain menjadi referensi implementasi.
 - `C:\Workspace\videobelajar\assets\asset-inventory.md`: inventaris aset lokal dari Figma untuk ketiga halaman. **Claim state:** `documented`.
@@ -32,6 +33,9 @@ Pasangan dokumen: [Project Context v2](project-v2.md)
 | Tombol dan navigasi antarhalaman harus dapat diklik. | Klarifikasi pengguna | Deliverable dan pemeriksaan website mencakup respons klik serta perpindahan Login, Register, dan Beranda. |
 | Gunakan peran Public dan Logged in untuk pengguna prototipe. | Klarifikasi pengguna | Aktor pada visi, alur, domain, dan acceptance dibedakan menurut keadaan akses. |
 | Beranda dapat dilihat oleh Public dan Logged in, dengan header sesuai kondisi peran. | Klarifikasi pengguna berikutnya | Beranda memiliki dua keadaan; tombol Login dan Register pada keadaan Public membuka halaman masing-masing, sementara avatar box tampil pada keadaan Logged in. |
+| Form hanya memerlukan validasi dan navigasi; data belum disimpan. | Klarifikasi pengguna pada review ini | Alur form tidak memerlukan penyimpanan atau pengiriman data. Halaman tujuan setelah tombol ditekan masih perlu ditentukan. |
+| Tujuan setelah Login/Register belum ditentukan. | Klarifikasi pengguna pada review ini | Pernyataan sebelumnya tentang transisi langsung ke Beranda Logged in tidak lagi dipakai sebagai tujuan tombol yang sudah disetujui; keberadaan Beranda Logged in tetap berlaku. |
+| Hasil website diperiksa secara visual terhadap template Figma; Playwright dapat dipakai nanti. | Klarifikasi pengguna pada review ini | Perbandingan visual desktop/mobile menjadi bukti review; penggunaan Playwright adalah opsi alat pemeriksaan, bukan syarat implementasi. |
 
 ## Hasil pemeriksaan dan penalaran
 
@@ -42,6 +46,8 @@ Pasangan dokumen: [Project Context v2](project-v2.md)
 | Apa batas tahap ini? | Pengguna terbaru mengubah objective menjadi HTML/CSS; slide meminta website tiga halaman responsif. | Hasil yang ditinjau adalah halaman browser, bukan file Figma. Integrasi backend belum ditetapkan. |
 | Apakah navigasi antar halaman harus dihubungkan dalam website? | Klarifikasi pengguna menetapkan navigasi dan tombol dapat diklik, meskipun contoh Figma yang dilaporkan belum menghubungkannya. | Kebutuhan interaksi browser tetap berlaku. |
 | Bagaimana peran Public dan Logged in ditampilkan? | Klarifikasi pengguna menetapkan Beranda untuk kedua peran dan kondisi header masing-masing. | Beranda Public menjadi titik awal peninjauan; Beranda Logged in memperlihatkan avatar box. |
+| Sejauh mana form harus berfungsi? | Klarifikasi pengguna membatasi tahap ini pada validasi dan navigasi tanpa penyimpanan data. | Batas backend terjawab; tujuan tiap tombol belum diputuskan. |
+| Bagaimana tampilan diperiksa? | Klarifikasi pengguna menetapkan perbandingan visual dengan template Figma dan menyebut Playwright sebagai alat yang dapat dipakai nanti. | Bukti visual desktop/mobile masuk dasar review; toleransi perbedaan dan keputusan penutupan review belum ditetapkan. |
 
 ## Trace kebutuhan dan hasil
 
@@ -56,7 +62,8 @@ Pasangan dokumen: [Project Context v2](project-v2.md)
 | REQ-05 | Tombol dan navigasi antarhalaman dapat diklik — [Mengakses akun](project-v2.md#mengakses-akun), [Success and Acceptance](project-v2.md#success-and-acceptance) | DEL-01 | Klarifikasi pengguna; `user-intent` |
 | REQ-06 | Beranda tersedia untuk Public dan Logged in; header Public menyediakan tombol Login dan Register, header Logged in menampilkan avatar box — [Menjelajahi Beranda dan video course](project-v2.md#menjelajahi-beranda-dan-video-course) | DEL-01 | Klarifikasi pengguna berikutnya; `user-intent` |
 | REQ-07 | Aset template Figma yang tersedia dipakai pada website — [Context](project-v2.md#context), [Success and Acceptance](project-v2.md#success-and-acceptance) | DEL-01 | `figma-requirements.md` dan inventaris aset; `documented` |
-| SC-01 | Peninjau dapat memeriksa komponen wajib pada ketiga halaman di kedua ukuran browser — [Success and Acceptance](project-v2.md#success-and-acceptance) | OUT-01, REQ-01–REQ-04 | Turunan langsung dari misi; `inferred`, perlu konfirmasi sebagai dasar acceptance |
+| REQ-08 | Form divalidasi di browser, tombol mengarah ke halaman tujuan, dan data tidak disimpan — [Context](project-v2.md#context), [Mengakses akun](project-v2.md#mengakses-akun), [Berlangganan newsletter](project-v2.md#berlangganan-newsletter) | DEL-01 | Klarifikasi review pengguna; `user-intent` |
+| SC-01 | Peninjau dapat memeriksa komponen wajib pada ketiga halaman di kedua ukuran browser dan membandingkan tampilan dengan template Figma — [Success and Acceptance](project-v2.md#success-and-acceptance) | OUT-01, REQ-01–REQ-04 | Misi dan klarifikasi review pengguna; `documented` + `user-intent` |
 | SC-02 | Peninjau dapat mengklik navigasi dan mengamati respons tombol di browser — [Success and Acceptance](project-v2.md#success-and-acceptance) | OUT-01, REQ-05 | Klarifikasi pengguna; `user-intent` |
 | SC-03 | Peninjau dapat membandingkan header Beranda Public dan Logged in serta membuka Login/Register dari header Public — [Success and Acceptance](project-v2.md#success-and-acceptance) | OUT-01, REQ-06 | Klarifikasi pengguna berikutnya; `user-intent` |
 
@@ -66,16 +73,15 @@ Pasangan dokumen: [Project Context v2](project-v2.md)
 | --- | --- | --- |
 | Context | satisfied | Deliverable HTML/CSS dan peran Figma sebagai referensi jelas. |
 | Stakeholders and Governance | partial | Peran dan akses Beranda jelas; pihak yang memutuskan penerimaan website belum ditetapkan. |
-| Visi Produk | partial; to-confirm | Perjalanan Public dari Beranda melalui Login/Register jelas; hasil khusus tombol lain masih terbuka. |
+| Visi Produk | partial; to-confirm | Perjalanan Public dari Beranda melalui Login/Register jelas; halaman tujuan setelah validasi dan hasil tombol lain masih terbuka. |
 | Definisi Domain | partial | Objek ditampilkan dalam UI; penyimpanan dan hubungan operasional belum ditetapkan untuk tahap ini. |
-| Business Workflows | partial | Klik diwajibkan, tetapi hasil khusus untuk lupa password, Google, course, kategori, newsletter, dan avatar belum ditetapkan. |
-| Success and Acceptance | partial | Dasar pemeriksaan ada; aturan penutupan review dan penanganan temuan belum disepakati. |
+| Business Workflows | partial | Validasi form dan navigasi tanpa penyimpanan telah ditetapkan; tujuan tombol dan hasil khusus untuk lupa password, Google, course, kategori, newsletter, dan avatar belum ditetapkan. |
+| Success and Acceptance | partial | Perbandingan visual terhadap template Figma telah ditetapkan; toleransi perbedaan, aturan penutupan review, dan penanganan temuan belum disepakati. |
 
 ## Konfirmasi yang masih diperlukan
 
-1. **Respons tiap kontrol:** apakah lupa password, Google, kategori, kartu course, newsletter, dan avatar cukup memberi umpan balik lokal di browser, atau ada hasil klik tertentu yang harus diperlihatkan? Klik wajib, tetapi tujuan beberapa kontrol belum bersumber.
-2. **Batas fungsi form:** apakah alur masuk, daftar, dan newsletter cukup berupa simulasi di browser, atau perlu menyimpan serta mengirim data? Permintaan HTML/CSS menetapkan bentuk website, tetapi tidak menetapkan layanan backend.
-3. **Penutupan review:** usulan pemeriksaan adalah membuka halaman pada desktop dan mobile, mencocokkan komponen misi dan aset template, membandingkan kedua kondisi header Beranda, serta mencoba setiap kontrol; kekurangan dalam komponen wajib diperbaiki atau secara eksplisit ditunda. Siapa yang mengambil keputusan akhir atas pengecualian dan apakah aturan ini sesuai?
+1. **Tujuan navigasi dan respons kontrol:** ke halaman mana tombol valid pada Login, Register, dan newsletter mengarah? Untuk lupa password, Google, kategori, kartu course, dan avatar, apakah klik membuka tujuan tertentu atau cukup memberi perubahan yang terlihat di browser? Contoh perubahan lokal adalah pesan, pemilihan kategori aktif, atau pesan validasi; contoh ini belum menjadi keputusan produk.
+2. **Penutupan review:** perbandingan visual desktop/mobile dengan template Figma telah disepakati dan Playwright dapat digunakan. Seberapa dekat tampilan harus mengikuti template, siapa yang menyetujui hasil akhir, dan bagaimana temuan dalam cakupan atau pengecualian ditangani? Kandidat aturan: kekurangan komponen wajib diperbaiki sebelum review ditutup, sedangkan permintaan baru dicatat terpisah.
 
 ## Pemicu peninjauan ulang
 
