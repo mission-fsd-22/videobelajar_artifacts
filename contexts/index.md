@@ -1,6 +1,6 @@
 # Context Index
 
-Project Context aktif mencakup website HTML/CSS responsif videobelajar dengan alur Beranda Public, Register, Login, dan Beranda Logged in. Tab kategori pada Beranda mengikuti frame Figma; dropdown hover serta perilaku lupa password, Google, kartu course, newsletter, dan avatar ditunda. Tampilan diperiksa secara visual terhadap template Figma.
+Project Context aktif mencakup website HTML/CSS responsif videobelajar dengan alur Beranda Public, Register, Login, dan Beranda Logged in. Tab kategori pada Beranda mengikuti frame Figma; dropdown hover serta perilaku lupa password, Google, kartu course, newsletter, dan avatar ditunda. Playwright dipakai untuk pemeriksaan alur dan tangkapan layar desktop/mobile yang dibandingkan dengan Figma.
 
 | Context | Dokumen aktif | Supporting | Navigasi | Format | Status | Source code commit |
 | --- | --- | --- | --- | --- | --- | --- |

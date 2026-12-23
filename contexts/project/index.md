@@ -11,7 +11,7 @@ Dokumen aktif: [Project Context v3](project-v3.md) dan [Supporting Project Conte
 | Objek yang direpresentasikan | [Definisi Domain](project-v3.md#definisi-domain) |
 | Alur dari Beranda Public, pesan sukses Register, sampai Beranda Logged in | [Business Workflows](project-v3.md#business-workflows) |
 | Tab kategori Beranda dan dropdown yang ditunda | [Menjelajahi Beranda dan video course](project-v3.md#menjelajahi-beranda-dan-video-course), [Hasil pemeriksaan](supporting-project-v3.md#hasil-pemeriksaan-dan-penalaran) |
-| Deliverable dan pemeriksaan visual terhadap template Figma | [Success and Acceptance](project-v3.md#success-and-acceptance) |
+| Deliverable dan pemeriksaan Playwright terhadap template Figma | [Success and Acceptance](project-v3.md#success-and-acceptance) |
 | Keputusan dan gap | [Supporting Project Context v3](supporting-project-v3.md#konfirmasi-yang-masih-diperlukan) |
 
 ## Riwayat

@@ -109,4 +109,4 @@ Peninjau dapat memeriksa Beranda dengan header berlogo dan tombol Login/Register
 
 Peninjau juga dapat membuka Login dan Register dari Beranda Public. Setelah Register berhasil, halaman Register tetap terbuka dan menampilkan pesan "Register Berhasil". Peninjau dapat membuka Login dan menggunakan data tadi; Login berhasil mengembalikan pengguna ke Beranda dengan avatar box, sedangkan data yang tidak cocok tidak menghasilkan keadaan Logged in. Perilaku klik kartu course, newsletter, dan avatar tidak menjadi syarat penerimaan tahap ini.
 
-Tampilan desktop dan mobile dibandingkan secara visual dengan template Figma, termasuk penggunaan aset dan susunan komponen. Pemeriksaan dapat dibantu dengan Playwright.
+Pemeriksaan menggunakan Playwright untuk membuka ketiga halaman pada ukuran desktop dan mobile, menjalankan alur navigasi dan form, serta mengambil tangkapan layar. Tangkapan layar dibandingkan secara visual dengan template Figma, termasuk penggunaan aset dan susunan komponen.
