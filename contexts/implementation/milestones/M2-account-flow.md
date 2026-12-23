@@ -1,6 +1,6 @@
 # M2 — Alur akun demo dan Beranda Logged in
 
-**Status:** `planned`. **Trace:** `REQ-06`, `REQ-08`–`REQ-10`, `SC-03` → M2 → `WP-03`/`WP-04` → hasil alur sukses/gagal. Tanpa M2, website hanya memiliki tampilan Public dan form tanpa hasil akun yang diminta.
+**Status:** `achieved` on code commit `9018b69790f0f7d1daace2dd6eabc190381e4394`; [closure decision](../../../checkpoints/M2-CLOSURE-001.md). **Trace:** `REQ-06`, `REQ-08`–`REQ-10`, `SC-03` → M2 → `WP-03`/`WP-04` → hasil alur sukses/gagal. Tanpa M2, website hanya memiliki tampilan Public dan form tanpa hasil akun yang diminta.
 
 **Entry:** `WP-01` menyediakan Beranda/slot header; `WP-02` menyediakan form dan navigasi; [D-02](../architecture.md#d-02-umur-dan-reset-data-contoh) telah dikonfirmasi sebelum tiket state/storage dibuat. Kedua halaman dan Beranda dilayani dari origin HTTP yang sama. Data yang dipakai untuk uji adalah data contoh.
 

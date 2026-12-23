@@ -22,11 +22,11 @@ Tidak ada kebutuhan migrasi, API eksternal, monitoring produksi, atau rollback d
 | Project state dan preservation | complete | Greenfield; tidak ada aplikasi live pada source commit |
 | Stack dan batas sistem | complete | Stack v2; HTTP satu origin, simulasi browser |
 | Arsitektur dan keputusan | complete untuk M2 | D-02 confirmed untuk M2; D-05–D-07 sudah direkonsiliasi |
-| Milestone dan dependensi | complete untuk M1 | M1–M3, `WP-01`–`WP-08`; M1 memakai sumber aktif yang selaras |
+| Milestone dan dependensi | complete untuk M1 dan M2 | M1–M3, `WP-01`–`WP-08`; M2 `WP-03`/`WP-04` approved dan alur tersedia untuk M3 |
 | Data/integrasi/transisi | complete untuk perencanaan M2 | `localStorage` lintas restart browser dan reset browser context terisolasi menurut D-02; tidak ada backend/migrasi |
-| Bukti dan review | partial | Bukti dan keputusan M1 tercatat pada [closure](../../checkpoints/M1-CLOSURE-001.md); review lintas halaman dan penerimaan akhir tetap gerbang M3 |
+| Bukti dan review | partial | Bukti dan keputusan [M1](../../checkpoints/M1-CLOSURE-001.md) dan [M2](../../checkpoints/M2-CLOSURE-001.md) tercatat; review lintas halaman dan penerimaan akhir tetap gerbang M3 |
 
-**Implementation Context status:** M1 `achieved` pada [closure decision](../../checkpoints/M1-CLOSURE-001.md). Project v4 dan Stack v2 tetap menjadi sumber keputusan JSON/filter, acuan visual, dan Jenis Kelamin. **Ticket-generation readiness:** M2 `ready` untuk `WP-03`/`WP-04` setelah D-02 dikonfirmasi; antarmuka M1 tersedia. M3 `not-ready` sampai alur M2 yang akan diuji tersedia dan versi lingkungan pemeriksaan aktual dicatat.
+**Implementation Context status:** M1 dan M2 `achieved` pada [M1 closure](../../checkpoints/M1-CLOSURE-001.md) dan [M2 closure](../../checkpoints/M2-CLOSURE-001.md). Project v4 dan Stack v2 tetap menjadi sumber keputusan JSON/filter, acuan visual, dan Jenis Kelamin. **Ticket-generation readiness:** M3 `ready` untuk `WP-05`/`WP-06`; alur M2 yang akan diuji tersedia dan bukti M2 mencatat origin, browser, serta code commit. Bukti akhir dan penerimaan produk tetap gerbang M3.
 
 ## Approval-needed dan change triggers
 
