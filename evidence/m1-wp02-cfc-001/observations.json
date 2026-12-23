@@ -1,0 +1,60 @@
+{
+  "ticket": "M1-WP02",
+  "clause": "CK-001.a",
+  "codeCommit": "9fe0ff2b83d9455c7465e621b844a688c63d6282",
+  "browser": "ChatGPT in-app browser",
+  "origin": "http://127.0.0.1:8765",
+  "serverCommand": "python -m http.server 8765 --bind 127.0.0.1",
+  "captureMethod": "cua browser viewport.set; tab.playwright.evaluate for read-only DOM geometry; tab.getScreenshot",
+  "desktopLogin1440x1024": {
+    "screenshot": "login-1440x1024.png",
+    "headerBottom": 80.8,
+    "cardTop": 234.8,
+    "cardBottom": 870.8,
+    "spaceAboveCardBelowHeader": 154,
+    "spaceBelowCard": 153.2,
+    "documentWidth": 1425,
+    "reference": "videobelajar/docs/requirement/masuk-desktop.png at half image scale (1440x1024); reference card top approximately 244px",
+    "result": "Balanced vertical space, all controls visible"
+  },
+  "desktopLogin1440x900": {
+    "screenshot": "login-1440.png",
+    "spaceAboveCardBelowHeader": 92,
+    "spaceBelowCard": 91.2,
+    "documentWidth": 1425
+  },
+  "mobileLogin390x900": {
+    "screenshot": "login-390.png",
+    "cardTop": 100.8,
+    "cardBottom": 672,
+    "documentWidth": 390,
+    "fields": ["email", "password"],
+    "fieldsRequiredAndEmpty": true
+  },
+  "register1440x900": {
+    "screenshot": "register-1440.png",
+    "cardTop": 144.8,
+    "cardBottom": 1172.8,
+    "documentWidth": 1425,
+    "fields": ["name", "email", "gender", "phone", "password", "passwordConfirmation"],
+    "genderRequired": true,
+    "genderInitial": "Wanita",
+    "genderOptions": ["Wanita", "Pria"]
+  },
+  "register390x900": {
+    "screenshot": "register-390.png",
+    "cardTop": 100.8,
+    "cardBottom": 1056,
+    "documentWidth": 375,
+    "fields": ["name", "email", "gender", "phone", "password", "passwordConfirmation"],
+    "genderRequired": true,
+    "genderInitial": "Wanita",
+    "genderOptions": ["Wanita", "Pria"]
+  },
+  "routeTraversal": {
+    "registerToLogin": "http://127.0.0.1:8765/login/",
+    "loginToRegister": "http://127.0.0.1:8765/register/",
+    "registerToBeranda": "http://127.0.0.1:8765/"
+  },
+  "notes": "Register screenshots capture the viewport top; the form continues below the fold at both sizes. The prior GO artifact contains full-page Register captures and keyboard/action observations. Browser CDP harness did not complete in this environment; the in-app browser provided fresh current-code captures and DOM measurements."
+}
