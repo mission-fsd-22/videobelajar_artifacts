@@ -1,0 +1,533 @@
+{
+  "origin": "http://127.0.0.1:49405",
+  "browser": "Chrome/159.0.8154.113",
+  "scenarios": {
+    "empty": {
+      "url": "/register/",
+      "feedback": "",
+      "feedbackState": null,
+      "feedbackHidden": true,
+      "invalid": [],
+      "record": null,
+      "storageKeys": [],
+      "requestUrls": [
+        "/styles.css",
+        "/register/register.js",
+        "/assets/videobelajar-logo.svg",
+        "/assets/dropdown-arrow.svg",
+        "/assets/indonesia-flag.svg",
+        "/assets/eye-off-icon.svg",
+        "/assets/google-icon.svg"
+      ],
+      "scrollWidth": 1425,
+      "viewportWidth": 1440,
+      "genderOptions": [
+        "Wanita",
+        "Pria"
+      ],
+      "registerButtonType": "submit",
+      "googleDeferred": "true",
+      "focus": "BODY"
+    },
+    "invalid-name": {
+      "url": "/register/",
+      "feedback": "Nama lengkap wajib diisi.",
+      "feedbackState": "error",
+      "feedbackHidden": false,
+      "invalid": [
+        "name"
+      ],
+      "record": null,
+      "storageKeys": [],
+      "requestUrls": [
+        "/styles.css",
+        "/register/register.js",
+        "/assets/videobelajar-logo.svg",
+        "/assets/dropdown-arrow.svg",
+        "/assets/indonesia-flag.svg",
+        "/assets/eye-off-icon.svg",
+        "/assets/google-icon.svg"
+      ],
+      "scrollWidth": 1425,
+      "viewportWidth": 1440,
+      "genderOptions": [
+        "Wanita",
+        "Pria"
+      ],
+      "registerButtonType": "submit",
+      "googleDeferred": "true",
+      "focus": "name"
+    },
+    "invalid-email": {
+      "url": "/register/",
+      "feedback": "Masukkan e-mail yang valid.",
+      "feedbackState": "error",
+      "feedbackHidden": false,
+      "invalid": [
+        "email"
+      ],
+      "record": null,
+      "storageKeys": [],
+      "requestUrls": [
+        "/styles.css",
+        "/register/register.js",
+        "/assets/videobelajar-logo.svg",
+        "/assets/dropdown-arrow.svg",
+        "/assets/indonesia-flag.svg",
+        "/assets/eye-off-icon.svg",
+        "/assets/google-icon.svg"
+      ],
+      "scrollWidth": 1425,
+      "viewportWidth": 1440,
+      "genderOptions": [
+        "Wanita",
+        "Pria"
+      ],
+      "registerButtonType": "submit",
+      "googleDeferred": "true",
+      "focus": "email"
+    },
+    "invalid-gender": {
+      "url": "/register/",
+      "feedback": "Pilih jenis kelamin Wanita atau Pria.",
+      "feedbackState": "error",
+      "feedbackHidden": false,
+      "invalid": [
+        "gender"
+      ],
+      "record": null,
+      "storageKeys": [],
+      "requestUrls": [
+        "/styles.css",
+        "/register/register.js",
+        "/assets/videobelajar-logo.svg",
+        "/assets/dropdown-arrow.svg",
+        "/assets/indonesia-flag.svg",
+        "/assets/eye-off-icon.svg",
+        "/assets/google-icon.svg"
+      ],
+      "scrollWidth": 1425,
+      "viewportWidth": 1440,
+      "genderOptions": [
+        "Wanita",
+        "Pria",
+        "Lain"
+      ],
+      "registerButtonType": "submit",
+      "googleDeferred": "true",
+      "focus": "gender"
+    },
+    "invalid-phone": {
+      "url": "/register/",
+      "feedback": "Masukkan nomor HP yang valid (8–15 angka).",
+      "feedbackState": "error",
+      "feedbackHidden": false,
+      "invalid": [
+        "phone"
+      ],
+      "record": null,
+      "storageKeys": [],
+      "requestUrls": [
+        "/styles.css",
+        "/register/register.js",
+        "/assets/videobelajar-logo.svg",
+        "/assets/dropdown-arrow.svg",
+        "/assets/indonesia-flag.svg",
+        "/assets/eye-off-icon.svg",
+        "/assets/google-icon.svg"
+      ],
+      "scrollWidth": 1425,
+      "viewportWidth": 1440,
+      "genderOptions": [
+        "Wanita",
+        "Pria",
+        "Lain"
+      ],
+      "registerButtonType": "submit",
+      "googleDeferred": "true",
+      "focus": "phone"
+    },
+    "invalid-password": {
+      "url": "/register/",
+      "feedback": "Kata sandi wajib diisi.",
+      "feedbackState": "error",
+      "feedbackHidden": false,
+      "invalid": [
+        "password"
+      ],
+      "record": null,
+      "storageKeys": [],
+      "requestUrls": [
+        "/styles.css",
+        "/register/register.js",
+        "/assets/videobelajar-logo.svg",
+        "/assets/dropdown-arrow.svg",
+        "/assets/indonesia-flag.svg",
+        "/assets/eye-off-icon.svg",
+        "/assets/google-icon.svg"
+      ],
+      "scrollWidth": 1425,
+      "viewportWidth": 1440,
+      "genderOptions": [
+        "Wanita",
+        "Pria",
+        "Lain"
+      ],
+      "registerButtonType": "submit",
+      "googleDeferred": "true",
+      "focus": "password"
+    },
+    "invalid-passwordConfirmation": {
+      "url": "/register/",
+      "feedback": "Konfirmasi kata sandi wajib diisi.",
+      "feedbackState": "error",
+      "feedbackHidden": false,
+      "invalid": [
+        "passwordConfirmation"
+      ],
+      "record": null,
+      "storageKeys": [],
+      "requestUrls": [
+        "/styles.css",
+        "/register/register.js",
+        "/assets/videobelajar-logo.svg",
+        "/assets/dropdown-arrow.svg",
+        "/assets/indonesia-flag.svg",
+        "/assets/eye-off-icon.svg",
+        "/assets/google-icon.svg"
+      ],
+      "scrollWidth": 1425,
+      "viewportWidth": 1440,
+      "genderOptions": [
+        "Wanita",
+        "Pria",
+        "Lain"
+      ],
+      "registerButtonType": "submit",
+      "googleDeferred": "true",
+      "focus": "passwordConfirmation"
+    },
+    "confirmation-mismatch": {
+      "url": "/register/",
+      "feedback": "Konfirmasi kata sandi tidak cocok.",
+      "feedbackState": "error",
+      "feedbackHidden": false,
+      "invalid": [
+        "passwordConfirmation"
+      ],
+      "record": null,
+      "storageKeys": [],
+      "requestUrls": [
+        "/styles.css",
+        "/register/register.js",
+        "/assets/videobelajar-logo.svg",
+        "/assets/dropdown-arrow.svg",
+        "/assets/indonesia-flag.svg",
+        "/assets/eye-off-icon.svg",
+        "/assets/google-icon.svg"
+      ],
+      "scrollWidth": 1425,
+      "viewportWidth": 1440,
+      "genderOptions": [
+        "Wanita",
+        "Pria",
+        "Lain"
+      ],
+      "registerButtonType": "submit",
+      "googleDeferred": "true",
+      "focus": "passwordConfirmation"
+    },
+    "storage-denied-empty": {
+      "url": "/register/",
+      "feedback": "Pendaftaran belum tersimpan. Coba lagi saat penyimpanan browser tersedia.",
+      "feedbackState": "error",
+      "feedbackHidden": false,
+      "invalid": [],
+      "record": null,
+      "storageKeys": [],
+      "requestUrls": [
+        "/styles.css",
+        "/register/register.js",
+        "/assets/videobelajar-logo.svg",
+        "/assets/dropdown-arrow.svg",
+        "/assets/indonesia-flag.svg",
+        "/assets/eye-off-icon.svg",
+        "/assets/google-icon.svg"
+      ],
+      "scrollWidth": 1425,
+      "viewportWidth": 1440,
+      "genderOptions": [
+        "Wanita",
+        "Pria",
+        "Lain"
+      ],
+      "registerButtonType": "submit",
+      "googleDeferred": "true",
+      "focus": "passwordConfirmation"
+    },
+    "valid-wanita": {
+      "url": "/register/",
+      "feedback": "Register Berhasil",
+      "feedbackState": "success",
+      "feedbackHidden": false,
+      "invalid": [],
+      "record": {
+        "version": 1,
+        "name": "Demo Siswa",
+        "email": "demo@example.test",
+        "gender": "Wanita",
+        "phone": "81234567890",
+        "password": "demo-password"
+      },
+      "storageKeys": [
+        "videobelajar.demoAccount.v1"
+      ],
+      "requestUrls": [
+        "/styles.css",
+        "/register/register.js",
+        "/assets/videobelajar-logo.svg",
+        "/assets/indonesia-flag.svg",
+        "/assets/dropdown-arrow.svg",
+        "/assets/eye-off-icon.svg",
+        "/assets/google-icon.svg"
+      ],
+      "scrollWidth": 1425,
+      "viewportWidth": 1440,
+      "genderOptions": [
+        "Wanita",
+        "Pria"
+      ],
+      "registerButtonType": "submit",
+      "googleDeferred": "true",
+      "focus": "BODY"
+    },
+    "keyboard-repeat": {
+      "url": "/register/",
+      "feedback": "Register Berhasil",
+      "feedbackState": "success",
+      "feedbackHidden": false,
+      "invalid": [],
+      "record": {
+        "version": 1,
+        "name": "Demo Siswa",
+        "email": "demo@example.test",
+        "gender": "Wanita",
+        "phone": "81234567890",
+        "password": "demo-password"
+      },
+      "storageKeys": [
+        "videobelajar.demoAccount.v1"
+      ],
+      "requestUrls": [
+        "/styles.css",
+        "/register/register.js",
+        "/assets/videobelajar-logo.svg",
+        "/assets/indonesia-flag.svg",
+        "/assets/dropdown-arrow.svg",
+        "/assets/eye-off-icon.svg",
+        "/assets/google-icon.svg"
+      ],
+      "scrollWidth": 1425,
+      "viewportWidth": 1440,
+      "genderOptions": [
+        "Wanita",
+        "Pria"
+      ],
+      "registerButtonType": "submit",
+      "googleDeferred": "true",
+      "focus": "BUTTON"
+    },
+    "storage-denied-prior": {
+      "url": "/register/",
+      "feedback": "Pendaftaran belum tersimpan. Coba lagi saat penyimpanan browser tersedia.",
+      "feedbackState": "error",
+      "feedbackHidden": false,
+      "invalid": [],
+      "record": {
+        "version": 1,
+        "name": "Demo Siswa",
+        "email": "demo@example.test",
+        "gender": "Wanita",
+        "phone": "81234567890",
+        "password": "demo-password"
+      },
+      "storageKeys": [
+        "videobelajar.demoAccount.v1"
+      ],
+      "requestUrls": [
+        "/styles.css",
+        "/register/register.js",
+        "/assets/videobelajar-logo.svg",
+        "/assets/indonesia-flag.svg",
+        "/assets/dropdown-arrow.svg",
+        "/assets/eye-off-icon.svg",
+        "/assets/google-icon.svg"
+      ],
+      "scrollWidth": 1425,
+      "viewportWidth": 1440,
+      "genderOptions": [
+        "Wanita",
+        "Pria"
+      ],
+      "registerButtonType": "submit",
+      "googleDeferred": "true",
+      "focus": "BUTTON"
+    },
+    "reload": {
+      "url": "/register/",
+      "feedback": "",
+      "feedbackState": null,
+      "feedbackHidden": true,
+      "invalid": [],
+      "record": {
+        "version": 1,
+        "name": "Demo Siswa",
+        "email": "demo@example.test",
+        "gender": "Wanita",
+        "phone": "81234567890",
+        "password": "demo-password"
+      },
+      "storageKeys": [
+        "videobelajar.demoAccount.v1"
+      ],
+      "requestUrls": [
+        "/styles.css",
+        "/register/register.js",
+        "/assets/videobelajar-logo.svg",
+        "/assets/indonesia-flag.svg",
+        "/assets/dropdown-arrow.svg",
+        "/assets/eye-off-icon.svg",
+        "/assets/google-icon.svg"
+      ],
+      "scrollWidth": 1425,
+      "viewportWidth": 1440,
+      "genderOptions": [
+        "Wanita",
+        "Pria"
+      ],
+      "registerButtonType": "submit",
+      "googleDeferred": "true",
+      "focus": "BODY"
+    },
+    "route-handoff": {
+      "visited": [
+        "/register",
+        "/login",
+        "/"
+      ],
+      "record": {
+        "version": 1,
+        "name": "Demo Siswa",
+        "email": "demo@example.test",
+        "gender": "Wanita",
+        "phone": "81234567890",
+        "password": "demo-password"
+      }
+    },
+    "mobile-error": {
+      "url": "/register/",
+      "feedback": "Masukkan nomor HP yang valid (8–15 angka).",
+      "feedbackState": "error",
+      "feedbackHidden": false,
+      "invalid": [
+        "phone"
+      ],
+      "record": null,
+      "storageKeys": [],
+      "requestUrls": [
+        "/styles.css",
+        "/register/register.js",
+        "/assets/indonesia-flag.svg",
+        "/assets/dropdown-arrow.svg",
+        "/assets/videobelajar-logo.svg",
+        "/assets/eye-off-icon.svg",
+        "/assets/google-icon.svg",
+        "/favicon.ico"
+      ],
+      "scrollWidth": 375,
+      "viewportWidth": 390,
+      "genderOptions": [
+        "Wanita",
+        "Pria"
+      ],
+      "registerButtonType": "submit",
+      "googleDeferred": "true",
+      "focus": "phone"
+    },
+    "valid-pria-mobile": {
+      "url": "/register/",
+      "feedback": "Register Berhasil",
+      "feedbackState": "success",
+      "feedbackHidden": false,
+      "invalid": [],
+      "record": {
+        "version": 1,
+        "name": "Demo Siswa",
+        "email": "demo@example.test",
+        "gender": "Pria",
+        "phone": "81234567890",
+        "password": "demo-password"
+      },
+      "storageKeys": [
+        "videobelajar.demoAccount.v1"
+      ],
+      "requestUrls": [
+        "/styles.css",
+        "/register/register.js",
+        "/assets/indonesia-flag.svg",
+        "/assets/dropdown-arrow.svg",
+        "/assets/videobelajar-logo.svg",
+        "/assets/eye-off-icon.svg",
+        "/assets/google-icon.svg",
+        "/favicon.ico"
+      ],
+      "scrollWidth": 375,
+      "viewportWidth": 390,
+      "genderOptions": [
+        "Wanita",
+        "Pria"
+      ],
+      "registerButtonType": "submit",
+      "googleDeferred": "true",
+      "focus": "phone"
+    },
+    "persistent-restart": {
+      "url": "/register/",
+      "feedback": "",
+      "feedbackState": null,
+      "feedbackHidden": true,
+      "invalid": [],
+      "record": {
+        "version": 1,
+        "name": "Demo Siswa",
+        "email": "demo@example.test",
+        "gender": "Pria",
+        "phone": "81234567890",
+        "password": "demo-password"
+      },
+      "storageKeys": [
+        "videobelajar.demoAccount.v1"
+      ],
+      "requestUrls": [
+        "/styles.css",
+        "/register/register.js",
+        "/assets/indonesia-flag.svg",
+        "/assets/dropdown-arrow.svg",
+        "/assets/eye-off-icon.svg",
+        "/assets/videobelajar-logo.svg",
+        "/assets/google-icon.svg",
+        "/favicon.ico"
+      ],
+      "scrollWidth": 747,
+      "viewportWidth": 762,
+      "genderOptions": [
+        "Wanita",
+        "Pria"
+      ],
+      "registerButtonType": "submit",
+      "googleDeferred": "true",
+      "focus": "BODY"
+    }
+  },
+  "sourceCodeCommit": "0c1f31b8a39056031a14324ec3b058ead9782b0b"
+}
