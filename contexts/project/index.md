@@ -9,7 +9,7 @@ Dokumen aktif: [Project Context v3](project-v3.md) dan [Supporting Project Conte
 | Peran Public, Logged in, dan peninjau | [Stakeholders and Governance](project-v3.md#stakeholders-and-governance) |
 | Pengalaman yang dituju | [Visi Produk](project-v3.md#visi-produk) |
 | Objek yang direpresentasikan | [Definisi Domain](project-v3.md#definisi-domain) |
-| Alur dari Beranda Public sampai Beranda Logged in | [Business Workflows](project-v3.md#business-workflows) |
+| Alur dari Beranda Public, pesan sukses Register, sampai Beranda Logged in | [Business Workflows](project-v3.md#business-workflows) |
 | Deliverable dan pemeriksaan visual terhadap template Figma | [Success and Acceptance](project-v3.md#success-and-acceptance) |
 | Keputusan dan gap | [Supporting Project Context v3](supporting-project-v3.md#konfirmasi-yang-masih-diperlukan) |
 

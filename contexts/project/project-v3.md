@@ -16,7 +16,7 @@ Pembuat website menyiapkan tiga halaman untuk ditinjau di browser. Peninjau meme
 
 ## Visi Produk
 
-Website membuka Beranda dalam keadaan Public secara default. Header Public menyediakan tombol Login dan Register yang membuka halaman masing-masing. Setelah pengguna mendaftar dan berhasil Login, Beranda kembali ditampilkan dalam keadaan Logged in dengan avatar box menggantikan kedua tombol. Kedua keadaan Beranda menampilkan pengenalan layanan, kategori dan kartu video course, serta ajakan berlangganan newsletter.
+Website membuka Beranda dalam keadaan Public secara default. Header Public menyediakan tombol Login dan Register yang membuka halaman masing-masing. Setelah Register berhasil, pengguna tetap di halaman Register dan melihat pesan "Register Berhasil". Pengguna kemudian dapat membuka Login. Jika Login berhasil, Beranda kembali ditampilkan dalam keadaan Logged in dengan avatar box menggantikan kedua tombol. Kedua keadaan Beranda menampilkan pengenalan layanan, kategori dan kartu video course, serta ajakan berlangganan newsletter.
 
 Hasil tahap ini adalah website responsif yang dibuat dengan HTML dan CSS. Form divalidasi di browser. Data Register disimpan sementara di browser, misalnya dengan `localStorage`, dan dipakai untuk memeriksa Login. Layanan autentikasi dan pendaftaran akun di backend tidak termasuk hasil tahap ini. Kontrol yang memerlukan respons klik dapat menggunakan JavaScript seperlunya.
 
@@ -40,8 +40,8 @@ Minat newsletter mewakili alamat e-mail yang diisikan pengguna untuk menerima ka
 
 1. Public membuka Beranda secara default untuk mengenali layanan, kategori dan kartu course, serta ajakan newsletter. Header menampilkan tombol Login dan Register.
 2. Public memilih Login atau Register pada header Beranda untuk membuka halaman yang sesuai. Public dapat berpindah antara kedua halaman tersebut.
-3. Pada Register, Public mengisi form; setelah validasi berhasil, data pendaftaran disimpan sementara di browser.
-4. Pada Login, Public mengisi e-mail dan kata sandi. Website memvalidasi form dan memeriksanya terhadap data pendaftaran yang tersimpan.
+3. Pada Register, Public mengisi form; setelah validasi berhasil, data pendaftaran disimpan sementara di browser. Pengguna tetap di halaman Register dan melihat pesan "Register Berhasil".
+4. Public membuka halaman Login, mengisi e-mail dan kata sandi. Website memvalidasi form dan memeriksanya terhadap data pendaftaran yang tersimpan.
 5. Jika Login berhasil, pengguna kembali ke Beranda dalam keadaan Logged in; header menampilkan avatar box sebagai pengganti tombol Login dan Register.
 6. Peninjau mengulangi alur pada ukuran desktop dan mobile untuk memeriksa konten, kedua kondisi header, serta respons kontrol.
 
@@ -49,7 +49,7 @@ Minat newsletter mewakili alamat e-mail yang diisikan pengguna untuk menerima ka
 
 Halaman Login memuat logo videobelajar, input e-mail dan kata sandi, tautan lupa password, serta tombol Masuk, Daftar, dan masuk dengan Google. Halaman Register memuat logo, input nama, e-mail, nomor HP, kata sandi, dan konfirmasi kata sandi, tautan lupa password, serta tombol Masuk, Daftar, dan pendaftaran melalui Google. Kedua halaman tampil responsif pada desktop dan mobile.
 
-Public dapat mencapai kedua halaman dari header Beranda. Register memvalidasi input lalu menyimpan data pendaftaran sementara di browser. Login memvalidasi input dan mencocokkan e-mail serta kata sandi dengan data tersebut. Login yang berhasil mengarahkan pengguna kembali ke Beranda Logged in. Login yang tidak cocok tidak mengubah tampilan Beranda menjadi Logged in.
+Public dapat mencapai kedua halaman dari header Beranda. Register memvalidasi input lalu menyimpan data pendaftaran sementara di browser. Setelah berhasil, pengguna tetap di Register dengan pesan "Register Berhasil" dan dapat memilih tombol Masuk untuk membuka Login. Login memvalidasi input dan mencocokkan e-mail serta kata sandi dengan data tersebut. Login yang berhasil mengarahkan pengguna kembali ke Beranda Logged in. Login yang tidak cocok tidak mengubah tampilan Beranda menjadi Logged in.
 
 ```mermaid
 flowchart LR
@@ -58,8 +58,8 @@ flowchart LR
   B -->|Register| D[Form pendaftaran]
   C -->|Berpindah halaman| D
   D -->|Berpindah halaman| C
-  D -->|Validasi berhasil| E[Data Register tersimpan di browser]
-  E --> C
+  D -->|Validasi berhasil| E[Data tersimpan; tetap di Register; pesan Register Berhasil]
+  E -->|Pilih Masuk| C
   C -->|Data cocok| F[Beranda Logged in]
   C -->|Data tidak cocok| G[Tetap di Login]
 ```
@@ -108,6 +108,6 @@ Peninjau dapat memeriksa bahwa Login memuat logo, form e-mail dan kata sandi, ta
 
 Peninjau dapat memeriksa Beranda dengan header berlogo dan tombol Login/Register untuk Public serta avatar box untuk Logged in; hero, kategori dan kartu course, form newsletter, serta footer. Isi ketiga halaman tetap tersedia pada ukuran desktop dan mobile.
 
-Peninjau juga dapat membuka Login dan Register dari Beranda Public, menyelesaikan Register, lalu menggunakan data tersebut untuk Login. Login berhasil mengembalikan pengguna ke Beranda dengan avatar box; data yang tidak cocok tidak menghasilkan keadaan Logged in. Peninjau dapat memeriksa validasi form dan respons kontrol lain di browser.
+Peninjau juga dapat membuka Login dan Register dari Beranda Public. Setelah Register berhasil, halaman Register tetap terbuka dan menampilkan pesan "Register Berhasil". Peninjau dapat membuka Login dan menggunakan data tadi; Login berhasil mengembalikan pengguna ke Beranda dengan avatar box, sedangkan data yang tidak cocok tidak menghasilkan keadaan Logged in. Peninjau dapat memeriksa validasi form dan respons kontrol lain di browser.
 
 Tampilan desktop dan mobile dibandingkan secara visual dengan template Figma, termasuk penggunaan aset dan susunan komponen. Pemeriksaan dapat dibantu dengan Playwright.
