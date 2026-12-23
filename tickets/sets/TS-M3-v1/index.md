@@ -10,7 +10,7 @@
 | Batch | Ticket / package | One owner and outcome | State | Required predecessor | Parallel-safe |
 | --- | --- | --- | --- | --- | --- |
 | 1 | [M3-WP05](../../M3-WP/M3-WP05.md) / `WP-05` | Owns repeatable cross-page Playwright run, observations, current screenshots, and discrepancy inventory | `approved` ([CK-001](../../../checkpoints/M3-WP05-CK-001.md)) | M1/M2 approved handoffs; inspected code commit | None within M3 |
-| 2 | [M3-WP06](../../M3-WP/M3-WP06.md) / `WP-06` | Owns visual comparison, in-scope corrections, affected reruns, and review packet | `ready` | `M3-WP05` approved and `H-M3-05` available | None within M3 |
+| 2 | [M3-WP06](../../M3-WP/M3-WP06.md) / `WP-06` | Owns visual comparison, in-scope corrections, affected reruns, and review packet | `awaiting_review` ([GO-001](../../../checkpoints/M3-WP06-GO-001.md)) | `M3-WP05` approved and `H-M3-05` available | None within M3 |
 
 `WP-05` produces evidence without changing application behavior. `WP-06` consumes that evidence and is the only M3 owner of in-scope UI corrections. The split follows the accepted evidence-to-review dependency and distinct proof boundaries. Combining the work would allow corrected code to invalidate the initial capture without a clear rerun obligation; splitting further would duplicate the comparison and regression matrix. WP-06 may close only when its findings are bounded and the owner of requirements records the final decision. A discovery requiring a new product rule returns to Project Context, not an extra speculative ticket.
 
