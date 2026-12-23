@@ -21,6 +21,7 @@ Pasangan dokumen: [Project Context v3](project-v3.md)
 - Klarifikasi lanjutan pengguna: Register yang berhasil tetap berada di halaman Register dan menampilkan pesan "Register Berhasil". **Claim state:** `user-intent`.
 - Klarifikasi pengguna berikutnya: perilaku lupa password, Google, kartu course, newsletter, dan avatar ditunda; daftar kategori ditampilkan sebagai dropdown saat hover. Gambar yang dilampirkan menyebut pilihan Semua Kelas, Pemasaran, Desain, Pengembangan Diri, dan Bisnis. **Claim state:** `user-intent` untuk perilaku dan `observed` untuk label pada gambar.
 - Koreksi pengguna: gambar hanya menunjukkan isi menu, bukan spesifikasi gaya visual. Dropdown dan kategori pada Beranda memiliki fungsi yang sama. **Claim state:** `user-intent`.
+- Pemeriksaan langsung file Figma pada halaman **✨ Design** menemukan layer `Tabs` pada frame `1.1 Beranda` dan `1.1 Beranda - Responsive`. Pencarian `dropdown` di seluruh halaman Figma menemukan komponen umum `Text Field/Dropdown Menu` dan instance `ArrowDropDown` hanya di **🎨 Style Guide**, tanpa hasil pada **✨ Design**. Inventaris aset lokal mencatat `dropdown-arrow.svg` untuk form Register, bukan kategori. Pengguna meminta bagian tanpa aset yang dibuat untuk kebutuhan ini ditandai deferred. **Claim state:** `observed` untuk Figma dan inventaris, `user-intent` untuk keputusan deferred.
 - `C:\Workspace\videobelajar\docs\requirement\slide-2-4-mission-card-3.md`: misi tiga halaman responsif dan komponen wajibnya. **Claim state:** `documented`.
 - `C:\Workspace\videobelajar\docs\requirement\figma-requirements.md`: hasil pemeriksaan contoh desain Figma, termasuk frame desktop/mobile, detail visual, dan keterbatasan interaksi yang diamati. **Claim state:** `documented`; desain menjadi referensi implementasi.
 - `C:\Workspace\videobelajar\assets\asset-inventory.md`: inventaris aset lokal dari Figma untuk ketiga halaman. **Claim state:** `documented`.
@@ -42,7 +43,8 @@ Pasangan dokumen: [Project Context v3](project-v3.md)
 | Beranda Public menjadi halaman default; Register disimpan sementara dan Login memakai data itu. | Klarifikasi pengguna terbaru | Header Public membuka Login/Register; Login berhasil kembali ke Beranda dan mengganti tombol header dengan avatar box. `localStorage` adalah opsi penyimpanan sementara yang diizinkan pengguna, bukan satu-satunya mekanisme yang diwajibkan. |
 | Register berhasil tetap di Register dengan pesan "Register Berhasil". | Klarifikasi lanjutan pengguna | Tidak ada perpindahan otomatis ke Login; pengguna dapat memilih Masuk untuk melanjutkan. |
 | Lima kontrol ditunda; kategori tampil sebagai dropdown saat hover. | Klarifikasi pengguna dan gambar terlampir | Perilaku lupa password, Google, kartu course, newsletter, dan avatar tidak masuk penerimaan tahap ini. Gambar menentukan nama pilihan dalam dropdown, bukan warna, garis bawah, atau susunannya. |
-| Dropdown dan kategori pada Beranda menjalankan fungsi yang sama. | Koreksi pengguna | Keduanya menyediakan pilihan kategori yang sama; hasil spesifik saat kategori dipilih masih perlu dinyatakan untuk pemeriksaan. |
+| Dropdown dan kategori pada Beranda menjalankan fungsi yang sama. | Koreksi pengguna | Keduanya menyediakan pilihan kategori yang sama bila dropdown dikerjakan kelak; hasil pemilihan tidak menjadi syarat tahap ini. |
+| Dropdown kategori saat hover ditunda bila tidak ada aset khusus di Figma. | Permintaan pengguna setelah pemeriksaan Figma | Tab kategori yang ada pada frame Beranda tetap menjadi bagian tampilan; dropdown kategori saat hover tidak menjadi syarat tahap ini. Kesetaraan pilihan dan fungsi tetap menjadi arah bila dropdown dikerjakan kemudian. |
 | Hasil website diperiksa secara visual terhadap template Figma; Playwright dapat dipakai nanti. | Klarifikasi pengguna pada review ini | Perbandingan visual desktop/mobile menjadi bukti review; penggunaan Playwright adalah opsi alat pemeriksaan, bukan syarat implementasi. |
 
 ## Hasil pemeriksaan dan penalaran
@@ -57,7 +59,8 @@ Pasangan dokumen: [Project Context v3](project-v3.md)
 | Sejauh mana form harus berfungsi? | Klarifikasi terbaru mengizinkan `localStorage` untuk hasil Register dan memakainya pada Login. | Simulasi akses di browser memiliki data pendaftaran sementara; backend tetap di luar tahap ini. |
 | Bagaimana alur akses berakhir? | Klarifikasi terbaru menetapkan Beranda Public sebagai awal, Register berhasil tetap di Register dengan pesan, dan Login berhasil kembali ke Beranda dengan avatar box. | Alur utama dari Public sampai Logged in kini terdefinisi; perilaku kontrol lain belum ditetapkan. |
 | Bagaimana tampilan diperiksa? | Klarifikasi pengguna menetapkan perbandingan visual dengan template Figma dan menyebut Playwright sebagai alat yang dapat dipakai nanti. | Bukti visual desktop/mobile masuk dasar review; toleransi perbedaan dan keputusan penutupan review belum ditetapkan. |
-| Apa yang ditunjukkan gambar kategori? | Gambar terlampir memperlihatkan lima nama kategori. Koreksi pengguna menyatakan gambar hanya menunjukkan isi dropdown, bukan gaya visual, dan dropdown memiliki fungsi yang sama dengan kategori pada Beranda. | Nama pilihan menjadi acuan; tampilan horizontal, warna, dan garis bawah pada gambar tidak menjadi syarat. Hasil memilih kategori dan cara membuka dropdown pada perangkat tanpa hover masih perlu dijelaskan. |
+| Apa yang ditunjukkan gambar kategori? | Gambar terlampir memperlihatkan lima nama kategori. Koreksi pengguna menyatakan gambar hanya menunjukkan isi dropdown, bukan gaya visual, dan dropdown memiliki fungsi yang sama dengan kategori pada Beranda. | Nama pilihan menjadi acuan bila dropdown dikerjakan kelak; tampilan horizontal, warna, dan garis bawah pada gambar tidak menjadi syarat. |
+| Apakah Figma memiliki aset dropdown kategori? | Pada halaman **✨ Design**, pencarian `Tabs` menemukan layer kategori di Beranda desktop dan responsif. Pencarian `dropdown` di seluruh file menemukan tujuh hasil pada **🎨 Style Guide** saja: satu komponen form `Text Field/Dropdown Menu` dan enam instance ikon `ArrowDropDown`. `assets/dropdown-arrow.svg` dicatat untuk Register mobile. | Komponen dropdown umum bukan rancangan dropdown kategori Beranda. Dropdown kategori pada hover ditunda; tab kategori tetap ditampilkan. |
 
 ## Trace kebutuhan dan hasil
 
@@ -75,9 +78,9 @@ Pasangan dokumen: [Project Context v3](project-v3.md)
 | REQ-08 | Form Login/Register divalidasi di browser; newsletter tidak menyimpan atau mengirim data — [Mengakses akun](project-v3.md#mengakses-akun), [Berlangganan newsletter](project-v3.md#berlangganan-newsletter) | DEL-01 | Klarifikasi review pengguna; `user-intent`. Batas tanpa penyimpanan untuk Register diganti oleh REQ-09; perilaku newsletter ditunda. |
 | REQ-09 | Beranda Public adalah awal; Register menyimpan data sementara di browser, Login memakai data itu, dan Login berhasil kembali ke Beranda Logged in dengan avatar box — [Alur Utama](project-v3.md#alur-utama), [Mengakses akun](project-v3.md#mengakses-akun) | DEL-01 | Klarifikasi terbaru pengguna; `user-intent`. `localStorage` diizinkan sebagai opsi. |
 | REQ-10 | Register berhasil tetap di halaman Register dan menampilkan pesan "Register Berhasil" — [Mengakses akun](project-v3.md#mengakses-akun) | DEL-01 | Klarifikasi lanjutan pengguna; `user-intent` |
-| REQ-11 | Dropdown kategori tampil saat hover dengan lima pilihan yang sama dan fungsi yang sama seperti kategori pada Beranda — [Menjelajahi Beranda dan video course](project-v3.md#menjelajahi-beranda-dan-video-course) | DEL-01 | Klarifikasi dan koreksi pengguna `user-intent`; label gambar terlampir `observed` |
+| REQ-11 | Dropdown kategori pada hover dengan pilihan dan fungsi yang sama seperti tab kategori Beranda — [Menjelajahi Beranda dan video course](project-v3.md#menjelajahi-beranda-dan-video-course) | deferred | Usulan sebelumnya ditunda atas permintaan pengguna setelah pemeriksaan Figma; kategori pada frame Beranda tetap termasuk REQ-03. |
 | SC-01 | Peninjau dapat memeriksa komponen wajib pada ketiga halaman di kedua ukuran browser dan membandingkan tampilan dengan template Figma — [Success and Acceptance](project-v3.md#success-and-acceptance) | OUT-01, REQ-01–REQ-04 | Misi dan klarifikasi review pengguna; `documented` + `user-intent` |
-| SC-02 | Peninjau dapat menggunakan navigasi utama dan melihat dropdown kategori saat hover — [Success and Acceptance](project-v3.md#success-and-acceptance) | OUT-01, REQ-05, REQ-11 | Klarifikasi pengguna; `user-intent` |
+| SC-02 | Peninjau dapat menggunakan navigasi utama; tab kategori Beranda terlihat — [Success and Acceptance](project-v3.md#success-and-acceptance) | OUT-01, REQ-03, REQ-05 | Dropdown hover dari REQ-11 ditunda; tab kategori tersedia pada frame Figma. |
 | SC-03 | Peninjau dapat memulai di Beranda Public, mendaftar dan melihat pesan sukses tanpa berpindah halaman, lalu masuk memakai data itu dan melihat Beranda Logged in dengan avatar box — [Success and Acceptance](project-v3.md#success-and-acceptance) | OUT-01, REQ-06, REQ-09, REQ-10 | Klarifikasi terbaru pengguna; `user-intent` |
 
 ## Cakupan heading
@@ -86,15 +89,14 @@ Pasangan dokumen: [Project Context v3](project-v3.md)
 | --- | --- | --- |
 | Context | satisfied | Deliverable HTML/CSS, penyimpanan sementara Register, dan peran Figma sebagai referensi jelas. |
 | Stakeholders and Governance | partial | Peran dan akses Beranda jelas; pihak yang memutuskan penerimaan website belum ditetapkan. |
-| Visi Produk | partial; to-confirm | Perjalanan utama Public sampai Login berhasil dan Beranda Logged in jelas; fungsi kategori yang sama pada dua lokasi telah disepakati, tetapi hasil pemilihan dan pengalaman mobile masih terbuka. |
+| Visi Produk | partial; to-confirm | Perjalanan utama Public sampai Login berhasil dan Beranda Logged in jelas; dropdown hover ditunda setelah pemeriksaan Figma. Konfirmasi visi keseluruhan dan penutupan review masih diperlukan. |
 | Definisi Domain | satisfied | Akun dan penggunaan data Register pada Login telah ditetapkan untuk simulasi browser; course dan minat newsletter tetap objek tampilan tahap ini. |
-| Business Workflows | partial | Alur akses utama dan kesetaraan dropdown dengan kategori Beranda jelas; hasil memilih kategori serta akses dropdown pada mobile belum ditetapkan. Lima kontrol lain ditunda. |
+| Business Workflows | satisfied | Alur akses utama jelas; tab kategori tampil pada Beranda. Dropdown hover dan lima kontrol lain ditunda. |
 | Success and Acceptance | partial | Perbandingan visual terhadap template Figma telah ditetapkan; toleransi perbedaan, aturan penutupan review, dan penanganan temuan belum disepakati. |
 
 ## Konfirmasi yang masih diperlukan
 
-1. **Perilaku kategori:** hover membuka dropdown berisi pilihan yang sama dengan kategori pada Beranda. Pada mobile, bagaimana dropdown dibuka tanpa hover? Ketika kategori dipilih, apakah kartu course disaring sesuai kategori atau ada hasil lain yang dimaksud?
-2. **Penutupan review:** perbandingan visual desktop/mobile dengan template Figma telah disepakati dan Playwright dapat digunakan. Seberapa dekat tampilan harus mengikuti template, siapa yang menyetujui hasil akhir, dan bagaimana temuan dalam cakupan atau pengecualian ditangani? Kandidat aturan: kekurangan komponen wajib diperbaiki sebelum review ditutup, sedangkan permintaan baru dicatat terpisah.
+1. **Penutupan review:** perbandingan visual desktop/mobile dengan template Figma telah disepakati dan Playwright dapat digunakan. Seberapa dekat tampilan harus mengikuti template, siapa yang menyetujui hasil akhir, dan bagaimana temuan dalam cakupan atau pengecualian ditangani? Kandidat aturan: kekurangan komponen wajib diperbaiki sebelum review ditutup, sedangkan permintaan baru dicatat terpisah.
 
 ## Pemicu peninjauan ulang
 
