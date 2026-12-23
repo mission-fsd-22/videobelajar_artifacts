@@ -6,7 +6,7 @@
 | Format / status | `implementation-context-creation@v1` / M1 `achieved`; D-02 untuk M2 `confirmed` |
 | Project state | `greenfield` at planning baseline; M1 website implemented |
 | Ticket-generation readiness | M1 selesai; M2 siap untuk `WP-03`/`WP-04` setelah D-02 dikonfirmasi; M3 menunggu alur M2 |
-| Code repository / planning baseline commit | `https://github.com/mission-fsd-22/videobelajar.git` / `3b7bd3cb6b5b4f96fb222436a3ccaa3b21b122d7` |
+| Code repository / current source commit | `https://github.com/mission-fsd-22/videobelajar.git` / `8d253d6b90a7ff96a1ca0531fb10779734caa4de` (planning baseline `3b7bd3cb6b5b4f96fb222436a3ccaa3b21b122d7`) |
 | Sumber | [Project Context v4](../project/project-v4.md), [supporting v4](../project/supporting-project-v4.md), [Stack Context v2](../stack/stack-v2.md), [supporting v2](../stack/supporting-stack-v2.md) |
 
 ## Read first
