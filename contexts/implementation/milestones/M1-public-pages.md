@@ -1,6 +1,6 @@
 # M1 — Beranda Public dan halaman akses akun
 
-**Status:** `planned`. **Trace:** `OUT-01`, `DEL-01`, `REQ-01`–`REQ-07`, `REQ-11`, `SC-02` dan instruksi pengguna terbaru tentang fixture JSON/filter kategori → M1 → `WP-01`/`WP-02`/`WP-07`/`WP-08` → pemeriksaan tampilan, navigasi, dan filter. Tanpa M1, pengguna belum dapat melihat website, mencapai form akun, atau menelusuri course berdasarkan kategori.
+**Status:** `planned`. **Trace:** `OUT-01`, `DEL-01`, `REQ-01`–`REQ-07`, `REQ-11`–`REQ-14`, `SC-02` → M1 → `WP-01`/`WP-02`/`WP-07`/`WP-08` → pemeriksaan tampilan, navigasi, dan filter. Tanpa M1, pengguna belum dapat melihat website, mencapai form akun, atau menelusuri course berdasarkan kategori.
 
 **Entry:** Project v4 dan Stack v2 aktif; aset lokal tersedia; source commit dicatat di [index](../index.md). Tidak ada code atau data live untuk dipertahankan. `WP-01` dan `WP-02` dapat berjalan paralel karena hanya bertemu pada tautan navigasi yang ditetapkan Project Context. Tentukan target tautan secara konsisten saat integrasi.
 
