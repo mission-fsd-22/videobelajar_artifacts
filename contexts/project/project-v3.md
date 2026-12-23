@@ -66,7 +66,7 @@ flowchart LR
 
 ### Menjelajahi Beranda dan video course
 
-Beranda dimulai dengan header berlogo videobelajar. Secara default header menampilkan tombol Login dan Register yang membuka halaman terkait. Setelah Login berhasil, kedua tombol tersebut diganti dengan avatar box. Hero menjelaskan kumpulan video belajar. Bagian koleksi menampilkan kartu [Video course](#video-course). Saat area kategori di-hover, dropdown menampilkan daftar horizontal Semua Kelas, Pemasaran, Desain, Pengembangan Diri, dan Bisnis. Pada referensi visual, Semua Kelas berwarna oranye dan bergaris bawah, sedangkan kategori lain berwarna abu-abu. Footer menampilkan informasi perusahaan, tautan kategori, hak cipta, dan tautan media sosial.
+Beranda dimulai dengan header berlogo videobelajar. Secara default header menampilkan tombol Login dan Register yang membuka halaman terkait. Setelah Login berhasil, kedua tombol tersebut diganti dengan avatar box. Hero menjelaskan kumpulan video belajar. Bagian koleksi menampilkan kartu [Video course](#video-course) dan pilihan kategori. Saat menu kategori di-hover, dropdown menampilkan pilihan yang sama: Semua Kelas, Pemasaran, Desain, Pengembangan Diri, dan Bisnis. Pilihan dalam dropdown dan kategori pada Beranda menjalankan fungsi kategori yang sama. Footer menampilkan informasi perusahaan, tautan kategori, hak cipta, dan tautan media sosial.
 
 Beranda memakai gambar hero, cover course, avatar, ikon, dan banner newsletter dari aset proyek. Perilaku klik kartu course dan avatar ditunda pada tahap ini; keduanya tetap tampil.
 
@@ -77,8 +77,8 @@ flowchart LR
   B -->|Logged in| D[Header avatar box]
   C --> E[Hero dan koleksi course]
   D --> E
-  E --> F[Area kategori di-hover]
-  F --> G[Dropdown daftar kategori tampil]
+  E --> F[Menu kategori di-hover]
+  F --> G[Dropdown berisi pilihan kategori Beranda]
 ```
 
 ### Berlangganan newsletter
@@ -106,7 +106,7 @@ Deliverable tahap ini adalah website HTML/CSS responsif dengan halaman Login, Re
 
 Peninjau dapat memeriksa bahwa Login memuat logo, form e-mail dan kata sandi, tautan lupa password, serta tiga pilihan tindakan yang diminta. Register memuat logo, lima input pendaftaran, tautan lupa password, dan pilihan Masuk, Daftar, serta Google. Perilaku lupa password dan Google tidak menjadi syarat penerimaan tahap ini.
 
-Peninjau dapat memeriksa Beranda dengan header berlogo dan tombol Login/Register untuk Public serta avatar box untuk Logged in; hero, kartu course, form newsletter, serta footer. Saat area kategori di-hover, dropdown menampilkan daftar kategori sesuai referensi visual. Isi ketiga halaman tetap tersedia pada ukuran desktop dan mobile.
+Peninjau dapat memeriksa Beranda dengan header berlogo dan tombol Login/Register untuk Public serta avatar box untuk Logged in; hero, pilihan kategori, kartu course, form newsletter, serta footer. Saat menu kategori di-hover, dropdown menampilkan lima pilihan yang sama dengan kategori pada Beranda. Isi ketiga halaman tetap tersedia pada ukuran desktop dan mobile.
 
 Peninjau juga dapat membuka Login dan Register dari Beranda Public. Setelah Register berhasil, halaman Register tetap terbuka dan menampilkan pesan "Register Berhasil". Peninjau dapat membuka Login dan menggunakan data tadi; Login berhasil mengembalikan pengguna ke Beranda dengan avatar box, sedangkan data yang tidak cocok tidak menghasilkan keadaan Logged in. Perilaku klik kartu course, newsletter, dan avatar tidak menjadi syarat penerimaan tahap ini.
 

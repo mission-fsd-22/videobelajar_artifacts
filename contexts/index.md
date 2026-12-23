@@ -1,6 +1,6 @@
 # Context Index
 
-Project Context aktif mencakup website HTML/CSS responsif videobelajar dengan alur Beranda Public, Register, Login, dan Beranda Logged in. Kategori tampil sebagai dropdown saat hover; perilaku lupa password, Google, kartu course, newsletter, dan avatar ditunda. Tampilan diperiksa secara visual terhadap template Figma.
+Project Context aktif mencakup website HTML/CSS responsif videobelajar dengan alur Beranda Public, Register, Login, dan Beranda Logged in. Dropdown saat hover memuat pilihan yang sama dengan kategori Beranda; perilaku lupa password, Google, kartu course, newsletter, dan avatar ditunda. Tampilan diperiksa secara visual terhadap template Figma.
 
 | Context | Dokumen aktif | Supporting | Navigasi | Format | Status | Source code commit |
 | --- | --- | --- | --- | --- | --- | --- |
