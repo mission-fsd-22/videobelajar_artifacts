@@ -8,7 +8,7 @@ Pasangan dokumen: [Project Context v2](project-v2.md)
 | Format | create-project-context@v3 |
 | Status | needs-review |
 | Code repository | `https://github.com/mission-fsd-22/videobelajar.git` |
-| Source code commit | `e981749b693d7de50be2c0c57db37d5e34d5e23b` |
+| Source code commit | `fd0b0f9630c267b9abf80c7fdfbdc6cebdf87842` |
 
 ## Sumber dan batas bukti
 
@@ -19,7 +19,7 @@ Pasangan dokumen: [Project Context v2](project-v2.md)
 - `C:\Workspace\videobelajar\docs\requirement\slide-2-4-mission-card-3.md`: misi tiga halaman responsif dan komponen wajibnya. **Claim state:** `documented`.
 - `C:\Workspace\videobelajar\docs\requirement\figma-requirements.md`: hasil pemeriksaan contoh desain Figma, termasuk frame desktop/mobile, detail visual, dan keterbatasan interaksi yang diamati. **Claim state:** `documented`; desain menjadi referensi implementasi.
 - `C:\Workspace\videobelajar\assets\asset-inventory.md`: inventaris aset lokal dari Figma untuk ketiga halaman. **Claim state:** `documented`.
-- Kedua Markdown sumber masih untracked pada code repository saat dokumen ini dibuat. Source code commit di atas mengikat baseline repo, sedangkan isi kedua dokumen dirujuk sebagai berkas kerja yang diperiksa dan belum tercakup oleh commit tersebut.
+- Kedua Markdown sumber dan seluruh aset lokal sudah tercakup dalam source code commit di atas. Pada revisi v1, dokumen sumber masih berupa berkas kerja yang belum di-commit; pengikatan sumber v2 diperbarui setelah commit fase init proyek.
 - Tautan Google Slides dan Figma di dalam berkas sumber belum diperiksa langsung dalam penyusunan konteks ini. Klaim tentang isi sumber eksternal dibatasi pada laporan di dua berkas Markdown.
 
 ## Keputusan pengguna
