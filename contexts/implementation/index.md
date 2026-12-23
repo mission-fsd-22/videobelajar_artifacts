@@ -3,9 +3,9 @@
 | Metadata | Nilai |
 | --- | --- |
 | Context ID / revisi | `IC-v1` |
-| Format / status | `implementation-context-creation@v1` / M1 `achieved`; kebijakan data demo M2 masih terbuka |
+| Format / status | `implementation-context-creation@v1` / M1 `achieved`; D-02 untuk M2 `confirmed` |
 | Project state | `greenfield` at planning baseline; M1 website implemented |
-| Ticket-generation readiness | M1 selesai; M2 menunggu D-02; M3 menunggu alur M2 |
+| Ticket-generation readiness | M1 selesai; M2 siap untuk `WP-03`/`WP-04` setelah D-02 dikonfirmasi; M3 menunggu alur M2 |
 | Code repository / planning baseline commit | `https://github.com/mission-fsd-22/videobelajar.git` / `3b7bd3cb6b5b4f96fb222436a3ccaa3b21b122d7` |
 | Sumber | [Project Context v4](../project/project-v4.md), [supporting v4](../project/supporting-project-v4.md), [Stack Context v2](../stack/stack-v2.md), [supporting v2](../stack/supporting-stack-v2.md) |
 
@@ -17,7 +17,7 @@ Untuk pekerjaan pertama, baca [M1](milestones/M1-public-pages.md), [aturan visua
 
 - M1 **achieved** pada code commit `8d253d6b90a7ff96a1ca0531fb10779734caa4de`; lihat [closure decision](../../checkpoints/M1-CLOSURE-001.md). Seluruh `WP-01`, `WP-02`, `WP-07`, dan `WP-08` approved.
 - Penyelarasan sumber M1 telah dicatat pada Project v4 dan Stack v2, termasuk JSON/filter, acuan visual, dan Jenis Kelamin. Planning baseline commit di atas memuat fixture dan enam screenshot acuan; code commit hasil M1 tercatat pada closure decision.
-- Handoff M1 untuk M2 dan M3 tersedia. M2 masih memerlukan keputusan D-02 mengenai umur/reset data contoh sebelum `WP-03` dijadikan tiket. M3 memerlukan alur M2 yang sudah dapat dijalankan.
+- Handoff M1 untuk M2 dan M3 tersedia. D-02 telah dikonfirmasi: data demo menggunakan `localStorage` lintas restart browser dan pengujian mereset browser context terisolasi. M2 `WP-03`/`WP-04` siap dijadikan tiket; M3 memerlukan alur M2 yang sudah dapat dijalankan.
 
 ## Milestone registry
 
@@ -32,7 +32,7 @@ Untuk pekerjaan pertama, baca [M1](milestones/M1-public-pages.md), [aturan visua
 | ID | Status | Lokasi | Dampak |
 | --- | --- | --- | --- |
 | D-01 | confirmed | [Arsitektur](architecture.md#d-01-batas-aplikasi) | M1–M3; `WP-01`–`WP-06` |
-| D-02 | proposed | [Arsitektur](architecture.md#d-02-umur-dan-reset-data-contoh) | M2–M3; `WP-03`–`WP-05` |
+| D-02 | confirmed | [Arsitektur](architecture.md#d-02-umur-dan-reset-data-contoh) | M2–M3; `WP-03`–`WP-05` |
 | D-03 | confirmed | [Arsitektur](architecture.md#d-03-batas-simulasi-akun) | M2–M3; `WP-03`–`WP-05` |
 | D-04 | confirmed | [Arsitektur](architecture.md#d-04-bukti-review) | M3; `WP-05`, `WP-06` |
 | D-05 | confirmed | [Arsitektur](architecture.md#d-05-fixture-course-dan-filter-kategori) | M1/M3; `WP-01`, `WP-07`, `WP-08`, `WP-05`; selaras dengan Project v4/Stack v2 |

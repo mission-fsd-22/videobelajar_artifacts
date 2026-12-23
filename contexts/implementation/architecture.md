@@ -40,11 +40,11 @@ Batas sistem: seluruh simulasi akun dan keadaan UI berada di browser satu origin
 
 ### D-02 Umur dan reset data contoh
 
-- **Pertanyaan/status:** Berapa lama data contoh dan keadaan Logged in bertahan, serta bagaimana peninjau kembali ke Public? `proposed`.
-- **Usulan:** `localStorage` untuk data Register dan penanda keadaan demo; pengujian mereset lewat pembersihan storage pada browser context tersendiri. Ini selaras dengan opsi yang diizinkan pengguna dan kebutuhan pemeriksaan ulang, tetapi belum menetapkan perilaku produk untuk reset oleh pengguna.
+- **Pertanyaan/status:** Berapa lama data contoh dan keadaan Logged in bertahan, serta bagaimana peninjau kembali ke Public? `confirmed` sebagai `user-intent` untuk data yang bertahan antar restart browser dan reset pengujian.
+- **Keputusan:** `localStorage` pada origin HTTP yang sama menyimpan data Register dan penanda keadaan demo sehingga keduanya bertahan antar restart browser. Pengujian mereset lewat pembersihan storage pada browser context tersendiri. Tidak ada kontrol reset/logout produk dalam cakupan M2.
 - **Bukti/alasan:** [Project v4](../project/project-v4.md#visi-produk) mengizinkan `localStorage`; [Stack v2](../stack/stack-v2.md#cross-stack-behavior-and-trade-offs) menunda umur/reset rinci. Tidak ada kebutuhan logout.
-- **Dampak:** M2–M3; `WP-03`–`WP-05`; kontrak data browser dan pengulangan skenario. Keputusan perlu dikunci sebelum tiket `WP-03`/`WP-04`; M1 tetap dapat berjalan.
-- **Revisit:** Preferensi umur data/reset dinyatakan, atau pengujian menunjukkan state demo tidak konsisten.
+- **Dampak:** M2–M3; `WP-03`–`WP-05`; kontrak data browser dan pengulangan skenario. Keputusan ini membuka tiket `WP-03`/`WP-04`; M1 tetap selesai.
+- **Revisit:** Pengguna mengubah kebijakan umur/reset, atau pengujian menunjukkan state demo tidak konsisten.
 
 ### D-03 Batas simulasi akun
 
@@ -85,4 +85,4 @@ Batas sistem: seluruh simulasi akun dan keadaan UI berada di browser satu origin
 
 R-01, **apakah stack cukup untuk alur akun demo dan review?** Sumber: Project v4, Stack v2, supporting Stack v2, serta inventaris source commit di atas. Temuan `documented`/`observed`, keyakinan tinggi untuk perencanaan: stack dan aset sudah dipilih, kode aplikasi belum ada. Dampak: M1 dapat dimulai tanpa migrasi atau pilihan layanan baru. Versi Playwright/Node dan browser terpasang harus dicatat ulang saat `WP-05`; penelitian versi dan advisory awal berada di [supporting Stack v2](../stack/supporting-stack-v2.md#version-compatibility-and-advisory-evidence), bukan bukti bahwa dependensi kini terpasang.
 
-R-02, **bagaimana umur/reset state demo memengaruhi hasil ulang?** Sumber: [Stack v2](../stack/stack-v2.md#cross-stack-behavior-and-trade-offs) dan [Project v4](../project/project-v4.md#visi-produk). Temuan `documented` bahwa pilihan ini ditunda; keputusan D-02 masih `proposed`. Dampak: gerbang sebelum tiket M2. Tidak perlu riset eksternal untuk memilih kebijakan demo; diperlukan keputusan produk/implementasi yang tercatat.
+R-02, **bagaimana umur/reset state demo memengaruhi hasil ulang?** Sumber: [Stack v2](../stack/stack-v2.md#cross-stack-behavior-and-trade-offs), [Project v4](../project/project-v4.md#visi-produk), dan jawaban pengguna saat pembuatan tiket M2. Temuan `user-intent`: D-02 memilih `localStorage` yang bertahan antar restart browser dan reset melalui browser context terisolasi. Dampak: gerbang keputusan M2 terpenuhi; tidak menambah reset/logout produk.
