@@ -1,0 +1,1003 @@
+{
+  "desktop": {
+    "status": "",
+    "tabs": [
+      {
+        "id": "semua-kelas",
+        "label": "Semua Kelas"
+      },
+      {
+        "id": "pemasaran",
+        "label": "Pemasaran"
+      },
+      {
+        "id": "desain",
+        "label": "Desain"
+      },
+      {
+        "id": "pengembangan-diri",
+        "label": "Pengembangan Diri"
+      },
+      {
+        "id": "bisnis",
+        "label": "Bisnis"
+      }
+    ],
+    "cards": [
+      {
+        "id": "course-01",
+        "kategori": "pemasaran",
+        "mobileOrder": 3,
+        "title": "Big 4 Auditor Financial Analyst",
+        "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+        "cover": "/assets/course-cover-03.jpg",
+        "instructor": "Jenna Ortega",
+        "instructorRole": "Senior Accountant di Gojek",
+        "avatar": "/assets/instructor-avatar-01.png",
+        "rating": "3.5 dari 5, 86 ulasan",
+        "price": "Rp 300K"
+      },
+      {
+        "id": "course-02",
+        "kategori": "desain",
+        "mobileOrder": 2,
+        "title": "Big 4 Auditor Financial Analyst",
+        "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+        "cover": "/assets/course-cover-01.jpg",
+        "instructor": "Jenna Ortega",
+        "instructorRole": "Senior Accountant di Gojek",
+        "avatar": "/assets/instructor-avatar-02.png",
+        "rating": "3.5 dari 5, 86 ulasan",
+        "price": "Rp 300K"
+      },
+      {
+        "id": "course-03",
+        "kategori": "pengembangan-diri",
+        "mobileOrder": 1,
+        "title": "Big 4 Auditor Financial Analyst",
+        "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+        "cover": "/assets/course-cover-02.jpg",
+        "instructor": "Jenna Ortega",
+        "instructorRole": "Senior Accountant di Gojek",
+        "avatar": "/assets/instructor-avatar-03.png",
+        "rating": "3.5 dari 5, 86 ulasan",
+        "price": "Rp 300K"
+      },
+      {
+        "id": "course-04",
+        "kategori": "bisnis",
+        "mobileOrder": 6,
+        "title": "Big 4 Auditor Financial Analyst",
+        "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+        "cover": "/assets/course-cover-04.jpg",
+        "instructor": "Jenna Ortega",
+        "instructorRole": "Senior Accountant di Gojek",
+        "avatar": "/assets/instructor-avatar-04.png",
+        "rating": "3.5 dari 5, 86 ulasan",
+        "price": "Rp 300K"
+      },
+      {
+        "id": "course-05",
+        "kategori": "pemasaran",
+        "mobileOrder": 4,
+        "title": "Big 4 Auditor Financial Analyst",
+        "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+        "cover": "/assets/course-cover-05.jpg",
+        "instructor": "Jenna Ortega",
+        "instructorRole": "Senior Accountant di Gojek",
+        "avatar": "/assets/instructor-avatar-05.png",
+        "rating": "3.5 dari 5, 86 ulasan",
+        "price": "Rp 300K"
+      },
+      {
+        "id": "course-06",
+        "kategori": "desain",
+        "mobileOrder": 5,
+        "title": "Big 4 Auditor Financial Analyst",
+        "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+        "cover": "/assets/course-cover-06.jpg",
+        "instructor": "Jenna Ortega",
+        "instructorRole": "Senior Accountant di Gojek",
+        "avatar": "/assets/instructor-avatar-06.png",
+        "rating": "3.5 dari 5, 86 ulasan",
+        "price": "Rp 300K"
+      },
+      {
+        "id": "course-07",
+        "kategori": "pengembangan-diri",
+        "mobileOrder": 9,
+        "title": "Big 4 Auditor Financial Analyst",
+        "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+        "cover": "/assets/course-cover-07.jpg",
+        "instructor": "Jenna Ortega",
+        "instructorRole": "Senior Accountant di Gojek",
+        "avatar": "/assets/instructor-avatar-07.png",
+        "rating": "3.5 dari 5, 86 ulasan",
+        "price": "Rp 300K"
+      },
+      {
+        "id": "course-08",
+        "kategori": "bisnis",
+        "mobileOrder": 8,
+        "title": "Big 4 Auditor Financial Analyst",
+        "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+        "cover": "/assets/course-cover-08.jpg",
+        "instructor": "Jenna Ortega",
+        "instructorRole": "Senior Accountant di Gojek",
+        "avatar": "/assets/instructor-avatar-08.png",
+        "rating": "3.5 dari 5, 86 ulasan",
+        "price": "Rp 300K"
+      },
+      {
+        "id": "course-09",
+        "kategori": "pemasaran",
+        "mobileOrder": 7,
+        "title": "Big 4 Auditor Financial Analyst",
+        "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+        "cover": "/assets/course-cover-10.jpg",
+        "instructor": "Jenna Ortega",
+        "instructorRole": "Senior Accountant di Gojek",
+        "avatar": "/assets/instructor-avatar-03.png",
+        "rating": "3.5 dari 5, 86 ulasan",
+        "price": "Rp 300K"
+      }
+    ],
+    "visualOrder": [
+      "course-01",
+      "course-02",
+      "course-03",
+      "course-04",
+      "course-05",
+      "course-06",
+      "course-07",
+      "course-08",
+      "course-09"
+    ],
+    "images": [
+      {
+        "src": "/assets/course-cover-03.jpg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/instructor-avatar-01.png",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-half.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-empty.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/course-cover-01.jpg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/instructor-avatar-02.png",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-half.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-empty.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/course-cover-02.jpg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/instructor-avatar-03.png",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-half.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-empty.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/course-cover-04.jpg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/instructor-avatar-04.png",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-half.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-empty.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/course-cover-05.jpg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/instructor-avatar-05.png",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-half.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-empty.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/course-cover-06.jpg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/instructor-avatar-06.png",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-half.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-empty.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/course-cover-07.jpg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/instructor-avatar-07.png",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-half.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-empty.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/course-cover-08.jpg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/instructor-avatar-08.png",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-half.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-empty.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/course-cover-10.jpg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/instructor-avatar-03.png",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-half.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-empty.svg",
+        "loaded": true
+      }
+    ],
+    "documentWidth": 1425,
+    "viewport": 1440,
+    "handoff": true,
+    "layout": {
+      "cover": {
+        "left": 131.5,
+        "right": 472.15625,
+        "top": 817.390625,
+        "bottom": 1029.46875
+      },
+      "title": {
+        "left": 131.5,
+        "right": 472.15625,
+        "top": 1045.46875,
+        "bottom": 1069.65625
+      },
+      "instructor": {
+        "left": 131.5,
+        "right": 472.15625,
+        "top": 1141.65625,
+        "bottom": 1183.65625
+      },
+      "bottom": {
+        "left": 131.5,
+        "right": 472.15625,
+        "top": 1199.65625,
+        "bottom": 1232.046875
+      }
+    },
+    "requests": [
+      "http://127.0.0.1:8765/data/course-catalog.json"
+    ]
+  },
+  "mobile": {
+    "status": "",
+    "tabs": [
+      {
+        "id": "semua-kelas",
+        "label": "Semua Kelas"
+      },
+      {
+        "id": "pemasaran",
+        "label": "Pemasaran"
+      },
+      {
+        "id": "desain",
+        "label": "Desain"
+      },
+      {
+        "id": "pengembangan-diri",
+        "label": "Pengembangan Diri"
+      },
+      {
+        "id": "bisnis",
+        "label": "Bisnis"
+      }
+    ],
+    "cards": [
+      {
+        "id": "course-01",
+        "kategori": "pemasaran",
+        "mobileOrder": 3,
+        "title": "Big 4 Auditor Financial Analyst",
+        "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+        "cover": "/assets/course-cover-03.jpg",
+        "instructor": "Jenna Ortega",
+        "instructorRole": "Senior Accountant di Gojek",
+        "avatar": "/assets/instructor-avatar-01.png",
+        "rating": "3.5 dari 5, 86 ulasan",
+        "price": "Rp 300K"
+      },
+      {
+        "id": "course-02",
+        "kategori": "desain",
+        "mobileOrder": 2,
+        "title": "Big 4 Auditor Financial Analyst",
+        "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+        "cover": "/assets/course-cover-01.jpg",
+        "instructor": "Jenna Ortega",
+        "instructorRole": "Senior Accountant di Gojek",
+        "avatar": "/assets/instructor-avatar-02.png",
+        "rating": "3.5 dari 5, 86 ulasan",
+        "price": "Rp 300K"
+      },
+      {
+        "id": "course-03",
+        "kategori": "pengembangan-diri",
+        "mobileOrder": 1,
+        "title": "Big 4 Auditor Financial Analyst",
+        "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+        "cover": "/assets/course-cover-02.jpg",
+        "instructor": "Jenna Ortega",
+        "instructorRole": "Senior Accountant di Gojek",
+        "avatar": "/assets/instructor-avatar-03.png",
+        "rating": "3.5 dari 5, 86 ulasan",
+        "price": "Rp 300K"
+      },
+      {
+        "id": "course-04",
+        "kategori": "bisnis",
+        "mobileOrder": 6,
+        "title": "Big 4 Auditor Financial Analyst",
+        "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+        "cover": "/assets/course-cover-04.jpg",
+        "instructor": "Jenna Ortega",
+        "instructorRole": "Senior Accountant di Gojek",
+        "avatar": "/assets/instructor-avatar-04.png",
+        "rating": "3.5 dari 5, 86 ulasan",
+        "price": "Rp 300K"
+      },
+      {
+        "id": "course-05",
+        "kategori": "pemasaran",
+        "mobileOrder": 4,
+        "title": "Big 4 Auditor Financial Analyst",
+        "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+        "cover": "/assets/course-cover-05.jpg",
+        "instructor": "Jenna Ortega",
+        "instructorRole": "Senior Accountant di Gojek",
+        "avatar": "/assets/instructor-avatar-05.png",
+        "rating": "3.5 dari 5, 86 ulasan",
+        "price": "Rp 300K"
+      },
+      {
+        "id": "course-06",
+        "kategori": "desain",
+        "mobileOrder": 5,
+        "title": "Big 4 Auditor Financial Analyst",
+        "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+        "cover": "/assets/course-cover-06.jpg",
+        "instructor": "Jenna Ortega",
+        "instructorRole": "Senior Accountant di Gojek",
+        "avatar": "/assets/instructor-avatar-06.png",
+        "rating": "3.5 dari 5, 86 ulasan",
+        "price": "Rp 300K"
+      },
+      {
+        "id": "course-07",
+        "kategori": "pengembangan-diri",
+        "mobileOrder": 9,
+        "title": "Big 4 Auditor Financial Analyst",
+        "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+        "cover": "/assets/course-cover-07.jpg",
+        "instructor": "Jenna Ortega",
+        "instructorRole": "Senior Accountant di Gojek",
+        "avatar": "/assets/instructor-avatar-07.png",
+        "rating": "3.5 dari 5, 86 ulasan",
+        "price": "Rp 300K"
+      },
+      {
+        "id": "course-08",
+        "kategori": "bisnis",
+        "mobileOrder": 8,
+        "title": "Big 4 Auditor Financial Analyst",
+        "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+        "cover": "/assets/course-cover-08.jpg",
+        "instructor": "Jenna Ortega",
+        "instructorRole": "Senior Accountant di Gojek",
+        "avatar": "/assets/instructor-avatar-08.png",
+        "rating": "3.5 dari 5, 86 ulasan",
+        "price": "Rp 300K"
+      },
+      {
+        "id": "course-09",
+        "kategori": "pemasaran",
+        "mobileOrder": 7,
+        "title": "Big 4 Auditor Financial Analyst",
+        "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+        "cover": "/assets/course-cover-10.jpg",
+        "instructor": "Jenna Ortega",
+        "instructorRole": "Senior Accountant di Gojek",
+        "avatar": "/assets/instructor-avatar-03.png",
+        "rating": "3.5 dari 5, 86 ulasan",
+        "price": "Rp 300K"
+      }
+    ],
+    "visualOrder": [
+      "course-03",
+      "course-02",
+      "course-01",
+      "course-05",
+      "course-06",
+      "course-04",
+      "course-09",
+      "course-08",
+      "course-07"
+    ],
+    "images": [
+      {
+        "src": "/assets/course-cover-03.jpg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/instructor-avatar-01.png",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-half.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-empty.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/course-cover-01.jpg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/instructor-avatar-02.png",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-half.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-empty.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/course-cover-02.jpg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/instructor-avatar-03.png",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-half.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-empty.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/course-cover-04.jpg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/instructor-avatar-04.png",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-half.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-empty.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/course-cover-05.jpg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/instructor-avatar-05.png",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-half.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-empty.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/course-cover-06.jpg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/instructor-avatar-06.png",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-half.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-empty.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/course-cover-07.jpg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/instructor-avatar-07.png",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-half.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-empty.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/course-cover-08.jpg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/instructor-avatar-08.png",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-half.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-empty.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/course-cover-10.jpg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/instructor-avatar-03.png",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-full.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-half.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/rating-star-empty.svg",
+        "loaded": true
+      }
+    ],
+    "documentWidth": 375,
+    "viewport": 390,
+    "handoff": true,
+    "layout": {
+      "cover": {
+        "left": 33,
+        "right": 115,
+        "top": 1160.421875,
+        "bottom": 1242.421875
+      },
+      "title": {
+        "left": 127,
+        "right": 342,
+        "top": 1160.421875,
+        "bottom": 1203.609375
+      },
+      "instructor": {
+        "left": 127,
+        "right": 342,
+        "top": 1211.609375,
+        "bottom": 1246.140625
+      },
+      "bottom": {
+        "left": 33,
+        "right": 342,
+        "top": 1254.140625,
+        "bottom": 1278.140625
+      }
+    },
+    "requests": [
+      "http://127.0.0.1:8765/data/course-catalog.json"
+    ]
+  },
+  "empty": {
+    "status": "Belum ada course tersedia.",
+    "tabs": [
+      {
+        "id": "semua-kelas",
+        "label": "Semua Kelas"
+      },
+      {
+        "id": "pemasaran",
+        "label": "Pemasaran"
+      },
+      {
+        "id": "desain",
+        "label": "Desain"
+      },
+      {
+        "id": "pengembangan-diri",
+        "label": "Pengembangan Diri"
+      },
+      {
+        "id": "bisnis",
+        "label": "Bisnis"
+      }
+    ],
+    "cards": [],
+    "visualOrder": [],
+    "images": [],
+    "documentWidth": 375,
+    "viewport": 390,
+    "handoff": false,
+    "layout": null,
+    "requests": [
+      "http://127.0.0.1:8765/data/course-catalog.json"
+    ]
+  },
+  "missing": {
+    "status": "Koleksi course tidak dapat dimuat.",
+    "tabs": [],
+    "cards": [],
+    "visualOrder": [],
+    "images": [],
+    "documentWidth": 375,
+    "viewport": 390,
+    "handoff": false,
+    "layout": null,
+    "requests": [
+      "http://127.0.0.1:8765/data/course-catalog.json"
+    ]
+  },
+  "malformed": {
+    "status": "Koleksi course tidak dapat dimuat.",
+    "tabs": [],
+    "cards": [],
+    "visualOrder": [],
+    "images": [],
+    "documentWidth": 375,
+    "viewport": 390,
+    "handoff": false,
+    "layout": null,
+    "requests": [
+      "http://127.0.0.1:8765/data/course-catalog.json"
+    ]
+  },
+  "invalidReference": {
+    "status": "Koleksi course tidak dapat dimuat.",
+    "tabs": [],
+    "cards": [],
+    "visualOrder": [],
+    "images": [],
+    "documentWidth": 375,
+    "viewport": 390,
+    "handoff": false,
+    "layout": null,
+    "requests": [
+      "http://127.0.0.1:8765/data/course-catalog.json"
+    ]
+  },
+  "invalidAsset": {
+    "status": "Koleksi course tidak dapat dimuat.",
+    "tabs": [],
+    "cards": [],
+    "visualOrder": [],
+    "images": [],
+    "documentWidth": 375,
+    "viewport": 390,
+    "handoff": false,
+    "layout": null,
+    "requests": [
+      "http://127.0.0.1:8765/data/course-catalog.json"
+    ]
+  },
+  "undecodableCover": {
+    "status": "Koleksi course tidak dapat dimuat.",
+    "tabs": [],
+    "cards": [],
+    "visualOrder": [],
+    "images": [],
+    "documentWidth": 375,
+    "viewport": 390,
+    "handoff": false,
+    "layout": null,
+    "requests": [
+      "http://127.0.0.1:8765/data/course-catalog.json"
+    ]
+  },
+  "undecodableAvatar": {
+    "status": "Koleksi course tidak dapat dimuat.",
+    "tabs": [],
+    "cards": [],
+    "visualOrder": [],
+    "images": [],
+    "documentWidth": 375,
+    "viewport": 390,
+    "handoff": false,
+    "layout": null,
+    "requests": [
+      "http://127.0.0.1:8765/data/course-catalog.json"
+    ]
+  }
+}
