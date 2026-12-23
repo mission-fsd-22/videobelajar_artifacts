@@ -28,11 +28,11 @@ Akun pengguna mewakili data pendaftaran yang digunakan untuk masuk ke layanan pa
 
 ### Video course
 
-Satu video course mewakili satu pilihan pembelajaran dalam koleksi. Beranda menampilkan beberapa kartu course yang dapat dipilih dan mengelompokkannya melalui kategori Semua Kelas, Pemasaran, Desain, Pengembangan Diri, dan Bisnis.
+Satu video course mewakili satu pilihan pembelajaran dalam koleksi. Beranda menampilkan beberapa kartu course dalam kategori Semua Kelas, Pemasaran, Desain, Pengembangan Diri, dan Bisnis.
 
 ### Minat newsletter
 
-Minat newsletter mewakili alamat e-mail yang diisikan pengguna untuk menerima kabar dari videobelajar. Pada tahap ini, objek tersebut ditampilkan melalui form e-mail dan tindakan berlangganan tanpa penyimpanan atau pengiriman data.
+Minat newsletter mewakili alamat e-mail yang diisikan pengguna untuk menerima kabar dari videobelajar. Pada tahap ini, form e-mail dan tombol berlangganan ditampilkan tanpa penyimpanan atau pengiriman data.
 
 ## Business Workflows
 
@@ -47,7 +47,7 @@ Minat newsletter mewakili alamat e-mail yang diisikan pengguna untuk menerima ka
 
 ### Mengakses akun
 
-Halaman Login memuat logo videobelajar, input e-mail dan kata sandi, tautan lupa password, serta tombol Masuk, Daftar, dan masuk dengan Google. Halaman Register memuat logo, input nama, e-mail, nomor HP, kata sandi, dan konfirmasi kata sandi, tautan lupa password, serta tombol Masuk, Daftar, dan pendaftaran melalui Google. Kedua halaman tampil responsif pada desktop dan mobile.
+Halaman Login memuat logo videobelajar, input e-mail dan kata sandi, tautan lupa password, serta tombol Masuk, Daftar, dan masuk dengan Google. Halaman Register memuat logo, input nama, e-mail, nomor HP, kata sandi, dan konfirmasi kata sandi, tautan lupa password, serta tombol Masuk, Daftar, dan pendaftaran melalui Google. Kedua halaman tampil responsif pada desktop dan mobile. Perilaku lupa password dan Google ditunda pada tahap ini; elemen tampilannya tetap tersedia.
 
 Public dapat mencapai kedua halaman dari header Beranda. Register memvalidasi input lalu menyimpan data pendaftaran sementara di browser. Setelah berhasil, pengguna tetap di Register dengan pesan "Register Berhasil" dan dapat memilih tombol Masuk untuk membuka Login. Login memvalidasi input dan mencocokkan e-mail serta kata sandi dengan data tersebut. Login yang berhasil mengarahkan pengguna kembali ke Beranda Logged in. Login yang tidak cocok tidak mengubah tampilan Beranda menjadi Logged in.
 
@@ -66,9 +66,9 @@ flowchart LR
 
 ### Menjelajahi Beranda dan video course
 
-Beranda dimulai dengan header berlogo videobelajar. Secara default header menampilkan tombol Login dan Register yang membuka halaman terkait. Setelah Login berhasil, kedua tombol tersebut diganti dengan avatar box. Hero menjelaskan kumpulan video belajar. Bagian koleksi menampilkan menu kategori Semua Kelas, Pemasaran, Desain, Pengembangan Diri, dan Bisnis, serta kartu [Video course](#video-course) yang dapat dipilih. Footer menampilkan informasi perusahaan, tautan kategori, hak cipta, dan tautan media sosial.
+Beranda dimulai dengan header berlogo videobelajar. Secara default header menampilkan tombol Login dan Register yang membuka halaman terkait. Setelah Login berhasil, kedua tombol tersebut diganti dengan avatar box. Hero menjelaskan kumpulan video belajar. Bagian koleksi menampilkan kartu [Video course](#video-course). Saat area kategori di-hover, dropdown menampilkan daftar horizontal Semua Kelas, Pemasaran, Desain, Pengembangan Diri, dan Bisnis. Pada referensi visual, Semua Kelas berwarna oranye dan bergaris bawah, sedangkan kategori lain berwarna abu-abu. Footer menampilkan informasi perusahaan, tautan kategori, hak cipta, dan tautan media sosial.
 
-Beranda memakai gambar hero, cover course, avatar, ikon, dan banner newsletter dari aset proyek. Kontrol navigasi yang ditampilkan memberi respons saat diklik di browser.
+Beranda memakai gambar hero, cover course, avatar, ikon, dan banner newsletter dari aset proyek. Perilaku klik kartu course dan avatar ditunda pada tahap ini; keduanya tetap tampil.
 
 ```mermaid
 flowchart LR
@@ -77,19 +77,19 @@ flowchart LR
   B -->|Logged in| D[Header avatar box]
   C --> E[Hero dan koleksi course]
   D --> E
-  E --> F[Kategori dan kartu dapat diklik]
+  E --> F[Area kategori di-hover]
+  F --> G[Dropdown daftar kategori tampil]
 ```
 
 ### Berlangganan newsletter
 
-Di Beranda, Public dan Logged in melihat ajakan menerima newsletter dan form [Minat newsletter](#minat-newsletter). Input e-mail divalidasi di browser sebelum tombol berlangganan mengarahkan pengguna ke halaman tujuan alur. Alamat e-mail tidak disimpan atau dikirim ke layanan newsletter pada tahap ini.
+Di Beranda, Public dan Logged in melihat ajakan menerima newsletter dan form [Minat newsletter](#minat-newsletter). Perilaku berlangganan ditunda pada tahap ini; alamat e-mail tidak disimpan atau dikirim ke layanan newsletter.
 
 ```mermaid
 flowchart LR
   A[Public atau Logged in melihat ajakan newsletter] --> B[Form e-mail]
-  B --> C{Validasi e-mail}
-  C -->|Valid| D[Halaman tujuan alur]
-  C -->|Tidak valid| E[Pesan validasi]
+  B --> C[Tampilan form newsletter]
+  C --> D[Perilaku berlangganan ditunda]
 ```
 
 ### Arah Modul dan Menu
@@ -98,16 +98,16 @@ flowchart LR
 | --- | --- | --- |
 | Login | Public mengakses form masuk akun dan pilihan terkait | Halaman HTML/CSS responsif; navigasi dapat diklik |
 | Register | Public mengakses form pendaftaran akun dan pilihan terkait | Halaman HTML/CSS responsif; navigasi dapat diklik |
-| Beranda | Public dan Logged in mengenali layanan, koleksi course, dan newsletter; header menyesuaikan keadaan akses | Halaman HTML/CSS responsif; kontrol dapat diklik |
+| Beranda | Public dan Logged in mengenali layanan, koleksi course, dan newsletter; header menyesuaikan keadaan akses | Halaman HTML/CSS responsif; navigasi Login/Register dan dropdown kategori aktif |
 
 ## Success and Acceptance
 
-Deliverable tahap ini adalah website HTML/CSS responsif dengan halaman Login, Register, dan Beranda yang dapat dibuka di browser pada desktop serta mobile. Tombol dan navigasi antarhalaman dapat diklik. Aset lokal dari template Figma digunakan pada bagian visual yang sesuai.
+Deliverable tahap ini adalah website HTML/CSS responsif dengan halaman Login, Register, dan Beranda yang dapat dibuka di browser pada desktop serta mobile. Navigasi utama Beranda, Login, dan Register dapat digunakan. Aset lokal dari template Figma digunakan pada bagian visual yang sesuai.
 
-Peninjau dapat memeriksa bahwa Login memuat logo, form e-mail dan kata sandi, tautan lupa password, serta tiga pilihan tindakan yang diminta. Register memuat logo, lima input pendaftaran, tautan lupa password, dan pilihan Masuk, Daftar, serta Google.
+Peninjau dapat memeriksa bahwa Login memuat logo, form e-mail dan kata sandi, tautan lupa password, serta tiga pilihan tindakan yang diminta. Register memuat logo, lima input pendaftaran, tautan lupa password, dan pilihan Masuk, Daftar, serta Google. Perilaku lupa password dan Google tidak menjadi syarat penerimaan tahap ini.
 
-Peninjau dapat memeriksa Beranda dengan header berlogo dan tombol Login/Register untuk Public serta avatar box untuk Logged in; hero, kategori dan kartu course, form newsletter, serta footer. Isi ketiga halaman tetap tersedia pada ukuran desktop dan mobile.
+Peninjau dapat memeriksa Beranda dengan header berlogo dan tombol Login/Register untuk Public serta avatar box untuk Logged in; hero, kartu course, form newsletter, serta footer. Saat area kategori di-hover, dropdown menampilkan daftar kategori sesuai referensi visual. Isi ketiga halaman tetap tersedia pada ukuran desktop dan mobile.
 
-Peninjau juga dapat membuka Login dan Register dari Beranda Public. Setelah Register berhasil, halaman Register tetap terbuka dan menampilkan pesan "Register Berhasil". Peninjau dapat membuka Login dan menggunakan data tadi; Login berhasil mengembalikan pengguna ke Beranda dengan avatar box, sedangkan data yang tidak cocok tidak menghasilkan keadaan Logged in. Peninjau dapat memeriksa validasi form dan respons kontrol lain di browser.
+Peninjau juga dapat membuka Login dan Register dari Beranda Public. Setelah Register berhasil, halaman Register tetap terbuka dan menampilkan pesan "Register Berhasil". Peninjau dapat membuka Login dan menggunakan data tadi; Login berhasil mengembalikan pengguna ke Beranda dengan avatar box, sedangkan data yang tidak cocok tidak menghasilkan keadaan Logged in. Perilaku klik kartu course, newsletter, dan avatar tidak menjadi syarat penerimaan tahap ini.
 
 Tampilan desktop dan mobile dibandingkan secara visual dengan template Figma, termasuk penggunaan aset dan susunan komponen. Pemeriksaan dapat dibantu dengan Playwright.

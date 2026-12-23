@@ -19,6 +19,7 @@ Pasangan dokumen: [Project Context v3](project-v3.md)
 - Klarifikasi pengguna pada review ini: form cukup divalidasi, tombol mengarah ke halaman yang akan ditentukan, dan tidak ada data yang disimpan pada tahap ini. Tampilan akan diperiksa secara visual terhadap template Figma; Playwright dapat digunakan nanti. **Claim state:** `user-intent`.
 - Klarifikasi pengguna terbaru: Beranda secara default menampilkan header Login dan Register; kedua tombol membuka halaman masing-masing. Data Register dapat disimpan sementara dalam `localStorage` browser untuk dipakai saat Login. Login berhasil kembali ke Beranda dan header menampilkan avatar box. Keputusan ini mengganti batas tanpa penyimpanan data untuk Register dan menetapkan alur akses utama. **Claim state:** `user-intent`.
 - Klarifikasi lanjutan pengguna: Register yang berhasil tetap berada di halaman Register dan menampilkan pesan "Register Berhasil". **Claim state:** `user-intent`.
+- Klarifikasi pengguna berikutnya: perilaku lupa password, Google, kartu course, newsletter, dan avatar ditunda; daftar kategori ditampilkan sebagai dropdown saat hover. Gambar yang dilampirkan memperlihatkan deretan horizontal Semua Kelas, Pemasaran, Desain, Pengembangan Diri, dan Bisnis, dengan Semua Kelas berwarna oranye dan bergaris bawah. **Claim state:** `user-intent` untuk perilaku dan `observed` untuk tampilan gambar.
 - `C:\Workspace\videobelajar\docs\requirement\slide-2-4-mission-card-3.md`: misi tiga halaman responsif dan komponen wajibnya. **Claim state:** `documented`.
 - `C:\Workspace\videobelajar\docs\requirement\figma-requirements.md`: hasil pemeriksaan contoh desain Figma, termasuk frame desktop/mobile, detail visual, dan keterbatasan interaksi yang diamati. **Claim state:** `documented`; desain menjadi referensi implementasi.
 - `C:\Workspace\videobelajar\assets\asset-inventory.md`: inventaris aset lokal dari Figma untuk ketiga halaman. **Claim state:** `documented`.
@@ -39,6 +40,7 @@ Pasangan dokumen: [Project Context v3](project-v3.md)
 | Tujuan setelah Login/Register belum ditentukan. | Klarifikasi pengguna sebelumnya | Keputusan terbaru menetapkan Login berhasil kembali ke Beranda Logged in. Tujuan otomatis setelah Register masih terbuka. |
 | Beranda Public menjadi halaman default; Register disimpan sementara dan Login memakai data itu. | Klarifikasi pengguna terbaru | Header Public membuka Login/Register; Login berhasil kembali ke Beranda dan mengganti tombol header dengan avatar box. `localStorage` adalah opsi penyimpanan sementara yang diizinkan pengguna, bukan satu-satunya mekanisme yang diwajibkan. |
 | Register berhasil tetap di Register dengan pesan "Register Berhasil". | Klarifikasi lanjutan pengguna | Tidak ada perpindahan otomatis ke Login; pengguna dapat memilih Masuk untuk melanjutkan. |
+| Lima kontrol ditunda; kategori tampil sebagai dropdown saat hover. | Klarifikasi pengguna dan gambar terlampir | Perilaku lupa password, Google, kartu course, newsletter, dan avatar tidak masuk penerimaan tahap ini. Dropdown kategori muncul saat hover dengan daftar dan gaya seperti referensi visual; pemicu persis dan cara membuka pada mobile belum ditentukan. |
 | Hasil website diperiksa secara visual terhadap template Figma; Playwright dapat dipakai nanti. | Klarifikasi pengguna pada review ini | Perbandingan visual desktop/mobile menjadi bukti review; penggunaan Playwright adalah opsi alat pemeriksaan, bukan syarat implementasi. |
 
 ## Hasil pemeriksaan dan penalaran
@@ -53,6 +55,7 @@ Pasangan dokumen: [Project Context v3](project-v3.md)
 | Sejauh mana form harus berfungsi? | Klarifikasi terbaru mengizinkan `localStorage` untuk hasil Register dan memakainya pada Login. | Simulasi akses di browser memiliki data pendaftaran sementara; backend tetap di luar tahap ini. |
 | Bagaimana alur akses berakhir? | Klarifikasi terbaru menetapkan Beranda Public sebagai awal, Register berhasil tetap di Register dengan pesan, dan Login berhasil kembali ke Beranda dengan avatar box. | Alur utama dari Public sampai Logged in kini terdefinisi; perilaku kontrol lain belum ditetapkan. |
 | Bagaimana tampilan diperiksa? | Klarifikasi pengguna menetapkan perbandingan visual dengan template Figma dan menyebut Playwright sebagai alat yang dapat dipakai nanti. | Bukti visual desktop/mobile masuk dasar review; toleransi perbedaan dan keputusan penutupan review belum ditetapkan. |
+| Apa yang ditunjukkan gambar kategori? | Gambar terlampir memperlihatkan lima nama kategori berjajar horizontal, "Semua Kelas" berwarna oranye dengan garis bawah, dan kategori lain berwarna abu-abu. Klarifikasi pengguna menyatakan daftar ini adalah dropdown pada hover. | Detail visual daftar menjadi referensi; gambar tidak menetapkan pemicu hover, perilaku memilih kategori, atau cara membuka di perangkat tanpa hover. |
 
 ## Trace kebutuhan dan hasil
 
@@ -64,14 +67,15 @@ Pasangan dokumen: [Project Context v3](project-v3.md)
 | REQ-02 | Komponen Register — [Mengakses akun](project-v3.md#mengakses-akun) | DEL-01 | Slide 3; `documented` |
 | REQ-03 | Header, hero, kategori, kartu course, newsletter, footer pada Beranda — [Menjelajahi Beranda dan video course](project-v3.md#menjelajahi-beranda-dan-video-course), [Berlangganan newsletter](project-v3.md#berlangganan-newsletter) | DEL-01 | Slide 4; `documented` |
 | REQ-04 | Konten tiga halaman tersedia pada desktop dan mobile — [Context](project-v3.md#context), [Success and Acceptance](project-v3.md#success-and-acceptance) | DEL-01 | Slide 3 dan pesan pengguna; `documented` + `user-intent` |
-| REQ-05 | Tombol dan navigasi antarhalaman dapat diklik — [Mengakses akun](project-v3.md#mengakses-akun), [Success and Acceptance](project-v3.md#success-and-acceptance) | DEL-01 | Klarifikasi pengguna; `user-intent` |
+| REQ-05 | Navigasi utama Beranda, Login, dan Register dapat digunakan — [Mengakses akun](project-v3.md#mengakses-akun), [Success and Acceptance](project-v3.md#success-and-acceptance) | DEL-01 | Klarifikasi pengguna; `user-intent`. Perilaku beberapa kontrol di luar alur utama ditunda oleh keputusan terbaru. |
 | REQ-06 | Beranda tersedia untuk Public dan Logged in; header Public menyediakan tombol Login dan Register, header Logged in menampilkan avatar box — [Menjelajahi Beranda dan video course](project-v3.md#menjelajahi-beranda-dan-video-course) | DEL-01 | Klarifikasi pengguna berikutnya; `user-intent` |
 | REQ-07 | Aset template Figma yang tersedia dipakai pada website — [Context](project-v3.md#context), [Success and Acceptance](project-v3.md#success-and-acceptance) | DEL-01 | `figma-requirements.md` dan inventaris aset; `documented` |
-| REQ-08 | Form divalidasi di browser; newsletter tidak menyimpan atau mengirim data — [Mengakses akun](project-v3.md#mengakses-akun), [Berlangganan newsletter](project-v3.md#berlangganan-newsletter) | DEL-01 | Klarifikasi review pengguna; `user-intent`. Batas tanpa penyimpanan untuk Register diganti oleh REQ-09. |
+| REQ-08 | Form Login/Register divalidasi di browser; newsletter tidak menyimpan atau mengirim data — [Mengakses akun](project-v3.md#mengakses-akun), [Berlangganan newsletter](project-v3.md#berlangganan-newsletter) | DEL-01 | Klarifikasi review pengguna; `user-intent`. Batas tanpa penyimpanan untuk Register diganti oleh REQ-09; perilaku newsletter ditunda. |
 | REQ-09 | Beranda Public adalah awal; Register menyimpan data sementara di browser, Login memakai data itu, dan Login berhasil kembali ke Beranda Logged in dengan avatar box — [Alur Utama](project-v3.md#alur-utama), [Mengakses akun](project-v3.md#mengakses-akun) | DEL-01 | Klarifikasi terbaru pengguna; `user-intent`. `localStorage` diizinkan sebagai opsi. |
 | REQ-10 | Register berhasil tetap di halaman Register dan menampilkan pesan "Register Berhasil" — [Mengakses akun](project-v3.md#mengakses-akun) | DEL-01 | Klarifikasi lanjutan pengguna; `user-intent` |
+| REQ-11 | Dropdown kategori tampil saat hover dengan daftar dan gaya yang mengacu pada gambar terlampir — [Menjelajahi Beranda dan video course](project-v3.md#menjelajahi-beranda-dan-video-course) | DEL-01 | Klarifikasi pengguna `user-intent`; gambar terlampir `observed` |
 | SC-01 | Peninjau dapat memeriksa komponen wajib pada ketiga halaman di kedua ukuran browser dan membandingkan tampilan dengan template Figma — [Success and Acceptance](project-v3.md#success-and-acceptance) | OUT-01, REQ-01–REQ-04 | Misi dan klarifikasi review pengguna; `documented` + `user-intent` |
-| SC-02 | Peninjau dapat mengklik navigasi dan mengamati respons tombol di browser — [Success and Acceptance](project-v3.md#success-and-acceptance) | OUT-01, REQ-05 | Klarifikasi pengguna; `user-intent` |
+| SC-02 | Peninjau dapat menggunakan navigasi utama dan melihat dropdown kategori saat hover — [Success and Acceptance](project-v3.md#success-and-acceptance) | OUT-01, REQ-05, REQ-11 | Klarifikasi pengguna; `user-intent` |
 | SC-03 | Peninjau dapat memulai di Beranda Public, mendaftar dan melihat pesan sukses tanpa berpindah halaman, lalu masuk memakai data itu dan melihat Beranda Logged in dengan avatar box — [Success and Acceptance](project-v3.md#success-and-acceptance) | OUT-01, REQ-06, REQ-09, REQ-10 | Klarifikasi terbaru pengguna; `user-intent` |
 
 ## Cakupan heading
@@ -80,14 +84,14 @@ Pasangan dokumen: [Project Context v3](project-v3.md)
 | --- | --- | --- |
 | Context | satisfied | Deliverable HTML/CSS, penyimpanan sementara Register, dan peran Figma sebagai referensi jelas. |
 | Stakeholders and Governance | partial | Peran dan akses Beranda jelas; pihak yang memutuskan penerimaan website belum ditetapkan. |
-| Visi Produk | partial; to-confirm | Perjalanan utama Public sampai Login berhasil dan Beranda Logged in jelas; hasil tombol lain masih terbuka. |
+| Visi Produk | satisfied | Perjalanan utama Public sampai Login berhasil dan Beranda Logged in jelas; lima kontrol lain ditunda secara eksplisit. |
 | Definisi Domain | satisfied | Akun dan penggunaan data Register pada Login telah ditetapkan untuk simulasi browser; course dan minat newsletter tetap objek tampilan tahap ini. |
-| Business Workflows | partial | Alur akses utama termasuk pesan sukses Register jelas; hasil khusus untuk lupa password, Google, course, kategori, newsletter, dan avatar belum ditetapkan. |
+| Business Workflows | partial | Alur akses utama dan dropdown kategori pada hover jelas; pemicu hover, perilaku pemilihan, serta akses dropdown pada mobile belum ditetapkan. Lima kontrol lain ditunda. |
 | Success and Acceptance | partial | Perbandingan visual terhadap template Figma telah ditetapkan; toleransi perbedaan, aturan penutupan review, dan penanganan temuan belum disepakati. |
 
 ## Konfirmasi yang masih diperlukan
 
-1. **Respons kontrol lain:** ke halaman mana tombol newsletter mengarah? Untuk lupa password, Google, kategori, kartu course, dan avatar, apakah klik membuka tujuan tertentu atau cukup memberi perubahan yang terlihat di browser? Contoh perubahan lokal adalah pesan atau kategori aktif; contoh ini belum menjadi keputusan produk.
+1. **Dropdown kategori pada mobile:** hover tidak tersedia pada layar sentuh. Bagaimana pengguna membuka daftar kategori di mobile? Pemicu hover pada desktop dan hasil memilih kategori juga belum ditetapkan secara spesifik.
 2. **Penutupan review:** perbandingan visual desktop/mobile dengan template Figma telah disepakati dan Playwright dapat digunakan. Seberapa dekat tampilan harus mengikuti template, siapa yang menyetujui hasil akhir, dan bagaimana temuan dalam cakupan atau pengecualian ditangani? Kandidat aturan: kekurangan komponen wajib diperbaiki sebelum review ditutup, sedangkan permintaan baru dicatat terpisah.
 
 ## Pemicu peninjauan ulang
