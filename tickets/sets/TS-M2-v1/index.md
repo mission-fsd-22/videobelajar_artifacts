@@ -14,9 +14,9 @@
 | Batch | Ticket / work package | Outcome | State | Required predecessors | Parallel-safe work |
 | --- | --- | --- | --- | --- | --- |
 | 1 | [M2-WP03](../../M2-WP/M2-WP03.md) / `WP-03` | Register validates and commits one demo record, then reports success on Register | `approved` | `M1-WP02` approved; D-02 confirmed | None in M2 |
-| 2 | [M2-WP04](../../M2-WP/M2-WP04.md) / `WP-04` | Matching Login activates demo marker and Beranda avatar header | `awaiting_review` | `M1-WP01`, `M1-WP02`, `M2-WP03` approved; D-02 confirmed | None in M2 |
+| 2 | [M2-WP04](../../M2-WP/M2-WP04.md) / `WP-04` | Matching Login activates demo marker and Beranda avatar header | `approved` | `M1-WP01`, `M1-WP02`, `M2-WP03` approved; D-02 confirmed | None in M2 |
 
-`M2-WP03` → `H-M2-03` → `M2-WP04` → `H-M2-04` → M3 `WP-05`. The M2 tickets are sequential because Login consumes the Register record contract. M1 outputs are already approved, not repeated implementation work. M2-WP03 is approved; M2-WP04 has a GO checkpoint awaiting CK review and consumes its recorded handoff.
+`M2-WP03` → `H-M2-03` → `M2-WP04` → `H-M2-04` → M3 `WP-05`. The M2 tickets are sequential because Login consumes the Register record contract. M1 outputs are already approved, not repeated implementation work. M2-WP03 and M2-WP04 are approved; M2-WP04 consumes its recorded handoff.
 
 ## Entrypoint, endpoint, and activation graph
 
