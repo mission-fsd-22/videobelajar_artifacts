@@ -12,7 +12,7 @@ Tahap proyek saat ini menghasilkan halaman website dengan HTML dan CSS yang dapa
 
 **Logged in** adalah keadaan pengguna setelah Login berhasil memakai data yang didaftarkan dalam browser. Beranda menampilkan avatar box pada header untuk keadaan tersebut.
 
-Pembuat website menyiapkan tiga halaman untuk ditinjau di browser. Peninjau memeriksa kelengkapan konten, tampilan desktop dan mobile, serta perpindahan halaman dan respons kontrol.
+Pembuat website menyiapkan tiga halaman untuk ditinjau di browser. Pemilik kebutuhan meninjau hasil akhir dan memutuskan apakah review ditutup. Pemeriksaan mencakup kelengkapan konten, tampilan desktop dan mobile, serta perpindahan halaman dan respons kontrol dalam cakupan.
 
 ## Visi Produk
 
@@ -109,4 +109,6 @@ Peninjau dapat memeriksa Beranda dengan header berlogo dan tombol Login/Register
 
 Peninjau juga dapat membuka Login dan Register dari Beranda Public. Setelah Register berhasil, halaman Register tetap terbuka dan menampilkan pesan "Register Berhasil". Peninjau dapat membuka Login dan menggunakan data tadi; Login berhasil mengembalikan pengguna ke Beranda dengan avatar box, sedangkan data yang tidak cocok tidak menghasilkan keadaan Logged in. Perilaku klik kartu course, newsletter, dan avatar tidak menjadi syarat penerimaan tahap ini.
 
-Pemeriksaan menggunakan Playwright untuk membuka ketiga halaman pada ukuran desktop dan mobile, menjalankan alur navigasi dan form, serta mengambil tangkapan layar. Tangkapan layar dibandingkan secara visual dengan template Figma, termasuk penggunaan aset dan susunan komponen.
+Pemeriksaan menggunakan Playwright untuk membuka ketiga halaman pada ukuran desktop dan mobile, menjalankan alur navigasi dan form, serta mengambil tangkapan layar. Tangkapan layar dibandingkan secara visual dengan template Figma untuk memeriksa komponen wajib, aset, dan susunan utama. Perbedaan kecil pada jarak atau ukuran dapat diterima bila tampilan tetap jelas dan responsif serta disetujui pemilik kebutuhan.
+
+Kekurangan pada komponen atau alur yang disepakati diperbaiki sebelum hasil diterima. Perilaku yang ditandai ditunda tidak dihitung sebagai kekurangan tahap ini. Permintaan fungsi di luar cakupan dicatat terpisah sebagai kebutuhan baru. Pemilik kebutuhan meninjau bukti pemeriksaan dan menutup review setelah kekurangan dalam cakupan terselesaikan.
