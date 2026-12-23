@@ -22,7 +22,7 @@ Resolution: Project v4, Stack v2, and IC-v1 were aligned and committed in artifa
 | Work package / ticket | Outcome and state | Direct dependency | Batch |
 | --- | --- | --- | --- |
 | `WP-01` / [M1-WP01](../../M1-WP/M1-WP01.md) | Public Beranda shell; `approved` | None | 1, parallel-safe with `M1-WP02` |
-| `WP-02` / [M1-WP02](../../M1-WP/M1-WP02.md) | Login/Register pages; `ready` | None | 1, parallel-safe with `M1-WP01` |
+| `WP-02` / [M1-WP02](../../M1-WP/M1-WP02.md) | Login/Register pages; `awaiting_review` | None | 1, parallel-safe with `M1-WP01` |
 | `WP-07` / [M1-WP07](../../M1-WP/M1-WP07.md) | JSON-driven tabs/cards; `planned` | `M1-WP01` | 2 |
 | `WP-08` / [M1-WP08](../../M1-WP/M1-WP08.md) | Category filter; `planned` | `M1-WP01`, `M1-WP07` | 3 |
 
