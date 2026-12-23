@@ -11,22 +11,25 @@
 | Data/privasi | Hanya data contoh dipakai; penolakan storage tidak memicu sukses palsu | Skenario gagal storage dan catatan data uji | Perbaiki `WP-03`; jangan mengklaim auth nyata |
 | Operasi lokal | Halaman dan aset dibuka pada satu origin HTTP; Playwright menjalankan alur dari origin itu | URL dasar, versi Node/Playwright/browser, hasil run | Perbaiki penyajian/lingkungan lalu ulangi |
 | Batas scope | Kontrol deferred terlihat sesuai requirement tetapi tidak dinilai sebagai alur aktif | Catatan review yang mengecualikan perilaku deferred | Revisi penilaian; fungsi baru memerlukan Project Context baru |
+| CSP lokal (M4) | Header CSP dikirim oleh server HTTP lokal pada tiga HTML route; katalog, aset, filter, form, dan navigasi tetap bekerja tanpa pelanggaran tak terduga | Header mentah per route, teks policy, log pelanggaran browser, skenario positif/negatif desktop/mobile pada source commit M4 | Perbaiki `WP-09`/`WP-10` dan ulangi; jangan klaim aktivasi produksi tanpa pemeriksaan host |
 
 Tidak ada kebutuhan migrasi, API eksternal, monitoring produksi, atau rollback deployment pada tahap ini. Risiko perubahan UI ditangani dengan menjalankan ulang pemeriksaan terdampak. Screenshot tidak otomatis memutuskan kesesuaian visual; perbedaan kecil mengikuti aturan review Project v4.
+
+M4 menambahkan verifikasi header pada server lokal. Jalur produksi masih belum dipilih, sehingga hasil M4 lokal tidak menjadi bukti deployment produksi. Penyimpanan password demo di browser tetap batas risiko D-03 dan tidak berubah menjadi auth nyata karena CSP.
 
 ## Readiness board
 
 | Area | Status | Dasar |
 | --- | --- | --- |
 | Target produk dan outcome | complete | Instruksi JSON/filter dan acuan visual ada pada Project v4/Stack v2 |
-| Project state dan preservation | complete | Greenfield; tidak ada aplikasi live pada source commit |
+| Project state dan preservation | complete untuk baseline M4 | Greenfield pada planning awal; kode M1–M3 kini ada dan menjadi baseline regresi M4 |
 | Stack dan batas sistem | complete | Stack v2; HTTP satu origin, simulasi browser |
-| Arsitektur dan keputusan | complete untuk M2 | D-02 confirmed untuk M2; D-05–D-07 sudah direkonsiliasi |
-| Milestone dan dependensi | complete untuk M1 dan M2 | M1–M3, `WP-01`–`WP-08`; M2 `WP-03`/`WP-04` approved dan alur tersedia untuk M3 |
-| Data/integrasi/transisi | complete untuk perencanaan M2 | `localStorage` lintas restart browser dan reset browser context terisolasi menurut D-02; tidak ada backend/migrasi |
-| Bukti dan review | partial | Bukti dan keputusan [M1](../../checkpoints/M1-CLOSURE-001.md) dan [M2](../../checkpoints/M2-CLOSURE-001.md) tercatat; review lintas halaman dan penerimaan akhir tetap gerbang M3 |
+| Arsitektur dan keputusan | partial untuk M4 | D-02/D-03 tetap confirmed untuk demo; D-08 policy CSP proposed, host produksi belum dipilih |
+| Milestone dan dependensi | complete untuk rencana M4 lokal | M1–M3 achieved; M4 `WP-09` → `WP-10` masih candidate |
+| Data/integrasi/transisi | complete untuk demo lokal | `localStorage` tetap data demo menurut D-02/D-03; tidak ada backend/migrasi atau auth nyata |
+| Bukti dan review | partial untuk M4 | [M1](../../checkpoints/M1-CLOSURE-001.md), [M2](../../checkpoints/M2-CLOSURE-001.md), dan [M3](../../checkpoints/M3-CLOSURE-001.md) achieved; bukti header dan regresi M4 belum ada |
 
-**Implementation Context status:** M1 dan M2 `achieved` pada [M1 closure](../../checkpoints/M1-CLOSURE-001.md) dan [M2 closure](../../checkpoints/M2-CLOSURE-001.md). Project v4 dan Stack v2 tetap menjadi sumber keputusan JSON/filter, acuan visual, dan Jenis Kelamin. **Ticket-generation readiness:** M3 `ready` untuk `WP-05`/`WP-06`; alur M2 yang akan diuji tersedia dan bukti M2 mencatat origin, browser, serta code commit. Bukti akhir dan penerimaan produk tetap gerbang M3.
+**Implementation Context status:** M1–M3 `achieved` pada closure masing-masing; M4 `planned` untuk CSP lokal. Project v4 dan Stack v2 tetap menjadi sumber keputusan demo browser, JSON/filter, acuan visual, dan Jenis Kelamin. **Ticket-generation readiness:** `WP-09`/`WP-10` adalah kandidat M4 yang dapat dikembangkan menjadi tiket setelah policy dan bukti yang diwajibkan di M4 dirinci; aktivasi produksi menunggu target delivery yang dipilih.
 
 ## Approval-needed dan change triggers
 

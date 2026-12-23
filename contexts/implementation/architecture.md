@@ -81,6 +81,14 @@ Batas sistem: seluruh simulasi akun dan keadaan UI berada di browser satu origin
 - **Dampak:** M1 `WP-02`, M2 `WP-03`, M3 `WP-05`/`WP-06`; layout form, validasi, data demo, dan perbandingan visual desktop.
 - **Revisit:** Project Context yang diperbarui menetapkan field dan opsi ini sebagai aturan produk, atau pengguna mengubah opsi/keharusan field.
 
+### D-08 CSP untuk demo browser
+
+- **Pertanyaan/status:** Bagaimana membatasi sumber script, style, image, dan fetch tanpa memutus alur yang diterima? `proposed` untuk M4 berdasarkan permintaan pengguna; policy final dan aktivasi hanya sah setelah bukti `WP-10`.
+- **Arah keputusan:** terapkan CSP sebagai header respons HTTP pada jalur penyajian lokal yang benar-benar dipakai browser. Kandidat awal adalah `default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'none'; img-src 'self'; connect-src 'self'; base-uri 'none'; object-src 'none'; form-action 'self'` setelah `WP-09` menghapus kebutuhan `blob:`. Jangan mengizinkan inline script/style atau `unsafe-eval` hanya untuk meloloskan tes. Pertahankan satu origin dan perilaku M3.
+- **Bukti/alasan:** inspeksi kode pada commit `df2905abcef5330f420ec4f64e680a9cee997923` dan pemeriksaan Chrome eksploratif: tiga halaman berjalan dengan `img-src 'self' blob:`; tanpa `blob:` katalog gagal saat `verifyAssets` memakai `URL.createObjectURL`. Tidak ada header CSP pada `tests/serve.mjs`. Ini belum membuktikan host produksi.
+- **Dampak:** M4 `WP-09`/`WP-10`; jalur validasi aset, header HTTP, dan browser regression. D-02/D-03 tetap berlaku: CSP tidak mengubah kepemilikan identitas demo atau membuat password browser aman untuk akun nyata.
+- **Revisit:** hasil browser menunjukkan kebutuhan sumber tambahan yang sah, atau pengguna memilih host/deployment. Aktivasi produksi memerlukan observasi header pada host itu; auth nyata memerlukan Project/Stack Context baru.
+
 ## Riset yang relevan
 
 R-01, **apakah stack cukup untuk alur akun demo dan review?** Sumber: Project v4, Stack v2, supporting Stack v2, serta inventaris source commit di atas. Temuan `documented`/`observed`, keyakinan tinggi untuk perencanaan: stack dan aset sudah dipilih, kode aplikasi belum ada. Dampak: M1 dapat dimulai tanpa migrasi atau pilihan layanan baru. Versi Playwright/Node dan browser terpasang harus dicatat ulang saat `WP-05`; penelitian versi dan advisory awal berada di [supporting Stack v2](../stack/supporting-stack-v2.md#version-compatibility-and-advisory-evidence), bukan bukti bahwa dependensi kini terpasang.
