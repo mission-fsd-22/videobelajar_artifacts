@@ -1,10 +1,10 @@
 # TS-M1-v1 — M1 public pages
 
-- Status: `ready`
-- Artifact revision: 2
+- Status: `closed`; all tickets approved and M1 `achieved` in [closure 001](../../../checkpoints/M1-CLOSURE-001.md)
+- Artifact revision: 3
 - Selected milestone: `M1` (`WP-01`, `WP-02`, `WP-07`, `WP-08`)
 - Code repository: `https://github.com/mission-fsd-22/videobelajar.git`
-- Source code commit inspected: `3b7bd3cb6b5b4f96fb222436a3ccaa3b21b122d7`
+- Planning source code commit inspected: `3b7bd3cb6b5b4f96fb222436a3ccaa3b21b122d7`
 - Context baseline commit: `fd0b0f9630c267b9abf80c7fdfbdc6cebdf87842`
 - Source contexts: [Project v4](../../../contexts/project/project-v4.md), [Stack v2](../../../contexts/stack/stack-v2.md), [Implementation IC-v1](../../../contexts/implementation/index.md), [M1](../../../contexts/implementation/milestones/M1-public-pages.md)
 - Decisions and verification: [D-01, D-05–D-07](../../../contexts/implementation/architecture.md), [visual rules](../../../contexts/implementation/visual-rules.md), [verification readiness](../../../contexts/implementation/verification.md)
@@ -36,4 +36,4 @@ The frozen handoff is `H-M1-01` Beranda container → `H-M1-07` JSON-rendered ca
 - `M1-WP08`: active filter, use path `tab selection -> compare categories[].id/courses[].kategori -> visible cards and selected state`; predecessor `H-M1-07`.
 - `RD-M1-01` `reuse-existing`: `data/course-catalog.json` is the single existing master for both `M1-WP07` and `M1-WP08`; no second category list. `RD-M1-02` `keep-local`: Beranda course cards and account forms have different information and lifecycle; share established visual tokens/assets only, no generic card/form abstraction.
 - Security readiness: `SR-M1-01` browser input/output and JSON boundary in `M1-WP07`; `SR-M1-02` demo-account boundary in `M1-WP02`; `SR-M1-03` category state integrity in `M1-WP08`. UI readiness binds each ticket to [visual rules](../../../contexts/implementation/visual-rules.md), with scoped fresh captures at its code revision. Full cross-page Figma comparison remains M3.
-- `M1-WP07` is approved by [CK verification 002](../../../feedback/M1-WP07-CK-002-3d2b55d.md). `M1-WP02` is approved by [CK verification 002](../../../feedback/M1-WP02-CK-002-9fe0ff2.md). `M1-WP08` is eligible for GO. Each predecessor handoff must be present in the committed implementation and checkpoint before dependent GO begins.
+- All four tickets are approved. [M1 closure 001](../../../checkpoints/M1-CLOSURE-001.md) records the achieved milestone and its accepted handoffs at code commit `8d253d6b90a7ff96a1ca0531fb10779734caa4de`.

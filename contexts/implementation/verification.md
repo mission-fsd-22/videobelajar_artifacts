@@ -24,16 +24,16 @@ Tidak ada kebutuhan migrasi, API eksternal, monitoring produksi, atau rollback d
 | Arsitektur dan keputusan | partial | D-02 proposed untuk M2; D-05–D-07 sudah direkonsiliasi |
 | Milestone dan dependensi | complete untuk M1 | M1–M3, `WP-01`–`WP-08`; M1 memakai sumber aktif yang selaras |
 | Data/integrasi/transisi | partial | Kebijakan umur/reset data menunggu D-02; tidak ada backend/migrasi |
-| Bukti dan review | partial | Enam screenshot acuan telah tersedia dan diperiksa; hasil website serta keputusan review belum ada |
+| Bukti dan review | partial | Bukti dan keputusan M1 tercatat pada [closure](../../checkpoints/M1-CLOSURE-001.md); review lintas halaman dan penerimaan akhir tetap gerbang M3 |
 
-**Implementation Context status: `ready` untuk M1.** Project v4 dan Stack v2 memuat keputusan JSON/filter, acuan visual, dan Jenis Kelamin; source commit mengikat fixture dan screenshot. Ini bukan klaim bahwa website sudah diimplementasikan. **Ticket-generation readiness:** M1 `ready` untuk `WP-01`, `WP-02`, `WP-07`, `WP-08`; M2 `not-ready` sampai D-02 dikunci dan keluaran antarmuka M1 tersedia; M3 `not-ready` sampai alur yang akan diuji tersedia dan versi lingkungan pemeriksaan aktual dicatat.
+**Implementation Context status:** M1 `achieved` pada [closure decision](../../checkpoints/M1-CLOSURE-001.md). Project v4 dan Stack v2 tetap menjadi sumber keputusan JSON/filter, acuan visual, dan Jenis Kelamin. **Ticket-generation readiness:** M2 `not-ready` sampai D-02 dikunci; antarmuka M1 sudah tersedia. M3 `not-ready` sampai alur M2 yang akan diuji tersedia dan versi lingkungan pemeriksaan aktual dicatat.
 
 ## Approval-needed dan change triggers
 
 - **D-02:** putuskan umur/reset data dan state demo sebelum tiket `WP-03`/`WP-04`. Usulan `localStorage` dengan reset browser context saat pengujian selaras dengan Stack v2. Menunda keputusan aman selama M1; M2 tetap `not-ready` untuk pembuatan tiket.
 - **D-05:** Project v4 dan Stack v2 kini mewajibkan fixture JSON/filter tab dan menilai pemuatan pada origin yang sama. Perubahan struktur JSON kelak memicu penilaian ulang kontrak.
-- **D-06:** Project v4 kini memakai enam screenshot acuan sebagai dasar visual; ukuran viewport/frame asli belum semuanya dibuktikan dan hasil website belum ada. Untuk Beranda Public, header desktop memakai Login/Register, sedangkan menu header mobile memuat dua pilihan tersebut.
+- **D-06:** Project v4 memakai enam screenshot acuan sebagai dasar visual; ukuran viewport/frame asli belum semuanya dibuktikan. Bukti tampilan M1 tercatat pada closure, sedangkan perbandingan lintas halaman tetap gerbang M3. Untuk Beranda Public, header desktop memakai Login/Register, sedangkan menu header mobile memuat dua pilihan tersebut.
 - **D-07:** Project v4 memuat field Jenis Kelamin pada Register desktop/mobile dengan pilihan Wanita/Pria dan data demo saat submit. Screenshot desktop tidak menampilkan field itu, sehingga penambahannya adalah pengecualian visual yang disetujui pengguna.
 - Bila Project Context menambah akun nyata, perilaku kontrol deferred, atau layanan eksternal, revisi Project dan Stack Context, lalu nilai ulang arsitektur, paket, dan status `stale`.
-- Bila source code aplikasi muncul atau antarmuka M1 berbeda dari rencana, perbarui klasifikasi project state, dependensi, dan gerbang sebelum tiket M2.
+- Bila antarmuka M1 berubah dari hasil yang disetujui, nilai ulang dependensi dan gerbang sebelum tiket M2.
 - Bila bukti M3 gagal, milestone berstatus `revisiting` dan temuan kembali ke paket terkait; status `achieved` hanya setelah gerbang dan keputusan review terpenuhi.
