@@ -21,7 +21,7 @@ Resolution: Project v4, Stack v2, and IC-v1 were aligned and committed in artifa
 
 | Work package / ticket | Outcome and state | Direct dependency | Batch |
 | --- | --- | --- | --- |
-| `WP-01` / [M1-WP01](../../M1-WP/M1-WP01.md) | Public Beranda shell; `ready` | None | 1, parallel-safe with `M1-WP02` |
+| `WP-01` / [M1-WP01](../../M1-WP/M1-WP01.md) | Public Beranda shell; `awaiting_review` | None | 1, parallel-safe with `M1-WP02` |
 | `WP-02` / [M1-WP02](../../M1-WP/M1-WP02.md) | Login/Register pages; `ready` | None | 1, parallel-safe with `M1-WP01` |
 | `WP-07` / [M1-WP07](../../M1-WP/M1-WP07.md) | JSON-driven tabs/cards; `planned` | `M1-WP01` | 2 |
 | `WP-08` / [M1-WP08](../../M1-WP/M1-WP08.md) | Category filter; `planned` | `M1-WP01`, `M1-WP07` | 3 |
@@ -36,4 +36,4 @@ The frozen handoff is `H-M1-01` Beranda container → `H-M1-07` JSON-rendered ca
 - `M1-WP08`: active filter, use path `tab selection -> compare categories[].id/courses[].kategori -> visible cards and selected state`; predecessor `H-M1-07`.
 - `RD-M1-01` `reuse-existing`: `data/course-catalog.json` is the single existing master for both `M1-WP07` and `M1-WP08`; no second category list. `RD-M1-02` `keep-local`: Beranda course cards and account forms have different information and lifecycle; share established visual tokens/assets only, no generic card/form abstraction.
 - Security readiness: `SR-M1-01` browser input/output and JSON boundary in `M1-WP07`; `SR-M1-02` demo-account boundary in `M1-WP02`; `SR-M1-03` category state integrity in `M1-WP08`. UI readiness binds each ticket to [visual rules](../../../contexts/implementation/visual-rules.md), with scoped fresh captures at its code revision. Full cross-page Figma comparison remains M3.
-- Next eligible for GO: `M1-WP01`, `M1-WP02`. After `M1-WP01` is accepted, `M1-WP07`; after `M1-WP07`, `M1-WP08`. Each predecessor handoff must be present in the committed implementation and checkpoint before dependent GO begins.
+- Next eligible for GO: `M1-WP02`. `M1-WP01` awaits CK. After `M1-WP01` is accepted, `M1-WP07`; after `M1-WP07`, `M1-WP08`. Each predecessor handoff must be present in the committed implementation and checkpoint before dependent GO begins.
