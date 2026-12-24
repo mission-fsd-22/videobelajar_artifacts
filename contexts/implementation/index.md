@@ -15,6 +15,8 @@ Untuk M4, baca [M4 Google SSO](milestones/M4-google-sso.md), [D-09/D-10/D-12 dan
 
 ## Current execution
 
+Catatan kebutuhan baru yang belum masuk peta aktif tersedia di [M5 Newsletter & Footer](milestones/M5-newsletter-footer-scope-note.md). Catatan mengusulkan pemindahan CSP ke M6 saat konteks resmi diperbarui.
+
 - M1 **achieved** pada code commit `8d253d6b90a7ff96a1ca0531fb10779734caa4de`; [closure](../../checkpoints/M1-CLOSURE-001.md), `WP-01`/`WP-02`/`WP-07`/`WP-08` approved.
 - M2 **achieved** pada code commit `9018b69790f0f7d1daace2dd6eabc190381e4394`; [closure](../../checkpoints/M2-CLOSURE-001.md), `WP-03`/`WP-04` approved. Demo `localStorage` tetap berlaku.
 - M3 **achieved** pada code commit `df2905abcef5330f420ec4f64e680a9cee997923`; [closure](../../checkpoints/M3-CLOSURE-001.md), `WP-05`/`WP-06` approved. Inilah baseline regresi saat ini.
