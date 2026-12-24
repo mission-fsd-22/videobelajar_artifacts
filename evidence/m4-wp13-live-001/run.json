@@ -1,0 +1,15 @@
+{
+  "ticket": "M4-WP13",
+  "codeCommit": "23e6a96ba3522f93f12546c36ce27737c5d167dc",
+  "origin": "http://127.0.0.1:3000",
+  "nodeVersion": "v24.19.0",
+  "browser": "Firefox, version identified from API request User-Agent",
+  "fields": [
+    "timestamp",
+    "method",
+    "path",
+    "status",
+    "browserVersion"
+  ],
+  "privacy": "No screenshots, request bodies, cookies, tokens, or account fields are recorded."
+}
