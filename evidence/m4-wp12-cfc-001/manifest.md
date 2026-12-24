@@ -1,0 +1,24 @@
+# M4-WP12 CFC official-control evidence
+
+- Frozen target: `CK-001.a` from [CK-001](../../feedback/M4-WP12-CK-001-106411b.md), tracing to `AC-12-05` / `RC-12-05` in [M4-WP12-v3](../../tickets/M4-WP/M4-WP12-v3.md).
+- Code repository: `https://github.com/mission-fsd-22/videobelajar.git`; remediation code commit `8b090ebb665192af09be30abfa211d06ab501430` (parent is reviewed commit `106411b631ab54c010adb7adda06cb3aa01a4ef7`).
+- Capture origin: `http://127.0.0.1:3000`. The ChatGPT in-app browser loaded the production page modules, the official `https://accounts.google.com/gsi/client` script, and Google's provider iframe. No GIS response interception or callback injection was used for these four captures. The button was not activated, so no account or token data was captured.
+- Capture runtime: Windows, ChatGPT in-app browser. Its localhost request identified itself as `Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36`; the browser does not expose an independent full patch version in this capture interface. Node was `v24.19.0`. The browser user agent is also recorded by the local capture endpoint in each adjacent JSON receipt. Images were saved from `tab.screenshot({fullPage:true})` without image editing.
+- [Machine-readable capture ledger](captures.json) records each route, CSS viewport, image pixel size, control bounds, overflow observation, and SHA-256. A full-page image may be taller than the viewport and narrower by the scrollbar width; image dimensions are not substituted for viewport metadata.
+
+| Official GIS control | Exact CSS viewport | Full-page capture | Visual observation |
+| --- | --- | --- | --- |
+| Login desktop | `1440×900` | [login-desktop.jpg](official/login-desktop.jpg) | `Sign in with Google` centered below the divider; fully inside the form. |
+| Login mobile | `390×844` | [login-mobile.jpg](official/login-mobile.jpg) | Same provider button fits the narrow form; no horizontal overflow. |
+| Register desktop | `1440×900` | [register-desktop.jpg](official/register-desktop.jpg) | `Sign up with Google` follows the Register form and divider; full-page capture includes the below-fold button. |
+| Register mobile | `390×844` | [register-mobile.jpg](official/register-mobile.jpg) | Same provider button fits below the fields and divider; no horizontal overflow. |
+
+The accessibility tree identified the provider's `Sign In - Google Accounts` iframe on both routes. The control bounds stayed within the form and `document.documentElement.scrollWidth <= clientWidth` at all four viewport/route combinations. The actual button showed a visible blue focus outline on Login and Register desktop; on Register it remained focused and visibly outlined after resizing to `390×844`. The browser-only resize test in [the current controlled report](controlled/report.json) additionally checks focus retention and width on both routes with a test-scoped button; the real-provider observations above establish the visual behavior.
+
+## Source and comparison binding
+
+During this capture session, `node test-results/wp12-source-verify.cjs` returned exit `0`: the live server returned HTTP `200` and byte-identical content for the shared auth module, stylesheet, and Login/Register HTML and scripts. The [source verification result](source-verify.json) records all six SHA-256 values. No source edits followed that check. The code checkout was at `8b090eb`; its only other worktree entry was an unrelated untracked `docs/requirement/Untitled.png`, which was not served or included in the commit.
+
+The six stable visual references at the code commit are `docs/requirement/masuk-desktop.png`, `masuk-mobile.png`, `register-desktop.png`, `register-mobile.png`, `beranda-desktop.png`, and `beranda-mobile.png`. The first four show the same header, account-card hierarchy, field/button order, and Google choice after the divider. The official provider control differs materially from the Figma-style static image: it uses English `Sign in`/`Sign up` labels, Google's outline/logo treatment, and a centered maximum width of about `400px` instead of the full-width Indonesian button. On mobile it expands to the available form width without clipping. The Register desktop gender field is the already accepted requirement absent from that particular source screenshot. Safari status/address chrome in the mobile references was excluded from page comparison.
+
+The Beranda references are stable comparison sources for the header and avatar, which the three-file remediation did not alter. The original commit-bound [GO checkpoint](../../checkpoints/M4-WP12-GO-001.md) records avatar/dropdown and feedback captures; the new [WP12 controlled report](controlled/report.json) and [M3 active-Node report](m3/report.json) recheck the touched paths at `8b090eb`. Neither controlled report is substituted for the four actual-provider images above.
