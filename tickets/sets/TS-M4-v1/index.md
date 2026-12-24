@@ -40,3 +40,7 @@
 - `PF-M4-02`: `WP-12` consumes approved `H-M4-11` and its negative behavior before GO. `WP-13` consumes the active UI path, and Web Client ID plus registered origin must be available for the real-account exit gate. A controlled verifier cannot close that gate. This is an execution prerequisite, not an unresolved ticket design.
 - `PF-M4-03`: a request for sessions surviving restart or multiple server instances requires Stack/Implementation Context refresh before changing the memory-session contract.
 - Next eligible ticket: `M4-WP11` only, after normal GO selection against its locator. `M4-WP12` follows approved `H-M4-11`; `M4-WP13` follows approved `H-M4-11/H-M4-12` and needs external Google configuration to pass. M4 cannot be marked achieved until real Google evidence passes.
+
+## Supersession pointer
+
+This frozen revision is historical. [TS-M4-v2](../TS-M4-v2/index.md) is the effective set after D-12; it retains approved `M4-WP11` and points to effective revisions of `M4-WP12`/`M4-WP13`. The rows above describe the original planning state and are not current eligibility instructions.
