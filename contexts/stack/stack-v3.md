@@ -121,7 +121,7 @@ Rencana CSP yang dahulu bernomor M4 dan kini menjadi M5 harus mencakup Google Id
 | [CD-09 — Google valid dari Login atau Register](#cd-09-google-valid-dari-login-atau-register) | Token valid untuk Web Client ID aplikasi menghasilkan sesi dan Beranda Logged in. | Uji kontrak backend dan uji Google nyata. |
 | [CD-10 — Google gagal, batal, atau token tidak sah](#cd-10-google-gagal-batal-atau-token-tidak-sah) | Token salah audience, expiry, issuer, atau signature serta alur batal tidak membuat sesi. | Uji negatif backend/browser. |
 | [CD-11 — Reload dan Logout sesi Google](#cd-11-reload-dan-logout-sesi-google) | Reload mempertahankan sesi aktif; Logout dan reload tetap Public. | Uji cookie dan browser. |
-| [CD-12 — Logout dan regresi jalur demo](#cd-12-logout-dan-regresi-jalur-demo) | Demo login/logout tetap bekerja setelah SSO ditambah. | Regresi Playwright. |
+| [CD-12 — Logout dan regresi jalur demo](#cd-12-logout-dan-regresi-jalur-demo) | Demo login/logout tetap bekerja setelah SSO ditambah; perpindahan jalur masuk menunggu Logout. | Regresi dan guard kedua arah di Playwright. |
 | [CD-13 — Konfigurasi dan batas browser Google](#cd-13-konfigurasi-dan-batas-browser-google) | Browser memuat GIS dan popup pada origin terdaftar tanpa pelanggaran CSP/COOP. | Header, console, dan uji Google nyata. |
 
 Risiko tersisa: tidak ada Client ID saat perencanaan; sesi memori hilang saat proses restart; penyimpanan password demo tetap tidak aman untuk akun nyata; host produksi dan kebijakan CSP final belum dipilih.

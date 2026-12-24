@@ -46,7 +46,7 @@ Audit balik: setiap `CD-01`–`CD-13` memiliki sumber pada ledger, satu baris Ca
 | `CD-09` | Browser mengklaim identitas tanpa bukti tepercaya. | Token Google diverifikasi di backend sebelum sesi dibuat. | Hasil `user-intent`; cara verifikasi `documented`. |
 | `CD-10` | Token salah atau alur batal menghasilkan keadaan Logged in. | Kegagalan tidak menaikkan status sesi. | `user-intent`; contoh token buruk `inferred` dari batas keamanan. |
 | `CD-11` | Reload kehilangan sesi atau Logout hanya mengubah UI. | Sesi server dikenali saat reload dan dicabut saat Logout. | `user-intent`; mekanisme memori/cookie `selected`. |
-| `CD-12` | Jalur Google memutus demo atau Logout meninggalkan penanda demo. | Demo tetap berfungsi, kedua jalur kembali Public setelah Logout. | `user-intent`. |
+| `CD-12` | Jalur Google memutus demo, berpindah jalur tanpa Logout, atau Logout meninggalkan penanda demo. | Demo tetap berfungsi, UI mensyaratkan Logout sebelum berpindah jalur, dan kedua jalur kembali Public setelah Logout. | `user-intent`, ditegaskan pengguna saat perencanaan tiket M4. |
 | `CD-13` | Popup atau script Google terblokir origin/CSP. | Integrasi bekerja pada origin terdaftar dan policy browser yang diamati. | Kebutuhan `documented`; host produksi `unknown`. |
 
 ## Authentication Boundary and Selection Record
@@ -70,4 +70,4 @@ Alternatif yang dipertimbangkan: layanan auth terkelola dapat menangani sesi tet
 
 Simulasi konseptual: pengguna memilih Google di Login atau Register; Google memberi ID token ke browser; browser meneruskannya ke Node; library resmi memverifikasi token terhadap Web Client ID; Node membuat sesi memori dan cookie. Beranda membaca status sesi melalui batas backend yang dipilih Implementation Context. Avatar menampilkan Logout; server menghapus sesi dan cookie. Jalur demo tetap memakai storage browser dan Logout menghapus penanda demo. Ini adalah rancangan untuk diuji, bukan bukti Google telah bekerja.
 
-Pengujian lokal dengan token tiruan dapat membuktikan batas backend, kasus gagal, cookie, dan Logout tanpa Client ID. Uji Google nyata pada origin terdaftar tetap wajib sebelum SSO dinyatakan selesai. Implementation Context menentukan urutan transisi, kontrak antarmuka, CSRF, masa berlaku sesi, prioritas ketika demo dan Google sama-sama aktif, serta rencana CSP yang dahulu bernomor M4 dan kini M5. Tidak ada pemilihan host produksi pada Project v5.
+Pengujian lokal dengan token tiruan dapat membuktikan batas backend, kasus gagal, cookie, dan Logout tanpa Client ID. Uji Google nyata pada origin terdaftar tetap wajib sebelum SSO dinyatakan selesai. Implementation Context menentukan kontrak antarmuka, CSRF, masa berlaku sesi, penanganan state lama ketika demo dan Google sama-sama aktif, serta rencana CSP yang dahulu bernomor M4 dan kini M5. Urutan transisi UI telah dikonfirmasi pengguna: Logout wajib sebelum berpindah jalur. Tidak ada pemilihan host produksi pada Project v5.

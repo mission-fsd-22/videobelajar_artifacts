@@ -8,7 +8,7 @@
 | Sesi | Cookie opaque/HttpOnly menunjuk sesi memori; status bertahan saat reload, cookie hilang/invalid/expired tidak masuk; Logout mencabut server session dan cookie. Catat hasil HTTP/browser. | Kembali ke `WP-11`/`WP-12`. |
 | CSRF/origin | Pembentukan dan pengakhiran sesi menolak request origin yang tidak sah; atribut cookie diuji pada origin lokal yang dipakai. | Kembali ke `WP-11`. |
 | Alur UI | Login dan Register membuka pilihan Google; valid → Beranda Logged in; gagal/batal → Public. Avatar dropdown dapat dipakai keyboard/mouse; Logout Google dan demo → Public setelah reload. Capture desktop/mobile. | Kembali ke `WP-12`. |
-| Koeksistensi | Bila demo dan Google aktif bersamaan, Google menang; Logout mengakhiri keduanya. Data Register demo tersedia untuk login ulang. | Tinjau D-10 dan `WP-12`/`WP-13`. |
+| Transisi dua jalur | UI mencegah login jalur lain sebelum Logout; uji demo → Google dan Google → demo. Jika state lama menyisakan keduanya, Google yang diverifikasi menjadi tampilan sampai Logout. Logout mengakhiri keduanya dan data Register demo tetap tersedia. | Kembali ke D-10 dan `WP-12`/`WP-13`. |
 | Regresi M3 | Register/Login demo sukses/gagal, validasi, header, navigasi, JSON/filter, aset/kegagalan, dan tata letak desktop/mobile tetap lulus. | Kembali ke paket yang merusak seam. |
 | Integrasi nyata | Web Client ID dan authorized origin tersedia; uji browser dengan akun Google sungguhan membuktikan token → backend → sesi → reload/Logout. Simpan origin/versi/hasil tanpa credential. | M4 tetap terbuka; test double tidak menutup gate `WP-13`. |
 | CSP lokal | Setelah M4, server mengirim header pada tiga HTML route; cek GIS, popup/COOP, aset, API, form, katalog dan violation di browser. | Kembali ke `WP-09`/`WP-10`; M5 tetap planned sampai gerbang lulus. |
@@ -20,7 +20,7 @@
 | Target dan scope | complete | Project v5 menetapkan SSO jalur kedua, Logout kedua jalur, tanpa DB akun. |
 | Project state | complete | Existing-code: M1–M3 achieved, demo dan katalog menjadi baseline preservasi. |
 | Stack/batas trust | complete untuk rencana | Stack v3 memilih Node, GIS, library resmi, dan sesi memori; detail kontrak pada WP-11. |
-| Keputusan | partial | D-09 confirmed; D-10 prioritas state dan D-11 policy CSP masih proposed. |
+| Keputusan | complete untuk M4 | D-09 dan D-10 confirmed; D-11 policy CSP M5 masih proposed. |
 | Paket/dependensi | complete untuk peta kandidat | [M4](milestones/M4-google-sso.md) dan [M5 CSP](milestones/M5-csp-hardening.md) memetakan WP-09–WP-13. |
 | Integrasi eksternal | blocked untuk exit M4 | Web Client ID dan authorized origin belum tersedia. |
 | Bukti | pending | Belum ada kode backend, tes SSO, atau header CSP; closure M3 adalah baseline. |
@@ -29,7 +29,7 @@
 
 ## Approval-needed dan change triggers
 
-- **D-10 proposed:** prioritas Google saat dua jalur aktif dan Logout mengakhiri kedua penanda masuk adalah interpretasi agar hasil Public setelah Logout konsisten. Jika pemilik produk menghendaki switch akun, revisi sebelum menerima WP-12.
+- **D-10 confirmed:** pengguna memilih Logout wajib sebelum berpindah antara demo dan Google. WP-12/13 membuktikan guard kedua arah dan penanganan state lama; perubahan ke switch langsung memerlukan revisi konteks.
 - **D-11 proposed:** policy CSP persisnya ditentukan dari resource nyata; produksi memerlukan host dan pemeriksaan header tersendiri.
 - **Konfigurasi Google:** Web Client ID dan authorized origin harus diberikan/dibuat sebelum gate `WP-13`; ketiadaannya tidak menghalangi pekerjaan backend lokal dan UI terisolasi.
 - Perubahan kebutuhan sesi lintas restart/multi-instance, database akun, protected course, atau hosting memicu revisi Project/Stack/arsitektur dan edge paket sebelum tiket terkait dijalankan.

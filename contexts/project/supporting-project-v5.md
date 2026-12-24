@@ -15,6 +15,7 @@ Revisi v5 menambahkan tahap Google SSO nyata setelah penyelesaian tahap website.
 ## Sumber dan batas bukti
 
 - Pengguna menetapkan Google SSO sebagai target tahap baru dan meminta Project/Stack Context diperbarui sebelum Implementation Context. Pengguna memilih mempertahankan login demo, hanya memerlukan sesi login tanpa database akun, dan memilih backend Node sederhana milik proyek untuk verifikasi dan sesi. **Claim state:** `user-intent` pada percakapan saat ini.
+- Saat perencanaan tiket M4, pengguna memilih **mencegah perpindahan antara login demo dan Google sampai Logout** setelah dijelaskan bahwa penanda demo dapat tersisa di `localStorage` ketika sesi Google terbentuk. Ini mengganti arah D-10 yang sebelumnya mengizinkan dua keadaan aktif melalui UI dan memprioritaskan Google. **Claim state:** `user-intent` pada percakapan saat ini.
 - Source code commit v5 masih menjalankan login demo di `login/login.js`, `register/register.js`, `demo-state.js`, dan Beranda `main.js`; tombol Google pada kedua halaman ditandai belum tersedia. **Claim state:** `observed`. Tidak ada implementasi SSO dalam commit ini.
 - [Google Identity Services integration](https://developers.google.com/identity/gsi/web/guides/integrate) menyatakan bukti identitas dikirim dari browser ke server untuk divalidasi, kemudian aplikasi mengelola sesi sendiri. [Google setup](https://developers.google.com/identity/gsi/web/guides/get-google-api-clientid) mensyaratkan Web Client ID dan authorized origin. **Claim state:** `documented`; ini bukti kebutuhan integrasi, bukan keputusan produk tambahan.
 
@@ -63,6 +64,7 @@ Revisi v5 menambahkan tahap Google SSO nyata setelah penyelesaian tahap website.
 | SSO cukup membentuk sesi; database akun belum diperlukan. | Jawaban pengguna pada percakapan saat ini | Tidak ada penyimpanan akun/profil Google yang dijanjikan pada tahap ini. |
 | Backend Node milik proyek mengelola verifikasi dan sesi. | Jawaban pengguna pada percakapan saat ini | Mengubah batas lama tanpa backend; Stack Context harus memilih kemampuan yang mendukungnya. |
 | Alur Google valid membuka Beranda Logged in dan bertahan saat reload; gagal/batal tetap Public. Avatar menyediakan dropdown Logout bagi demo dan Google. | Konfirmasi dan koreksi pengguna pada percakapan saat ini | Menetapkan hasil SSO dan akhir siklus sesi; mengganti penundaan perilaku avatar untuk tahap baru. |
+| Perpindahan demo ↔ Google memerlukan Logout terlebih dahulu; Logout mengakhiri kedua keadaan masuk dan mempertahankan data Register demo. | Jawaban pengguna saat perencanaan tiket M4 | Menetapkan transisi UI satu jalur aktif; mengganti usulan D-10 sebelum tiket WP-12 dibekukan. |
 
 ## Hasil pemeriksaan dan penalaran
 
@@ -112,8 +114,8 @@ Revisi v5 menambahkan tahap Google SSO nyata setelah penyelesaian tahap website.
 | REQ-17 | Tahap SSO memakai backend Node milik proyek dan tidak menyimpan akun/profil Google dalam database — [Definisi Domain](project-v5.md#definisi-domain), [Success and Acceptance](project-v5.md#success-and-acceptance) | DEL-02 | Jawaban pengguna; `user-intent` |
 | SC-05 | Login/Daftar dengan Google yang valid menghasilkan Beranda Logged in dan sesi tetap dikenali setelah reload; kegagalan atau pembatalan tidak menghasilkan sesi — [Success and Acceptance](project-v5.md#success-and-acceptance) | OUT-02, REQ-15–REQ-17 | Konfirmasi pengguna; `user-intent`. |
 | SC-06 | Alur demo Register/Login tetap bekerja setelah SSO ditambahkan — [Success and Acceptance](project-v5.md#success-and-acceptance) | OUT-01, OUT-02, REQ-09, REQ-15 | Jawaban pengguna untuk mempertahankan demo; `user-intent` |
-| REQ-18 | Dropdown avatar menyediakan Logout untuk login demo dan Google — [Mengakses akun](project-v5.md#mengakses-akun), [Menjelajahi Beranda](project-v5.md#menjelajahi-beranda-dan-video-course) | DEL-02 | Koreksi pengguna; `user-intent`, menyupersesi penundaan aksi avatar. |
-| SC-07 | Logout kedua jalur mengembalikan Beranda Public dan tetap Public setelah reload — [Success and Acceptance](project-v5.md#success-and-acceptance) | OUT-02, REQ-18 | Koreksi pengguna; `user-intent` untuk Logout, hasil Public adalah konsekuensi alur yang dikonfirmasi. |
+| REQ-18 | Dropdown avatar menyediakan Logout untuk login demo dan Google; perpindahan jalur masuk mensyaratkan Logout lebih dulu — [Mengakses akun](project-v5.md#mengakses-akun), [Menjelajahi Beranda](project-v5.md#menjelajahi-beranda-dan-video-course) | DEL-02 | Koreksi dan keputusan pengguna saat tiket M4; `user-intent`, menyupersesi penundaan aksi avatar dan usulan switch langsung. |
+| SC-07 | Percobaan berpindah demo ↔ Google sebelum Logout tidak mengganti keadaan akun; Logout kedua jalur mengembalikan Beranda Public setelah reload sambil mempertahankan data Register demo — [Success and Acceptance](project-v5.md#success-and-acceptance) | OUT-02, REQ-18 | Koreksi dan keputusan pengguna saat tiket M4; `user-intent`. |
 
 ## Cakupan heading
 

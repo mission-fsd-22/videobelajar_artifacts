@@ -13,7 +13,7 @@ End product tahap baru adalah website tiga halaman yang tetap menampilkan Berand
 | Seam saat ini | Perlakuan tahap SSO | Bukti penerimaan |
 | --- | --- | --- |
 | Register/Login demo dan `localStorage` | Pertahankan alur dan data contoh; tambahkan penghapusan penanda masuk saat Logout. Jangan menganggapnya identitas tepercaya. | Regresi sukses/gagal demo dan Logout/reload. |
-| Header Beranda Public/Logged in | Perluas sumber keadaan untuk sesi Google; prioritaskan sesi Google ketika keduanya ada. Avatar menjadi kontrol dropdown Logout. | Capture desktop/mobile untuk Public, demo, Google, dan setelah keluar. |
+| Header Beranda Public/Logged in | Perluas sumber keadaan untuk sesi Google; cegah perpindahan jalur masuk sampai Logout. Avatar menjadi kontrol dropdown Logout. | Capture desktop/mobile untuk Public, demo, Google, dan setelah keluar; uji percobaan berpindah jalur. |
 | Tiga halaman dan aset Figma | Pertahankan struktur/responsivitas; integrasikan tombol resmi Google tanpa menyamakan gambar statis dengan SSO. | Perbandingan visual dan uji keyboard/popup. |
 | Katalog JSON/filter dan validasi gambar | Pertahankan perilaku; M5 dapat menghapus penggunaan `blob:` secara terpisah. | Seluruh tab dan kegagalan muat masih benar. |
 | `tests/serve.mjs` | Tetap dapat menjadi harness M3; jalur SSO memerlukan HTTP backend yang melayani aplikasi dan antarmuka sesi pada origin yang sama. | Tes mengakses server yang benar, bukan mock static server untuk klaim SSO nyata. |
@@ -22,7 +22,7 @@ End product tahap baru adalah website tiga halaman yang tetap menampilkan Berand
 
 - **Batas trust:** Google Identity Services memberi bukti identitas ke browser. Browser menyampaikannya ke backend Node. Backend menggunakan library resmi untuk memverifikasi token terhadap Web Client ID sebelum membuat sesi. Identitas Google di dalam sesi memakai `sub`; e-mail hanya informasi tampilan bila diperlukan.
 - **Keadaan sesi:** sesi Google adalah state di memori Node yang dirujuk cookie opaque `HttpOnly`. Reload memakai cookie yang masih berlaku; Logout mencabut sesi server dan menghapus cookie. Restart proses mengakhiri sesi. Tidak ada store bersama atau database pada tahap ini.
-- **Koeksistensi:** akun demo dan penanda masuknya tetap di browser. Ketika sesi Google dan penanda demo sama-sama ada, tampilan mengikuti sesi Google. Logout mengakhiri sesi Google dan menghapus penanda demo, sehingga Beranda pasti Public. Data Register demo dapat tetap ada untuk login ulang.
+- **Transisi dua jalur:** akun demo dan penanda masuknya tetap di browser. UI tidak memulai login Google saat demo masih masuk atau login demo saat sesi Google masih berlaku; pengguna harus Logout dulu. Logout mencabut sesi Google bila ada dan menghapus penanda demo bila ada, sehingga Beranda Public. Data Register demo tetap ada untuk login ulang. Jika kedua keadaan ditemukan akibat state lama atau request di luar UI, sesi server Google tetap menjadi sumber identitas tepercaya yang ditampilkan sampai Logout; UI tidak membuat overlap baru.
 - **Antarmuka:** tiga halaman, aset, katalog, dan batas auth tetap pada satu origin HTTP. Bentuk route, payload, cookie, masa berlaku, dan penanganan error ditetapkan saat ticket design tanpa mengubah keputusan trust.
 - **Keamanan browser:** request pembentukan dan pengakhiran sesi harus menolak origin/CSRF yang tidak sah. Cookie membutuhkan atribut yang sesuai untuk lingkungan. Google GIS dapat membutuhkan CSP/COOP yang berbeda dari kandidat lama M4 CSP; policy final harus diuji dari header respons server dengan Google sungguhan.
 - **Bukti:** tes lokal dengan verifier yang dapat dikendalikan membuktikan kontrak token/sesi, termasuk negatif. Ini tidak menggantikan uji Google sungguhan setelah Web Client ID tersedia. Screenshot dan regresi M3 tetap menjadi dasar tampilan.
@@ -49,10 +49,10 @@ End product tahap baru adalah website tiga halaman yang tetap menampilkan Berand
 
 ### D-10 Prioritas state dan Logout dua jalur
 
-- **Status:** `proposed` sebagai konsekuensi teknis dari kewajiban Logout kedua jalur.
-- **Arah:** sesi Google yang valid menang atas penanda demo bila keduanya ada; Logout mencabut sesi Google dan menghapus penanda demo. Data Register demo tetap ada untuk login ulang.
-- **Dampak:** M4 `WP-12`/`WP-13`; tanpa aturan ini header dapat tetap Logged in setelah Logout.
-- **Revisit:** bukti UI atau keputusan produk menghendaki perpindahan akun tanpa keluar dari jalur lain.
+- **Status:** `confirmed` oleh pilihan pengguna saat perencanaan tiket M4; arah lama yang mengizinkan perpindahan tanpa Logout diganti.
+- **Keputusan:** UI menolak memulai jalur masuk lain selagi demo atau Google masih masuk; pengguna harus Logout lebih dulu. Logout mencabut sesi Google bila ada dan menghapus penanda demo bila ada, tetapi mempertahankan data Register demo. Bila state lama atau request di luar UI meninggalkan kedua keadaan sekaligus, sesi Google yang diverifikasi backend mendapat prioritas tampilan sampai Logout; UI tidak boleh membuat overlap melalui alur normal.
+- **Dampak:** M4 `WP-12`/`WP-13`; uji guard kedua arah, state overlap lama, Logout/reload dan data Register demo. Backend tetap tidak mempercayai penanda demo dan tidak dapat menggunakannya untuk memutuskan penerbitan sesi Google.
+- **Revisit:** keputusan produk kemudian mengizinkan perpindahan akun tanpa Logout atau mengubah penanganan state overlap lama.
 
 ### D-11 CSP setelah integrasi Google
 
