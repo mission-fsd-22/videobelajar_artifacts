@@ -1,0 +1,73 @@
+# Supporting Stack Context — videobelajar dengan Google SSO
+
+Pasangan dokumen: [Stack Context v3](stack-v3.md). Sumber proyek: [Project Context v5](../project/project-v5.md) dan [supporting v5](../project/supporting-project-v5.md).
+
+| Metadata | Nilai |
+| --- | --- |
+| Revisi / format | v3 / `create-stack-context@v5` |
+| Status | `ready` untuk perencanaan; uji Google nyata menunggu Client ID |
+| Code repository / source commit | `https://github.com/mission-fsd-22/videobelajar.git` / `df2905abcef5330f420ec4f64e680a9cee997923` |
+| Pemeriksaan sumber eksternal | 2026-12-24 UTC |
+
+Revisi v3 mengubah peran Node dari runtime tes menjadi runtime backend juga, menambahkan Google Identity Services, library verifikasi token, dan sesi memori yang dapat dicabut saat Logout. [Stack v2](stack-v2.md) tetap menjadi riwayat baseline browser/demo. Tidak ada implementasi Google pada source commit yang terikat di atas.
+
+## Source-to-Case Coverage Ledger
+
+| Sumber Project v5 | Aturan atau batas material | Disposisi |
+| --- | --- | --- |
+| `OUT-01`, `DEL-01` | Tiga halaman responsif dan alur Public/demo yang sudah diterima. | `CD-01`–`CD-08`, `CD-12`. |
+| `REQ-01`, `REQ-02` | Kontrol Login/Register, termasuk pilihan Google. | `CD-02`, `CD-04`, `CD-05`, `CD-09`, `CD-10`. |
+| `REQ-03`, `REQ-04`, `REQ-07`, `REQ-13` | Konten Beranda, viewport, dan aset Figma. | `CD-05`, `CD-07`. |
+| `REQ-05`, `REQ-06` | Navigasi dan header Public/Logged in. | `CD-01`, `CD-03`, `CD-11`, `CD-12`. |
+| `REQ-08` | Validasi browser dan newsletter tanpa penyimpanan. | `CD-02`, `CD-04`, `CD-06`. |
+| `REQ-09`, `REQ-10`, `SC-03` | Register/Login demo dan hasil sukses/gagal. | `CD-02`, `CD-03`, `CD-04`, `CD-12`. |
+| `REQ-11` | Dropdown kategori hover ditunda. | `CD-06`. |
+| `REQ-12`, `SC-02` | JSON kategori/course dan filter tab. | `CD-08`. |
+| `REQ-14` | Jenis Kelamin pada Register desktop/mobile. | `CD-02`, `CD-05`; tidak menambah pilihan teknologi. |
+| `SC-01`, `SC-04` | Playwright, visual Figma, dan keputusan review. | `CD-05`, `CD-07`. |
+| `OUT-02`, `DEL-02` | Google SSO nyata melalui backend Node dan sesi tanpa database. | `CD-09`–`CD-13`. |
+| `REQ-15` | Google sebagai jalur kedua, demo tetap ada. | `CD-09`, `CD-12`. |
+| `REQ-16` | Verifikasi identitas mendahului sesi. | `CD-09`, `CD-10`. |
+| `REQ-17` | Backend Node dan tanpa database akun. | `CD-09`, `CD-11`, `CD-13`. |
+| `REQ-18`, `SC-07` | Dropdown avatar Logout untuk Google dan demo. | `CD-11`, `CD-12`. |
+| `SC-05` | Google valid/gagal, reload, dan Beranda Logged in/Public. | `CD-09`–`CD-11`. |
+| `SC-06` | Alur demo tetap bekerja. | `CD-12`. |
+| Project v5, Definisi Domain | Akun demo, identitas Google, sesi, course, minat newsletter. | `CD-02`–`CD-04`, `CD-08`–`CD-12`; newsletter `CD-06`. |
+| Project v5, Business Workflows | Alur utama, akses akun, Beranda, newsletter, arah modul. | `CD-01`–`CD-13`; tidak ada case tambahan untuk nama menu. |
+| Project v5, Success and Acceptance | Review tahap awal dan SSO; Client ID belum tersedia. | `CD-07`, `CD-09`–`CD-13`. |
+
+Audit balik: setiap `CD-01`–`CD-13` memiliki sumber pada ledger, satu baris Case Handling, dan satu skenario validasi di [Stack v3](stack-v3.md). Semua pilihan pada Stack Overview dipakai oleh case. Tidak ada sumber Project v5 yang tidak mendapat disposisi. Kasus CSP adalah konsekuensi teknis integrasi Google, bukan fitur produk baru.
+
+## Drivers, Guarantees, and Claim States
+
+| Case | Kegagalan material | Jaminan yang dibutuhkan | Claim state |
+| --- | --- | --- | --- |
+| `CD-01`–`CD-08` | Perilaku website awal berubah setelah SSO ditambah. | Alur, katalog, aset, dan tampilan yang diterima tetap bekerja. | `user-intent` dan `observed` pada source; risiko regresi `inferred`. |
+| `CD-09` | Browser mengklaim identitas tanpa bukti tepercaya. | Token Google diverifikasi di backend sebelum sesi dibuat. | Hasil `user-intent`; cara verifikasi `documented`. |
+| `CD-10` | Token salah atau alur batal menghasilkan keadaan Logged in. | Kegagalan tidak menaikkan status sesi. | `user-intent`; contoh token buruk `inferred` dari batas keamanan. |
+| `CD-11` | Reload kehilangan sesi atau Logout hanya mengubah UI. | Sesi server dikenali saat reload dan dicabut saat Logout. | `user-intent`; mekanisme memori/cookie `selected`. |
+| `CD-12` | Jalur Google memutus demo atau Logout meninggalkan penanda demo. | Demo tetap berfungsi, kedua jalur kembali Public setelah Logout. | `user-intent`. |
+| `CD-13` | Popup atau script Google terblokir origin/CSP. | Integrasi bekerja pada origin terdaftar dan policy browser yang diamati. | Kebutuhan `documented`; host produksi `unknown`. |
+
+## Authentication Boundary and Selection Record
+
+Pengguna memilih backend Node milik proyek, library resmi Google untuk verifikasi, sesi di Node, dan tanpa database akun. Karena itu identitas dan sesi Google **independen dari platform auth terkelola**. Jalur demo tetap menggunakan `localStorage` dan tidak diberi otoritas server. `selected`: Google Identity Services, `google-auth-library`, dan sesi memori dengan cookie opaque. `excluded`: menganggap isi token yang hanya didekode browser sebagai bukti identitas. `deferred`: database akun, store sesi bersama, dan penyatuan identitas demo/Google.
+
+Alternatif yang dipertimbangkan: layanan auth terkelola dapat menangani sesi tetapi bertentangan dengan pilihan backend Node milik proyek; verifikasi JWT buatan sendiri menambah risiko implementasi dibanding library resmi; cookie sesi bertanda tangan tanpa state server lebih mudah dipertahankan saat restart tetapi Logout tidak dapat langsung mencabut salinan cookie yang telah diambil. Sesi memori dipilih untuk Logout yang dapat dicabut tanpa database, dengan konsekuensi semua sesi berakhir saat server restart.
+
+## Version, Compatibility, and Advisory Evidence
+
+| Pilihan | Bukti dan batas |
+| --- | --- |
+| Node.js 24.x LTS | [Jadwal rilis resmi](https://nodejs.org/en/about/previous-releases) menyatakan 24.x masih LTS pada 2026-12-24. Stack v2 mencatat [rilis keamanan 24.24.0](https://nodejs.org/en/blog/release/v24.24.0). Runtime lokal yang diamati `v24.19.0`, sehingga instalasi/eksekusi perlu diselaraskan sebelum klaim versi target. |
+| Playwright Test 1.66.1 | `package.json` pada source commit mengunci 1.66.1; Stack v2 telah memeriksa kompatibilitas Node 24. Regresi harus dijalankan ulang pada runtime sebenarnya. |
+| Google Identity Services | [Setup resmi Google](https://developers.google.com/identity/gsi/web/guides/get-google-api-clientid) mewajibkan Web Client ID dan origin; script dilayani Google dan tidak dipin oleh proyek. Dokumen yang sama mencatat kebutuhan CSP/COOP yang mungkin berbeda menurut UX/browser. |
+| google-auth-library 11.x | [Dokumentasi verifikasi Google](https://developers.google.com/identity/gsi/web/guides/verify-google-id-token) merekomendasikan library client. [Package sumber resmi](https://github.com/googleapis/google-cloud-node/blob/main/core/packages/google-auth-library-nodejs/package.json) mencatat 11.0.0 dengan Node `>=22`; [Open Source Insights](https://deps.dev/npm/google-auth-library) melaporkan 11.4.1 pada 2026-12-14. Kesesuaian Node 24 masuk dalam rentang; 11.4.1 perlu dikunci dan diuji pada tahap implementasi. |
+| Advisory | [Open Source Insights](https://deps.dev/npm/google-auth-library) tidak melaporkan advisory langsung untuk 11.4.1 tetapi gagal memuat dependency advisory; ini bukan bukti bebas kerentanan transitif. Audit dependency saat install menjadi gerbang implementasi. |
+| Browser HTML/CSS/JavaScript | Pilihan baseline dari Stack v2; Google GIS memerlukan pengujian browser pada origin yang benar. |
+
+## Simulation, Validation, and Handoff
+
+Simulasi konseptual: pengguna memilih Google di Login atau Register; Google memberi ID token ke browser; browser meneruskannya ke Node; library resmi memverifikasi token terhadap Web Client ID; Node membuat sesi memori dan cookie. Beranda membaca status sesi melalui batas backend yang dipilih Implementation Context. Avatar menampilkan Logout; server menghapus sesi dan cookie. Jalur demo tetap memakai storage browser dan Logout menghapus penanda demo. Ini adalah rancangan untuk diuji, bukan bukti Google telah bekerja.
+
+Pengujian lokal dengan token tiruan dapat membuktikan batas backend, kasus gagal, cookie, dan Logout tanpa Client ID. Uji Google nyata pada origin terdaftar tetap wajib sebelum SSO dinyatakan selesai. Implementation Context akan menentukan urutan transisi, kontrak antarmuka, CSRF, masa berlaku sesi, prioritas ketika demo dan Google sama-sama aktif, serta peninjauan ulang M4 CSP. Tidak ada pemilihan host produksi pada Project v5.
