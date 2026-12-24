@@ -1,0 +1,1307 @@
+{
+  "ticket": "M3-WP05",
+  "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+  "origin": "http://127.0.0.1:4173",
+  "nodeVersion": "v24.19.0",
+  "playwrightVersion": "1.66.1",
+  "browserVersion": "159.0.8154.113",
+  "browserChannel": "chrome",
+  "viewports": {
+    "desktop": {
+      "width": 1440,
+      "height": 900
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844
+    }
+  },
+  "scenarios": [
+    {
+      "scenarioId": "public-desktop",
+      "viewport": "desktop",
+      "storageSetup": "fresh context, empty storage",
+      "result": "pass",
+      "requests": [
+        "http://127.0.0.1:4173/",
+        "http://127.0.0.1:4173/assets/hero.jpg",
+        "http://127.0.0.1:4173/styles.css",
+        "http://127.0.0.1:4173/main.js",
+        "http://127.0.0.1:4173/assets/videobelajar-logo.svg",
+        "http://127.0.0.1:4173/assets/menu-icon.svg",
+        "http://127.0.0.1:4173/assets/profile-avatar.png",
+        "http://127.0.0.1:4173/assets/footer-arrow-right.svg",
+        "http://127.0.0.1:4173/demo-state.js",
+        "http://127.0.0.1:4173/api/session",
+        "http://127.0.0.1:4173/data/course-catalog.json",
+        "http://127.0.0.1:4173/assets/CTA_Banner.jpg",
+        "http://127.0.0.1:4173/assets/course-cover-03.jpg",
+        "blob:http://127.0.0.1:4173/124508c4-0cd6-47c4-bfdc-ec0c005b27a9",
+        "http://127.0.0.1:4173/assets/social-linkedin.svg",
+        "http://127.0.0.1:4173/assets/social-facebook.svg",
+        "http://127.0.0.1:4173/assets/social-instagram.svg",
+        "http://127.0.0.1:4173/assets/social-twitter.svg",
+        "http://127.0.0.1:4173/assets/instructor-avatar-01.png",
+        "blob:http://127.0.0.1:4173/9facbce0-47f4-4993-931e-f6e7fd6bf708",
+        "http://127.0.0.1:4173/assets/course-cover-01.jpg",
+        "blob:http://127.0.0.1:4173/6a42a1db-6081-4bb4-8451-695c73f5b4e9",
+        "http://127.0.0.1:4173/assets/instructor-avatar-02.png",
+        "blob:http://127.0.0.1:4173/65de3f31-e502-4f9d-a9a3-09adc1df09c1",
+        "http://127.0.0.1:4173/assets/course-cover-02.jpg",
+        "blob:http://127.0.0.1:4173/e51c3f05-04bc-4cf4-b731-caeeea9ac383",
+        "http://127.0.0.1:4173/assets/instructor-avatar-03.png",
+        "blob:http://127.0.0.1:4173/3198d6eb-4cdc-4c66-b867-2db3ee1fba9e",
+        "http://127.0.0.1:4173/assets/course-cover-04.jpg",
+        "blob:http://127.0.0.1:4173/66f095cb-db27-443d-acea-2f4d8316ba16",
+        "http://127.0.0.1:4173/assets/instructor-avatar-04.png",
+        "blob:http://127.0.0.1:4173/5e9a2b07-a17c-4ce6-a7f8-21d4e52a364f",
+        "http://127.0.0.1:4173/assets/course-cover-05.jpg",
+        "blob:http://127.0.0.1:4173/3be62dfa-929a-41c5-a5a0-80f3c298c1a5",
+        "http://127.0.0.1:4173/assets/instructor-avatar-05.png",
+        "blob:http://127.0.0.1:4173/489a58d2-7639-44e9-9de7-041bed4c8ca2",
+        "http://127.0.0.1:4173/assets/course-cover-06.jpg",
+        "blob:http://127.0.0.1:4173/3d7255e8-ad5d-4d05-a985-82c7c183c458",
+        "http://127.0.0.1:4173/assets/instructor-avatar-06.png",
+        "blob:http://127.0.0.1:4173/60e66cfd-eed4-4168-b59a-278c90378747",
+        "http://127.0.0.1:4173/assets/course-cover-07.jpg",
+        "blob:http://127.0.0.1:4173/83961635-e775-4bc5-bb5f-69c96125e8e1",
+        "http://127.0.0.1:4173/assets/instructor-avatar-07.png",
+        "blob:http://127.0.0.1:4173/29f3c2ba-acbc-49d6-a249-d71a530edc04",
+        "http://127.0.0.1:4173/assets/course-cover-08.jpg",
+        "blob:http://127.0.0.1:4173/3901d5c5-61e3-4398-8001-43fea28a169a",
+        "http://127.0.0.1:4173/assets/instructor-avatar-08.png",
+        "blob:http://127.0.0.1:4173/22dfa377-de4e-447e-99fb-7cdd9348630a",
+        "http://127.0.0.1:4173/assets/course-cover-10.jpg",
+        "blob:http://127.0.0.1:4173/d02ba88c-c3ac-4e8b-a235-2b04dfc45f24",
+        "http://127.0.0.1:4173/assets/rating-star-full.svg",
+        "http://127.0.0.1:4173/assets/rating-star-half.svg",
+        "http://127.0.0.1:4173/assets/rating-star-empty.svg",
+        "http://127.0.0.1:4173/login",
+        "http://127.0.0.1:4173/login/",
+        "http://127.0.0.1:4173/login/login.js",
+        "http://127.0.0.1:4173/assets/eye-off-icon.svg",
+        "http://127.0.0.1:4173/account-auth.js",
+        "http://127.0.0.1:4173/api/auth/config",
+        "https://accounts.google.com/gsi/client",
+        "http://127.0.0.1:4173/register",
+        "http://127.0.0.1:4173/register/",
+        "http://127.0.0.1:4173/register/register.js",
+        "http://127.0.0.1:4173/assets/indonesia-flag.svg",
+        "http://127.0.0.1:4173/assets/dropdown-arrow.svg"
+      ],
+      "observations": {
+        "initial": {
+          "pathname": "/",
+          "accountPresent": false,
+          "markerPresent": false,
+          "avatar": false,
+          "publicLinks": true,
+          "feedback": ""
+        },
+        "catalog": [
+          {
+            "categoryId": "semua-kelas",
+            "visibleIds": [
+              "course-01",
+              "course-02",
+              "course-03",
+              "course-04",
+              "course-05",
+              "course-06",
+              "course-07",
+              "course-08",
+              "course-09"
+            ],
+            "count": 9
+          },
+          {
+            "categoryId": "pemasaran",
+            "visibleIds": [
+              "course-01",
+              "course-05",
+              "course-09"
+            ],
+            "count": 3
+          },
+          {
+            "categoryId": "desain",
+            "visibleIds": [
+              "course-02",
+              "course-06"
+            ],
+            "count": 2
+          },
+          {
+            "categoryId": "pengembangan-diri",
+            "visibleIds": [
+              "course-03",
+              "course-07"
+            ],
+            "count": 2
+          },
+          {
+            "categoryId": "bisnis",
+            "visibleIds": [
+              "course-04",
+              "course-08"
+            ],
+            "count": 2
+          }
+        ],
+        "routeSequence": [
+          "/",
+          "/login/",
+          "/register/",
+          "/login/",
+          "/"
+        ]
+      },
+      "screenshotPaths": [
+        "beranda-public-desktop.png",
+        "public-selected-desain-desktop.png",
+        "login-desktop.png",
+        "register-desktop.png"
+      ]
+    },
+    {
+      "scenarioId": "flow-desktop",
+      "viewport": "desktop",
+      "storageSetup": "fresh context; account created by Register form",
+      "result": "pass",
+      "requests": [
+        "http://127.0.0.1:4173/register",
+        "http://127.0.0.1:4173/register/",
+        "http://127.0.0.1:4173/styles.css",
+        "http://127.0.0.1:4173/register/register.js",
+        "http://127.0.0.1:4173/assets/videobelajar-logo.svg",
+        "http://127.0.0.1:4173/assets/indonesia-flag.svg",
+        "http://127.0.0.1:4173/assets/dropdown-arrow.svg",
+        "http://127.0.0.1:4173/assets/eye-off-icon.svg",
+        "http://127.0.0.1:4173/account-auth.js",
+        "http://127.0.0.1:4173/demo-state.js",
+        "http://127.0.0.1:4173/api/session",
+        "http://127.0.0.1:4173/api/auth/config",
+        "https://accounts.google.com/gsi/client",
+        "http://127.0.0.1:4173/login",
+        "http://127.0.0.1:4173/login/",
+        "http://127.0.0.1:4173/login/login.js",
+        "http://127.0.0.1:4173/",
+        "http://127.0.0.1:4173/assets/hero.jpg",
+        "http://127.0.0.1:4173/main.js",
+        "http://127.0.0.1:4173/assets/menu-icon.svg",
+        "http://127.0.0.1:4173/assets/profile-avatar.png",
+        "http://127.0.0.1:4173/assets/footer-arrow-right.svg",
+        "http://127.0.0.1:4173/assets/CTA_Banner.jpg",
+        "http://127.0.0.1:4173/assets/social-linkedin.svg",
+        "http://127.0.0.1:4173/assets/social-facebook.svg",
+        "http://127.0.0.1:4173/assets/social-instagram.svg",
+        "http://127.0.0.1:4173/assets/social-twitter.svg",
+        "http://127.0.0.1:4173/data/course-catalog.json",
+        "http://127.0.0.1:4173/assets/course-cover-03.jpg",
+        "blob:http://127.0.0.1:4173/17401bc2-b891-4f95-a955-cd70bb4d21d1",
+        "http://127.0.0.1:4173/assets/instructor-avatar-01.png",
+        "blob:http://127.0.0.1:4173/5b7b262c-572b-49c8-8526-163ce63723c2",
+        "http://127.0.0.1:4173/assets/course-cover-01.jpg",
+        "blob:http://127.0.0.1:4173/478263fd-e177-43ff-964c-77f5da4f1bfb",
+        "http://127.0.0.1:4173/assets/instructor-avatar-02.png",
+        "blob:http://127.0.0.1:4173/a7d75129-f895-4e07-99bd-63aeacc545ad",
+        "http://127.0.0.1:4173/assets/course-cover-02.jpg",
+        "blob:http://127.0.0.1:4173/2f676394-8ac2-4df9-afbc-91afa41298d2",
+        "http://127.0.0.1:4173/assets/instructor-avatar-03.png",
+        "blob:http://127.0.0.1:4173/906e42d4-181b-40d0-a45c-1b091a12dac1",
+        "http://127.0.0.1:4173/assets/course-cover-04.jpg",
+        "blob:http://127.0.0.1:4173/4a8b98cd-f128-49e0-9f96-f1e852dfcc0d",
+        "http://127.0.0.1:4173/assets/instructor-avatar-04.png",
+        "blob:http://127.0.0.1:4173/8c46d840-e927-4088-8421-07fc3d97a621",
+        "http://127.0.0.1:4173/assets/course-cover-05.jpg",
+        "blob:http://127.0.0.1:4173/e9638bb3-5d82-4158-a050-0a91c2e75499",
+        "http://127.0.0.1:4173/assets/instructor-avatar-05.png",
+        "blob:http://127.0.0.1:4173/79ed710c-64dc-4337-8d04-059b862db0e6",
+        "http://127.0.0.1:4173/assets/course-cover-06.jpg",
+        "blob:http://127.0.0.1:4173/92da3852-a707-4d1e-bb3e-2654141b5f1e",
+        "http://127.0.0.1:4173/assets/instructor-avatar-06.png",
+        "blob:http://127.0.0.1:4173/7794dcca-6941-4e9d-87f0-edee8a279837",
+        "http://127.0.0.1:4173/assets/course-cover-07.jpg",
+        "blob:http://127.0.0.1:4173/3f41f27d-dea6-46d8-9972-30c024bffd78",
+        "http://127.0.0.1:4173/assets/instructor-avatar-07.png",
+        "blob:http://127.0.0.1:4173/74fdde07-6592-4c61-a88f-0fc7f90b7d7a",
+        "http://127.0.0.1:4173/assets/course-cover-08.jpg",
+        "blob:http://127.0.0.1:4173/05109d76-50e1-4fe7-b936-538ae16c433d",
+        "http://127.0.0.1:4173/assets/instructor-avatar-08.png",
+        "blob:http://127.0.0.1:4173/c3903bb5-cc61-41d2-b9a9-1543dc181580",
+        "http://127.0.0.1:4173/assets/course-cover-10.jpg",
+        "blob:http://127.0.0.1:4173/2950cd2e-79f3-46df-be86-98293f44eabb",
+        "http://127.0.0.1:4173/assets/rating-star-full.svg",
+        "http://127.0.0.1:4173/assets/rating-star-half.svg",
+        "http://127.0.0.1:4173/assets/rating-star-empty.svg",
+        "blob:http://127.0.0.1:4173/5369fcfb-e897-45e4-8ba5-e2203eef56fb"
+      ],
+      "observations": {
+        "registerGender": "Wanita",
+        "before": {
+          "pathname": "/",
+          "accountPresent": true,
+          "markerPresent": true,
+          "avatar": true,
+          "publicLinks": false,
+          "feedback": ""
+        },
+        "afterReload": {
+          "pathname": "/",
+          "accountPresent": true,
+          "markerPresent": true,
+          "avatar": true,
+          "publicLinks": false,
+          "feedback": ""
+        },
+        "catalog": [
+          {
+            "categoryId": "semua-kelas",
+            "visibleIds": [
+              "course-01",
+              "course-02",
+              "course-03",
+              "course-04",
+              "course-05",
+              "course-06",
+              "course-07",
+              "course-08",
+              "course-09"
+            ],
+            "count": 9
+          },
+          {
+            "categoryId": "pemasaran",
+            "visibleIds": [
+              "course-01",
+              "course-05",
+              "course-09"
+            ],
+            "count": 3
+          },
+          {
+            "categoryId": "desain",
+            "visibleIds": [
+              "course-02",
+              "course-06"
+            ],
+            "count": 2
+          },
+          {
+            "categoryId": "pengembangan-diri",
+            "visibleIds": [
+              "course-03",
+              "course-07"
+            ],
+            "count": 2
+          },
+          {
+            "categoryId": "bisnis",
+            "visibleIds": [
+              "course-04",
+              "course-08"
+            ],
+            "count": 2
+          }
+        ]
+      },
+      "screenshotPaths": [
+        "register-success-desktop.png",
+        "beranda-logged-in-desktop.png",
+        "logged-in-selected-desain-desktop.png"
+      ]
+    },
+    {
+      "scenarioId": "invalid-register-desktop",
+      "viewport": "desktop",
+      "storageSetup": "fresh context",
+      "result": "pass",
+      "requests": [
+        "http://127.0.0.1:4173/register",
+        "http://127.0.0.1:4173/register/",
+        "http://127.0.0.1:4173/styles.css",
+        "http://127.0.0.1:4173/register/register.js",
+        "http://127.0.0.1:4173/assets/videobelajar-logo.svg",
+        "http://127.0.0.1:4173/assets/indonesia-flag.svg",
+        "http://127.0.0.1:4173/assets/dropdown-arrow.svg",
+        "http://127.0.0.1:4173/assets/eye-off-icon.svg",
+        "http://127.0.0.1:4173/account-auth.js",
+        "http://127.0.0.1:4173/demo-state.js",
+        "http://127.0.0.1:4173/api/session",
+        "http://127.0.0.1:4173/api/auth/config",
+        "https://accounts.google.com/gsi/client"
+      ],
+      "observations": {
+        "pathname": "/register/",
+        "accountPresent": false,
+        "markerPresent": false,
+        "avatar": true,
+        "publicLinks": true,
+        "feedback": "Nama lengkap wajib diisi."
+      },
+      "screenshotPaths": [
+        "register-error-desktop.png"
+      ]
+    },
+    {
+      "scenarioId": "mismatch-login-desktop",
+      "viewport": "desktop",
+      "storageSetup": "fresh context; account created by Register form",
+      "result": "pass",
+      "requests": [
+        "http://127.0.0.1:4173/register",
+        "http://127.0.0.1:4173/register/",
+        "http://127.0.0.1:4173/styles.css",
+        "http://127.0.0.1:4173/register/register.js",
+        "http://127.0.0.1:4173/assets/videobelajar-logo.svg",
+        "http://127.0.0.1:4173/assets/indonesia-flag.svg",
+        "http://127.0.0.1:4173/assets/dropdown-arrow.svg",
+        "http://127.0.0.1:4173/assets/eye-off-icon.svg",
+        "http://127.0.0.1:4173/account-auth.js",
+        "http://127.0.0.1:4173/demo-state.js",
+        "http://127.0.0.1:4173/api/session",
+        "http://127.0.0.1:4173/api/auth/config",
+        "https://accounts.google.com/gsi/client",
+        "http://127.0.0.1:4173/login",
+        "http://127.0.0.1:4173/login/",
+        "http://127.0.0.1:4173/login/login.js",
+        "http://127.0.0.1:4173/",
+        "http://127.0.0.1:4173/assets/hero.jpg",
+        "http://127.0.0.1:4173/main.js",
+        "http://127.0.0.1:4173/assets/menu-icon.svg",
+        "http://127.0.0.1:4173/assets/profile-avatar.png",
+        "http://127.0.0.1:4173/assets/footer-arrow-right.svg",
+        "http://127.0.0.1:4173/assets/CTA_Banner.jpg",
+        "http://127.0.0.1:4173/assets/social-linkedin.svg",
+        "http://127.0.0.1:4173/assets/social-facebook.svg",
+        "http://127.0.0.1:4173/assets/social-instagram.svg",
+        "http://127.0.0.1:4173/assets/social-twitter.svg",
+        "http://127.0.0.1:4173/data/course-catalog.json",
+        "http://127.0.0.1:4173/assets/course-cover-03.jpg",
+        "blob:http://127.0.0.1:4173/f753662c-017d-41ff-9270-7a0fcb69a825",
+        "http://127.0.0.1:4173/assets/instructor-avatar-01.png",
+        "blob:http://127.0.0.1:4173/7a29dd95-7afa-44f7-9a3d-d9cc2e4cfcb7",
+        "http://127.0.0.1:4173/assets/course-cover-01.jpg",
+        "blob:http://127.0.0.1:4173/3082328c-fa74-45bb-a0cf-6011e16ea54c",
+        "http://127.0.0.1:4173/assets/instructor-avatar-02.png",
+        "blob:http://127.0.0.1:4173/7cd8fb6c-56ee-4d60-8e8c-f8ac393107fa",
+        "http://127.0.0.1:4173/assets/course-cover-02.jpg",
+        "blob:http://127.0.0.1:4173/77a98968-a627-41e9-b208-526cf44c05fc",
+        "http://127.0.0.1:4173/assets/instructor-avatar-03.png",
+        "blob:http://127.0.0.1:4173/f268a4a5-0308-40d5-bb35-32b5c66dc684",
+        "http://127.0.0.1:4173/assets/course-cover-04.jpg",
+        "blob:http://127.0.0.1:4173/d9309131-925e-4870-8226-693e5ff7dfe9",
+        "http://127.0.0.1:4173/assets/instructor-avatar-04.png",
+        "blob:http://127.0.0.1:4173/2844100b-8374-4721-929e-2d0d17655f3e",
+        "http://127.0.0.1:4173/assets/course-cover-05.jpg",
+        "blob:http://127.0.0.1:4173/5be0e620-dd33-44c3-a6dd-bf96d876fdf6",
+        "http://127.0.0.1:4173/assets/instructor-avatar-05.png",
+        "blob:http://127.0.0.1:4173/0a22c856-fbdc-43d1-974b-b340f5249b93",
+        "http://127.0.0.1:4173/assets/course-cover-06.jpg",
+        "blob:http://127.0.0.1:4173/4bc21073-8d01-46fd-a82f-0ae73d69a6f5",
+        "http://127.0.0.1:4173/assets/instructor-avatar-06.png",
+        "blob:http://127.0.0.1:4173/e646e976-662b-46c2-a206-09565740c8db",
+        "http://127.0.0.1:4173/assets/course-cover-07.jpg",
+        "blob:http://127.0.0.1:4173/5eb242fb-8aaa-4320-bd2b-a1e70191dcd6",
+        "http://127.0.0.1:4173/assets/instructor-avatar-07.png",
+        "blob:http://127.0.0.1:4173/2e5519ea-f623-45d3-91db-df6782ff6e5f",
+        "http://127.0.0.1:4173/assets/course-cover-08.jpg",
+        "blob:http://127.0.0.1:4173/0f6b7bbd-7d43-4b54-9a73-73a9a1b3848e",
+        "http://127.0.0.1:4173/assets/instructor-avatar-08.png",
+        "blob:http://127.0.0.1:4173/ec282875-7e4c-465c-861d-c7fda43148e0",
+        "http://127.0.0.1:4173/assets/course-cover-10.jpg",
+        "blob:http://127.0.0.1:4173/bf6f58f3-43d7-403a-b688-ecfa4dd8264e",
+        "http://127.0.0.1:4173/assets/rating-star-full.svg",
+        "http://127.0.0.1:4173/assets/rating-star-half.svg",
+        "http://127.0.0.1:4173/assets/rating-star-empty.svg"
+      ],
+      "observations": {
+        "failed": {
+          "pathname": "/login/",
+          "accountPresent": true,
+          "markerPresent": false,
+          "avatar": true,
+          "publicLinks": true,
+          "feedback": "E-mail atau kata sandi tidak cocok, atau akun demo belum tersedia."
+        },
+        "header": {
+          "pathname": "/",
+          "accountPresent": true,
+          "markerPresent": false,
+          "avatar": false,
+          "publicLinks": true,
+          "feedback": ""
+        }
+      },
+      "screenshotPaths": [
+        "login-error-desktop.png"
+      ]
+    },
+    {
+      "scenarioId": "public-mobile",
+      "viewport": "mobile",
+      "storageSetup": "fresh context, empty storage",
+      "result": "pass",
+      "requests": [
+        "http://127.0.0.1:4173/",
+        "http://127.0.0.1:4173/assets/hero.jpg",
+        "http://127.0.0.1:4173/styles.css",
+        "http://127.0.0.1:4173/main.js",
+        "http://127.0.0.1:4173/assets/videobelajar-logo.svg",
+        "http://127.0.0.1:4173/assets/menu-icon.svg",
+        "http://127.0.0.1:4173/assets/profile-avatar.png",
+        "http://127.0.0.1:4173/assets/footer-arrow-right.svg",
+        "http://127.0.0.1:4173/demo-state.js",
+        "http://127.0.0.1:4173/api/session",
+        "http://127.0.0.1:4173/data/course-catalog.json",
+        "http://127.0.0.1:4173/assets/CTA_Banner.jpg",
+        "http://127.0.0.1:4173/assets/social-linkedin.svg",
+        "http://127.0.0.1:4173/assets/social-facebook.svg",
+        "http://127.0.0.1:4173/assets/social-instagram.svg",
+        "http://127.0.0.1:4173/assets/social-twitter.svg",
+        "http://127.0.0.1:4173/assets/course-cover-03.jpg",
+        "blob:http://127.0.0.1:4173/3b6f0806-a1c9-4077-a9df-8d4faaf93c9c",
+        "http://127.0.0.1:4173/assets/instructor-avatar-01.png",
+        "blob:http://127.0.0.1:4173/68484e32-3ce9-4a80-8682-eb5185646d52",
+        "http://127.0.0.1:4173/assets/course-cover-01.jpg",
+        "blob:http://127.0.0.1:4173/7f36fc48-ecf0-4b53-ba7a-fb319163f38e",
+        "http://127.0.0.1:4173/assets/instructor-avatar-02.png",
+        "blob:http://127.0.0.1:4173/068cd54c-1143-4bac-a0c3-94745cbfaa0c",
+        "http://127.0.0.1:4173/assets/course-cover-02.jpg",
+        "blob:http://127.0.0.1:4173/71a415be-6af4-4d29-bc6e-2afdefc2b34a",
+        "http://127.0.0.1:4173/assets/instructor-avatar-03.png",
+        "blob:http://127.0.0.1:4173/156bb940-6dc3-4b91-af87-06dded3d9bda",
+        "http://127.0.0.1:4173/assets/course-cover-04.jpg",
+        "blob:http://127.0.0.1:4173/3b19b910-95a0-4451-a765-68aa53ca9766",
+        "http://127.0.0.1:4173/assets/instructor-avatar-04.png",
+        "blob:http://127.0.0.1:4173/53cf89ea-ce41-43dd-b30f-c07a3641c219",
+        "http://127.0.0.1:4173/assets/course-cover-05.jpg",
+        "blob:http://127.0.0.1:4173/338a7963-23cc-4919-89ff-fef4ee9d17ab",
+        "http://127.0.0.1:4173/assets/instructor-avatar-05.png",
+        "blob:http://127.0.0.1:4173/ed607703-2acc-42ac-916f-b6a4b38845bd",
+        "http://127.0.0.1:4173/assets/course-cover-06.jpg",
+        "blob:http://127.0.0.1:4173/85cdff09-bc5b-4394-ae7d-94e136170d3f",
+        "http://127.0.0.1:4173/assets/instructor-avatar-06.png",
+        "blob:http://127.0.0.1:4173/fab4f85a-0b17-4592-bf14-4af23fecc01d",
+        "http://127.0.0.1:4173/assets/course-cover-07.jpg",
+        "blob:http://127.0.0.1:4173/8baf935f-e0b9-42d6-887c-7d31d39a3468",
+        "http://127.0.0.1:4173/assets/instructor-avatar-07.png",
+        "blob:http://127.0.0.1:4173/05643320-80a0-46eb-88d1-700b2367028d",
+        "http://127.0.0.1:4173/assets/course-cover-08.jpg",
+        "blob:http://127.0.0.1:4173/c1b34ede-17f2-4421-987f-f967c0d612b8",
+        "http://127.0.0.1:4173/assets/instructor-avatar-08.png",
+        "blob:http://127.0.0.1:4173/ab5d7faf-ff47-481b-b5c1-ce43346d2907",
+        "http://127.0.0.1:4173/assets/course-cover-10.jpg",
+        "blob:http://127.0.0.1:4173/ee55be66-efc1-4d45-97fc-fd4825afd316",
+        "http://127.0.0.1:4173/assets/rating-star-full.svg",
+        "http://127.0.0.1:4173/assets/rating-star-half.svg",
+        "http://127.0.0.1:4173/assets/rating-star-empty.svg",
+        "http://127.0.0.1:4173/login",
+        "http://127.0.0.1:4173/login/",
+        "http://127.0.0.1:4173/login/login.js",
+        "http://127.0.0.1:4173/assets/eye-off-icon.svg",
+        "http://127.0.0.1:4173/account-auth.js",
+        "http://127.0.0.1:4173/api/auth/config",
+        "https://accounts.google.com/gsi/client",
+        "http://127.0.0.1:4173/register",
+        "http://127.0.0.1:4173/register/",
+        "http://127.0.0.1:4173/register/register.js",
+        "http://127.0.0.1:4173/assets/indonesia-flag.svg",
+        "http://127.0.0.1:4173/assets/dropdown-arrow.svg"
+      ],
+      "observations": {
+        "initial": {
+          "pathname": "/",
+          "accountPresent": false,
+          "markerPresent": false,
+          "avatar": false,
+          "publicLinks": false,
+          "feedback": ""
+        },
+        "catalog": [
+          {
+            "categoryId": "semua-kelas",
+            "visibleIds": [
+              "course-01",
+              "course-02",
+              "course-03",
+              "course-04",
+              "course-05",
+              "course-06",
+              "course-07",
+              "course-08",
+              "course-09"
+            ],
+            "count": 9
+          },
+          {
+            "categoryId": "pemasaran",
+            "visibleIds": [
+              "course-01",
+              "course-05",
+              "course-09"
+            ],
+            "count": 3
+          },
+          {
+            "categoryId": "desain",
+            "visibleIds": [
+              "course-02",
+              "course-06"
+            ],
+            "count": 2
+          },
+          {
+            "categoryId": "pengembangan-diri",
+            "visibleIds": [
+              "course-03",
+              "course-07"
+            ],
+            "count": 2
+          },
+          {
+            "categoryId": "bisnis",
+            "visibleIds": [
+              "course-04",
+              "course-08"
+            ],
+            "count": 2
+          }
+        ],
+        "routeSequence": [
+          "/",
+          "/login/",
+          "/register/",
+          "/login/",
+          "/"
+        ]
+      },
+      "screenshotPaths": [
+        "beranda-public-mobile.png",
+        "public-selected-desain-mobile.png",
+        "login-mobile.png",
+        "register-mobile.png"
+      ]
+    },
+    {
+      "scenarioId": "flow-mobile",
+      "viewport": "mobile",
+      "storageSetup": "fresh context; account created by Register form",
+      "result": "pass",
+      "requests": [
+        "http://127.0.0.1:4173/register",
+        "http://127.0.0.1:4173/register/",
+        "http://127.0.0.1:4173/styles.css",
+        "http://127.0.0.1:4173/register/register.js",
+        "http://127.0.0.1:4173/assets/videobelajar-logo.svg",
+        "http://127.0.0.1:4173/assets/indonesia-flag.svg",
+        "http://127.0.0.1:4173/assets/dropdown-arrow.svg",
+        "http://127.0.0.1:4173/assets/eye-off-icon.svg",
+        "http://127.0.0.1:4173/account-auth.js",
+        "http://127.0.0.1:4173/demo-state.js",
+        "http://127.0.0.1:4173/api/session",
+        "http://127.0.0.1:4173/api/auth/config",
+        "https://accounts.google.com/gsi/client",
+        "http://127.0.0.1:4173/login",
+        "http://127.0.0.1:4173/login/",
+        "http://127.0.0.1:4173/login/login.js",
+        "http://127.0.0.1:4173/",
+        "http://127.0.0.1:4173/assets/hero.jpg",
+        "http://127.0.0.1:4173/main.js",
+        "http://127.0.0.1:4173/assets/menu-icon.svg",
+        "http://127.0.0.1:4173/assets/profile-avatar.png",
+        "http://127.0.0.1:4173/assets/footer-arrow-right.svg",
+        "http://127.0.0.1:4173/assets/CTA_Banner.jpg",
+        "http://127.0.0.1:4173/assets/social-linkedin.svg",
+        "http://127.0.0.1:4173/assets/social-facebook.svg",
+        "http://127.0.0.1:4173/assets/social-instagram.svg",
+        "http://127.0.0.1:4173/assets/social-twitter.svg",
+        "http://127.0.0.1:4173/data/course-catalog.json",
+        "http://127.0.0.1:4173/assets/course-cover-03.jpg",
+        "blob:http://127.0.0.1:4173/5e7da2f2-a711-4612-980c-8937f7d2c7cf",
+        "http://127.0.0.1:4173/assets/instructor-avatar-01.png",
+        "blob:http://127.0.0.1:4173/6f513889-e4eb-4c7c-bbfe-dcf88c2e3302",
+        "http://127.0.0.1:4173/assets/course-cover-01.jpg",
+        "blob:http://127.0.0.1:4173/f7b066db-a59e-47a3-a162-96754a1ffda7",
+        "http://127.0.0.1:4173/assets/instructor-avatar-02.png",
+        "blob:http://127.0.0.1:4173/e10d88ab-8f6f-44d1-b517-09f2235647bc",
+        "http://127.0.0.1:4173/assets/course-cover-02.jpg",
+        "blob:http://127.0.0.1:4173/658d942a-6a44-4b65-aa19-36a3aa6a87b9",
+        "http://127.0.0.1:4173/assets/instructor-avatar-03.png",
+        "blob:http://127.0.0.1:4173/6ea79b97-c850-4ec8-8f31-7543a78ef90e",
+        "http://127.0.0.1:4173/assets/course-cover-04.jpg",
+        "blob:http://127.0.0.1:4173/f2019f4f-6f19-492e-9fdf-67e3b06e7a58",
+        "http://127.0.0.1:4173/assets/instructor-avatar-04.png",
+        "blob:http://127.0.0.1:4173/3c563e2a-d500-4c08-b5bb-84d8d466e741",
+        "http://127.0.0.1:4173/assets/course-cover-05.jpg",
+        "blob:http://127.0.0.1:4173/906f355f-639d-4920-9e83-3d5a80ed3ebc",
+        "http://127.0.0.1:4173/assets/instructor-avatar-05.png",
+        "blob:http://127.0.0.1:4173/c576cd61-1e4a-4400-83d0-8e54ee37c1f6",
+        "http://127.0.0.1:4173/assets/course-cover-06.jpg",
+        "blob:http://127.0.0.1:4173/cc088cfa-475e-4dfd-b4af-ec251c87c576",
+        "http://127.0.0.1:4173/assets/instructor-avatar-06.png",
+        "blob:http://127.0.0.1:4173/38daed0b-da31-40a9-a8c1-fa0b7d4c1c5d",
+        "http://127.0.0.1:4173/assets/course-cover-07.jpg",
+        "blob:http://127.0.0.1:4173/26115c63-757d-46e3-b88c-400d498cea5f",
+        "http://127.0.0.1:4173/assets/instructor-avatar-07.png",
+        "blob:http://127.0.0.1:4173/2898ddff-d14f-4606-9d5d-33fc9f13a3ac",
+        "http://127.0.0.1:4173/assets/course-cover-08.jpg",
+        "blob:http://127.0.0.1:4173/9f49f93d-d152-43dc-b75b-99a496430aa9",
+        "http://127.0.0.1:4173/assets/instructor-avatar-08.png",
+        "blob:http://127.0.0.1:4173/0dc2d01d-8718-4e2d-ba1d-e35c453c7464",
+        "http://127.0.0.1:4173/assets/course-cover-10.jpg",
+        "blob:http://127.0.0.1:4173/98baac7d-7b5b-437b-954f-6f1012bb98b6",
+        "http://127.0.0.1:4173/assets/rating-star-full.svg",
+        "http://127.0.0.1:4173/assets/rating-star-half.svg",
+        "http://127.0.0.1:4173/assets/rating-star-empty.svg",
+        "blob:http://127.0.0.1:4173/b0493d57-a25d-4d57-8200-f4b2f0556f4a"
+      ],
+      "observations": {
+        "registerGender": "Pria",
+        "before": {
+          "pathname": "/",
+          "accountPresent": true,
+          "markerPresent": true,
+          "avatar": true,
+          "publicLinks": false,
+          "feedback": ""
+        },
+        "afterReload": {
+          "pathname": "/",
+          "accountPresent": true,
+          "markerPresent": true,
+          "avatar": true,
+          "publicLinks": false,
+          "feedback": ""
+        },
+        "catalog": [
+          {
+            "categoryId": "semua-kelas",
+            "visibleIds": [
+              "course-01",
+              "course-02",
+              "course-03",
+              "course-04",
+              "course-05",
+              "course-06",
+              "course-07",
+              "course-08",
+              "course-09"
+            ],
+            "count": 9
+          },
+          {
+            "categoryId": "pemasaran",
+            "visibleIds": [
+              "course-01",
+              "course-05",
+              "course-09"
+            ],
+            "count": 3
+          },
+          {
+            "categoryId": "desain",
+            "visibleIds": [
+              "course-02",
+              "course-06"
+            ],
+            "count": 2
+          },
+          {
+            "categoryId": "pengembangan-diri",
+            "visibleIds": [
+              "course-03",
+              "course-07"
+            ],
+            "count": 2
+          },
+          {
+            "categoryId": "bisnis",
+            "visibleIds": [
+              "course-04",
+              "course-08"
+            ],
+            "count": 2
+          }
+        ]
+      },
+      "screenshotPaths": [
+        "register-success-mobile.png",
+        "beranda-logged-in-mobile.png",
+        "logged-in-selected-desain-mobile.png"
+      ]
+    },
+    {
+      "scenarioId": "invalid-register-mobile",
+      "viewport": "mobile",
+      "storageSetup": "fresh context",
+      "result": "pass",
+      "requests": [
+        "http://127.0.0.1:4173/register",
+        "http://127.0.0.1:4173/register/",
+        "http://127.0.0.1:4173/styles.css",
+        "http://127.0.0.1:4173/register/register.js",
+        "http://127.0.0.1:4173/assets/videobelajar-logo.svg",
+        "http://127.0.0.1:4173/assets/indonesia-flag.svg",
+        "http://127.0.0.1:4173/assets/dropdown-arrow.svg",
+        "http://127.0.0.1:4173/assets/eye-off-icon.svg",
+        "http://127.0.0.1:4173/account-auth.js",
+        "http://127.0.0.1:4173/demo-state.js",
+        "http://127.0.0.1:4173/api/session",
+        "http://127.0.0.1:4173/api/auth/config",
+        "https://accounts.google.com/gsi/client"
+      ],
+      "observations": {
+        "pathname": "/register/",
+        "accountPresent": false,
+        "markerPresent": false,
+        "avatar": true,
+        "publicLinks": true,
+        "feedback": "Nama lengkap wajib diisi."
+      },
+      "screenshotPaths": [
+        "register-error-mobile.png"
+      ]
+    },
+    {
+      "scenarioId": "mismatch-login-mobile",
+      "viewport": "mobile",
+      "storageSetup": "fresh context; account created by Register form",
+      "result": "pass",
+      "requests": [
+        "http://127.0.0.1:4173/register",
+        "http://127.0.0.1:4173/register/",
+        "http://127.0.0.1:4173/styles.css",
+        "http://127.0.0.1:4173/register/register.js",
+        "http://127.0.0.1:4173/assets/videobelajar-logo.svg",
+        "http://127.0.0.1:4173/assets/indonesia-flag.svg",
+        "http://127.0.0.1:4173/assets/dropdown-arrow.svg",
+        "http://127.0.0.1:4173/assets/eye-off-icon.svg",
+        "http://127.0.0.1:4173/account-auth.js",
+        "http://127.0.0.1:4173/demo-state.js",
+        "http://127.0.0.1:4173/api/session",
+        "http://127.0.0.1:4173/api/auth/config",
+        "https://accounts.google.com/gsi/client",
+        "http://127.0.0.1:4173/login",
+        "http://127.0.0.1:4173/login/",
+        "http://127.0.0.1:4173/login/login.js",
+        "http://127.0.0.1:4173/",
+        "http://127.0.0.1:4173/assets/hero.jpg",
+        "http://127.0.0.1:4173/main.js",
+        "http://127.0.0.1:4173/assets/menu-icon.svg",
+        "http://127.0.0.1:4173/assets/profile-avatar.png",
+        "http://127.0.0.1:4173/assets/footer-arrow-right.svg",
+        "http://127.0.0.1:4173/assets/CTA_Banner.jpg",
+        "http://127.0.0.1:4173/assets/social-linkedin.svg",
+        "http://127.0.0.1:4173/assets/social-facebook.svg",
+        "http://127.0.0.1:4173/assets/social-instagram.svg",
+        "http://127.0.0.1:4173/assets/social-twitter.svg",
+        "http://127.0.0.1:4173/data/course-catalog.json",
+        "http://127.0.0.1:4173/assets/course-cover-03.jpg",
+        "blob:http://127.0.0.1:4173/c9632ff1-2c43-4712-9659-d4b406cd884f",
+        "http://127.0.0.1:4173/assets/instructor-avatar-01.png",
+        "blob:http://127.0.0.1:4173/b2a199ff-0357-4dc1-932c-ae740bf80e19",
+        "http://127.0.0.1:4173/assets/course-cover-01.jpg",
+        "blob:http://127.0.0.1:4173/eac21df3-d0ca-4293-8628-80338deac31b",
+        "http://127.0.0.1:4173/assets/instructor-avatar-02.png",
+        "blob:http://127.0.0.1:4173/94f9c1f1-0abf-4219-85c1-ae2d817a39c8",
+        "http://127.0.0.1:4173/assets/course-cover-02.jpg",
+        "blob:http://127.0.0.1:4173/93a7480a-a79c-49ea-904a-49d99d19d7e1",
+        "http://127.0.0.1:4173/assets/instructor-avatar-03.png",
+        "blob:http://127.0.0.1:4173/05e8c711-f92f-43a5-9b02-cb4853979e30",
+        "http://127.0.0.1:4173/assets/course-cover-04.jpg",
+        "blob:http://127.0.0.1:4173/6dba9090-0047-46c9-a1b5-3dbc0fb4298e",
+        "http://127.0.0.1:4173/assets/instructor-avatar-04.png",
+        "blob:http://127.0.0.1:4173/373875e1-7a62-4b32-ac5f-cc41842af997",
+        "http://127.0.0.1:4173/assets/course-cover-05.jpg",
+        "blob:http://127.0.0.1:4173/e401e17c-1b4b-491c-9a21-8a8fbbe0c3d4",
+        "http://127.0.0.1:4173/assets/instructor-avatar-05.png",
+        "blob:http://127.0.0.1:4173/ceb354df-08fc-42ea-8cf9-aca96a8c7d44",
+        "http://127.0.0.1:4173/assets/course-cover-06.jpg",
+        "blob:http://127.0.0.1:4173/a94f9b2b-2d47-43c5-930c-a48cee9390ee",
+        "http://127.0.0.1:4173/assets/instructor-avatar-06.png",
+        "blob:http://127.0.0.1:4173/9f3098ac-7517-49a7-94ea-b2a12990bb26",
+        "http://127.0.0.1:4173/assets/course-cover-07.jpg",
+        "blob:http://127.0.0.1:4173/7134a10c-e070-45c3-80ea-b094c8111797",
+        "http://127.0.0.1:4173/assets/instructor-avatar-07.png",
+        "blob:http://127.0.0.1:4173/e4d43e2b-fb4e-4ac5-b59c-0852b4fac639",
+        "http://127.0.0.1:4173/assets/course-cover-08.jpg",
+        "blob:http://127.0.0.1:4173/b2d245f1-f771-4827-ac48-ffd3ee8a4087",
+        "http://127.0.0.1:4173/assets/instructor-avatar-08.png",
+        "blob:http://127.0.0.1:4173/8486fea0-242c-4f03-9ed0-b3d22479b239",
+        "http://127.0.0.1:4173/assets/course-cover-10.jpg",
+        "blob:http://127.0.0.1:4173/19cd52e5-b694-4df3-a188-0fe4fd8dce03",
+        "http://127.0.0.1:4173/assets/rating-star-full.svg",
+        "http://127.0.0.1:4173/assets/rating-star-half.svg",
+        "http://127.0.0.1:4173/assets/rating-star-empty.svg"
+      ],
+      "observations": {
+        "failed": {
+          "pathname": "/login/",
+          "accountPresent": true,
+          "markerPresent": false,
+          "avatar": true,
+          "publicLinks": true,
+          "feedback": "E-mail atau kata sandi tidak cocok, atau akun demo belum tersedia."
+        },
+        "header": {
+          "pathname": "/",
+          "accountPresent": true,
+          "markerPresent": false,
+          "avatar": false,
+          "publicLinks": false,
+          "feedback": ""
+        }
+      },
+      "screenshotPaths": [
+        "login-error-mobile.png"
+      ]
+    },
+    {
+      "scenarioId": "missing-account-login",
+      "viewport": "desktop",
+      "storageSetup": "fresh context",
+      "result": "pass",
+      "requests": [
+        "http://127.0.0.1:4173/login",
+        "http://127.0.0.1:4173/login/",
+        "http://127.0.0.1:4173/styles.css",
+        "http://127.0.0.1:4173/login/login.js",
+        "http://127.0.0.1:4173/assets/videobelajar-logo.svg",
+        "http://127.0.0.1:4173/assets/eye-off-icon.svg",
+        "http://127.0.0.1:4173/demo-state.js",
+        "http://127.0.0.1:4173/account-auth.js",
+        "http://127.0.0.1:4173/api/session",
+        "http://127.0.0.1:4173/api/auth/config",
+        "https://accounts.google.com/gsi/client"
+      ],
+      "observations": {
+        "pathname": "/login/",
+        "accountPresent": false,
+        "markerPresent": false,
+        "avatar": true,
+        "publicLinks": true,
+        "feedback": "E-mail atau kata sandi tidak cocok, atau akun demo belum tersedia."
+      },
+      "screenshotPaths": []
+    },
+    {
+      "scenarioId": "corrupt-account-login",
+      "viewport": "desktop",
+      "storageSetup": "fresh context; corrupt record injected for negative case",
+      "result": "pass",
+      "requests": [
+        "http://127.0.0.1:4173/login",
+        "http://127.0.0.1:4173/login/",
+        "http://127.0.0.1:4173/styles.css",
+        "http://127.0.0.1:4173/login/login.js",
+        "http://127.0.0.1:4173/assets/videobelajar-logo.svg",
+        "http://127.0.0.1:4173/assets/eye-off-icon.svg",
+        "http://127.0.0.1:4173/demo-state.js",
+        "http://127.0.0.1:4173/account-auth.js",
+        "http://127.0.0.1:4173/api/session",
+        "http://127.0.0.1:4173/api/auth/config",
+        "https://accounts.google.com/gsi/client"
+      ],
+      "observations": {
+        "pathname": "/login/",
+        "feedback": "E-mail atau kata sandi tidak cocok, atau akun demo belum tersedia."
+      },
+      "screenshotPaths": []
+    },
+    {
+      "scenarioId": "denied-register-write",
+      "viewport": "desktop",
+      "storageSetup": "fresh context; setItem denied",
+      "result": "pass",
+      "requests": [
+        "http://127.0.0.1:4173/register",
+        "http://127.0.0.1:4173/register/",
+        "http://127.0.0.1:4173/styles.css",
+        "http://127.0.0.1:4173/register/register.js",
+        "http://127.0.0.1:4173/assets/videobelajar-logo.svg",
+        "http://127.0.0.1:4173/assets/indonesia-flag.svg",
+        "http://127.0.0.1:4173/assets/dropdown-arrow.svg",
+        "http://127.0.0.1:4173/assets/eye-off-icon.svg",
+        "http://127.0.0.1:4173/account-auth.js",
+        "http://127.0.0.1:4173/demo-state.js",
+        "http://127.0.0.1:4173/api/session",
+        "http://127.0.0.1:4173/api/auth/config",
+        "https://accounts.google.com/gsi/client"
+      ],
+      "observations": {
+        "pathname": "/register/",
+        "feedback": "Pendaftaran belum tersimpan. Coba lagi saat penyimpanan browser tersedia.",
+        "accountPresent": false
+      },
+      "screenshotPaths": []
+    },
+    {
+      "scenarioId": "denied-login-read",
+      "viewport": "desktop",
+      "storageSetup": "fresh context; real Register, then getItem denied",
+      "result": "pass",
+      "requests": [
+        "http://127.0.0.1:4173/register",
+        "http://127.0.0.1:4173/register/",
+        "http://127.0.0.1:4173/styles.css",
+        "http://127.0.0.1:4173/register/register.js",
+        "http://127.0.0.1:4173/assets/videobelajar-logo.svg",
+        "http://127.0.0.1:4173/assets/indonesia-flag.svg",
+        "http://127.0.0.1:4173/assets/dropdown-arrow.svg",
+        "http://127.0.0.1:4173/assets/eye-off-icon.svg",
+        "http://127.0.0.1:4173/account-auth.js",
+        "http://127.0.0.1:4173/demo-state.js",
+        "http://127.0.0.1:4173/api/session",
+        "http://127.0.0.1:4173/api/auth/config",
+        "https://accounts.google.com/gsi/client",
+        "http://127.0.0.1:4173/login",
+        "http://127.0.0.1:4173/login/",
+        "http://127.0.0.1:4173/login/login.js",
+        "http://127.0.0.1:4173/",
+        "http://127.0.0.1:4173/assets/hero.jpg",
+        "http://127.0.0.1:4173/main.js",
+        "http://127.0.0.1:4173/assets/menu-icon.svg",
+        "http://127.0.0.1:4173/assets/profile-avatar.png",
+        "http://127.0.0.1:4173/assets/footer-arrow-right.svg",
+        "http://127.0.0.1:4173/assets/CTA_Banner.jpg",
+        "http://127.0.0.1:4173/assets/social-linkedin.svg",
+        "http://127.0.0.1:4173/assets/social-facebook.svg",
+        "http://127.0.0.1:4173/assets/social-instagram.svg",
+        "http://127.0.0.1:4173/assets/social-twitter.svg",
+        "http://127.0.0.1:4173/data/course-catalog.json",
+        "http://127.0.0.1:4173/assets/course-cover-03.jpg",
+        "blob:http://127.0.0.1:4173/89455b58-ba20-43d1-8658-0240cb38c372"
+      ],
+      "observations": {
+        "header": "public",
+        "loginFeedbackVisible": true
+      },
+      "screenshotPaths": []
+    },
+    {
+      "scenarioId": "denied-login-write",
+      "viewport": "desktop",
+      "storageSetup": "fresh context; real Register, then setItem denied",
+      "result": "pass",
+      "requests": [
+        "http://127.0.0.1:4173/register",
+        "http://127.0.0.1:4173/register/",
+        "http://127.0.0.1:4173/styles.css",
+        "http://127.0.0.1:4173/register/register.js",
+        "http://127.0.0.1:4173/assets/videobelajar-logo.svg",
+        "http://127.0.0.1:4173/assets/indonesia-flag.svg",
+        "http://127.0.0.1:4173/assets/dropdown-arrow.svg",
+        "http://127.0.0.1:4173/assets/eye-off-icon.svg",
+        "http://127.0.0.1:4173/account-auth.js",
+        "http://127.0.0.1:4173/demo-state.js",
+        "http://127.0.0.1:4173/api/session",
+        "http://127.0.0.1:4173/api/auth/config",
+        "https://accounts.google.com/gsi/client",
+        "http://127.0.0.1:4173/login",
+        "http://127.0.0.1:4173/login/",
+        "http://127.0.0.1:4173/login/login.js",
+        "http://127.0.0.1:4173/",
+        "http://127.0.0.1:4173/assets/hero.jpg",
+        "http://127.0.0.1:4173/main.js",
+        "http://127.0.0.1:4173/assets/menu-icon.svg",
+        "http://127.0.0.1:4173/assets/profile-avatar.png",
+        "http://127.0.0.1:4173/assets/footer-arrow-right.svg",
+        "http://127.0.0.1:4173/data/course-catalog.json",
+        "http://127.0.0.1:4173/assets/CTA_Banner.jpg",
+        "http://127.0.0.1:4173/assets/social-linkedin.svg",
+        "http://127.0.0.1:4173/assets/social-facebook.svg",
+        "http://127.0.0.1:4173/assets/social-instagram.svg",
+        "http://127.0.0.1:4173/assets/social-twitter.svg",
+        "http://127.0.0.1:4173/assets/course-cover-03.jpg",
+        "blob:http://127.0.0.1:4173/5848f89a-2ba4-47c2-9869-fae0ca9951a1"
+      ],
+      "observations": {
+        "header": "public",
+        "loginFeedbackVisible": true,
+        "markerPresent": false
+      },
+      "screenshotPaths": []
+    },
+    {
+      "scenarioId": "catalog-invalid-json",
+      "viewport": "desktop",
+      "storageSetup": "fresh context; catalog response intercepted",
+      "result": "pass",
+      "requests": [
+        "http://127.0.0.1:4173/",
+        "http://127.0.0.1:4173/assets/hero.jpg",
+        "http://127.0.0.1:4173/styles.css",
+        "http://127.0.0.1:4173/main.js",
+        "http://127.0.0.1:4173/assets/profile-avatar.png",
+        "http://127.0.0.1:4173/assets/videobelajar-logo.svg",
+        "http://127.0.0.1:4173/assets/menu-icon.svg",
+        "http://127.0.0.1:4173/assets/footer-arrow-right.svg",
+        "http://127.0.0.1:4173/demo-state.js",
+        "http://127.0.0.1:4173/assets/CTA_Banner.jpg",
+        "http://127.0.0.1:4173/assets/social-linkedin.svg",
+        "http://127.0.0.1:4173/assets/social-facebook.svg",
+        "http://127.0.0.1:4173/assets/social-instagram.svg",
+        "http://127.0.0.1:4173/assets/social-twitter.svg",
+        "http://127.0.0.1:4173/api/session",
+        "http://127.0.0.1:4173/data/course-catalog.json"
+      ],
+      "observations": {
+        "error": "Koleksi course tidak dapat dimuat.",
+        "cardCount": 0
+      },
+      "screenshotPaths": [
+        "catalog-invalid-json.png"
+      ]
+    },
+    {
+      "scenarioId": "catalog-load-failed",
+      "viewport": "desktop",
+      "storageSetup": "fresh context; catalog response intercepted",
+      "result": "pass",
+      "requests": [
+        "http://127.0.0.1:4173/",
+        "http://127.0.0.1:4173/assets/hero.jpg",
+        "http://127.0.0.1:4173/styles.css",
+        "http://127.0.0.1:4173/main.js",
+        "http://127.0.0.1:4173/assets/profile-avatar.png",
+        "http://127.0.0.1:4173/assets/videobelajar-logo.svg",
+        "http://127.0.0.1:4173/assets/menu-icon.svg",
+        "http://127.0.0.1:4173/assets/footer-arrow-right.svg",
+        "http://127.0.0.1:4173/demo-state.js",
+        "http://127.0.0.1:4173/api/session",
+        "http://127.0.0.1:4173/data/course-catalog.json",
+        "http://127.0.0.1:4173/assets/CTA_Banner.jpg",
+        "http://127.0.0.1:4173/assets/social-linkedin.svg",
+        "http://127.0.0.1:4173/assets/social-facebook.svg",
+        "http://127.0.0.1:4173/assets/social-instagram.svg",
+        "http://127.0.0.1:4173/assets/social-twitter.svg"
+      ],
+      "observations": {
+        "error": "Koleksi course tidak dapat dimuat.",
+        "cardCount": 0
+      },
+      "screenshotPaths": [
+        "catalog-load-failed.png"
+      ]
+    },
+    {
+      "scenarioId": "browser-restart",
+      "viewport": "desktop",
+      "storageSetup": "dedicated persistent profile; Register-created account",
+      "result": "pass",
+      "observations": {
+        "headerAfterRestart": {
+          "pathname": "/",
+          "accountPresent": true,
+          "markerPresent": true,
+          "avatar": true,
+          "publicLinks": false,
+          "feedback": ""
+        }
+      },
+      "screenshotPaths": []
+    }
+  ],
+  "images": [
+    {
+      "scenarioId": "public-desktop",
+      "path": "beranda-public-desktop.png",
+      "viewport": "desktop",
+      "state": "beranda-public-desktop",
+      "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+      "origin": "http://127.0.0.1:4173",
+      "browserVersion": "159.0.8154.113"
+    },
+    {
+      "scenarioId": "public-desktop",
+      "path": "public-selected-desain-desktop.png",
+      "viewport": "desktop",
+      "state": "public-selected-desain-desktop",
+      "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+      "origin": "http://127.0.0.1:4173",
+      "browserVersion": "159.0.8154.113"
+    },
+    {
+      "scenarioId": "public-desktop",
+      "path": "login-desktop.png",
+      "viewport": "desktop",
+      "state": "login-desktop",
+      "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+      "origin": "http://127.0.0.1:4173",
+      "browserVersion": "159.0.8154.113"
+    },
+    {
+      "scenarioId": "public-desktop",
+      "path": "register-desktop.png",
+      "viewport": "desktop",
+      "state": "register-desktop",
+      "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+      "origin": "http://127.0.0.1:4173",
+      "browserVersion": "159.0.8154.113"
+    },
+    {
+      "scenarioId": "flow-desktop",
+      "path": "register-success-desktop.png",
+      "viewport": "desktop",
+      "state": "register-success-desktop",
+      "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+      "origin": "http://127.0.0.1:4173",
+      "browserVersion": "159.0.8154.113"
+    },
+    {
+      "scenarioId": "flow-desktop",
+      "path": "beranda-logged-in-desktop.png",
+      "viewport": "desktop",
+      "state": "beranda-logged-in-desktop",
+      "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+      "origin": "http://127.0.0.1:4173",
+      "browserVersion": "159.0.8154.113"
+    },
+    {
+      "scenarioId": "flow-desktop",
+      "path": "logged-in-selected-desain-desktop.png",
+      "viewport": "desktop",
+      "state": "logged-in-selected-desain-desktop",
+      "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+      "origin": "http://127.0.0.1:4173",
+      "browserVersion": "159.0.8154.113"
+    },
+    {
+      "scenarioId": "invalid-register-desktop",
+      "path": "register-error-desktop.png",
+      "viewport": "desktop",
+      "state": "register-error-desktop",
+      "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+      "origin": "http://127.0.0.1:4173",
+      "browserVersion": "159.0.8154.113"
+    },
+    {
+      "scenarioId": "mismatch-login-desktop",
+      "path": "login-error-desktop.png",
+      "viewport": "desktop",
+      "state": "login-error-desktop",
+      "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+      "origin": "http://127.0.0.1:4173",
+      "browserVersion": "159.0.8154.113"
+    },
+    {
+      "scenarioId": "public-mobile",
+      "path": "beranda-public-mobile.png",
+      "viewport": "mobile",
+      "state": "beranda-public-mobile",
+      "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+      "origin": "http://127.0.0.1:4173",
+      "browserVersion": "159.0.8154.113"
+    },
+    {
+      "scenarioId": "public-mobile",
+      "path": "public-selected-desain-mobile.png",
+      "viewport": "mobile",
+      "state": "public-selected-desain-mobile",
+      "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+      "origin": "http://127.0.0.1:4173",
+      "browserVersion": "159.0.8154.113"
+    },
+    {
+      "scenarioId": "public-mobile",
+      "path": "login-mobile.png",
+      "viewport": "mobile",
+      "state": "login-mobile",
+      "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+      "origin": "http://127.0.0.1:4173",
+      "browserVersion": "159.0.8154.113"
+    },
+    {
+      "scenarioId": "public-mobile",
+      "path": "register-mobile.png",
+      "viewport": "mobile",
+      "state": "register-mobile",
+      "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+      "origin": "http://127.0.0.1:4173",
+      "browserVersion": "159.0.8154.113"
+    },
+    {
+      "scenarioId": "flow-mobile",
+      "path": "register-success-mobile.png",
+      "viewport": "mobile",
+      "state": "register-success-mobile",
+      "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+      "origin": "http://127.0.0.1:4173",
+      "browserVersion": "159.0.8154.113"
+    },
+    {
+      "scenarioId": "flow-mobile",
+      "path": "beranda-logged-in-mobile.png",
+      "viewport": "mobile",
+      "state": "beranda-logged-in-mobile",
+      "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+      "origin": "http://127.0.0.1:4173",
+      "browserVersion": "159.0.8154.113"
+    },
+    {
+      "scenarioId": "flow-mobile",
+      "path": "logged-in-selected-desain-mobile.png",
+      "viewport": "mobile",
+      "state": "logged-in-selected-desain-mobile",
+      "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+      "origin": "http://127.0.0.1:4173",
+      "browserVersion": "159.0.8154.113"
+    },
+    {
+      "scenarioId": "invalid-register-mobile",
+      "path": "register-error-mobile.png",
+      "viewport": "mobile",
+      "state": "register-error-mobile",
+      "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+      "origin": "http://127.0.0.1:4173",
+      "browserVersion": "159.0.8154.113"
+    },
+    {
+      "scenarioId": "mismatch-login-mobile",
+      "path": "login-error-mobile.png",
+      "viewport": "mobile",
+      "state": "login-error-mobile",
+      "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+      "origin": "http://127.0.0.1:4173",
+      "browserVersion": "159.0.8154.113"
+    },
+    {
+      "scenarioId": "catalog-invalid-json",
+      "path": "catalog-invalid-json.png",
+      "viewport": "desktop",
+      "state": "catalog-invalid-json",
+      "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+      "origin": "http://127.0.0.1:4173",
+      "browserVersion": "159.0.8154.113"
+    },
+    {
+      "scenarioId": "catalog-load-failed",
+      "path": "catalog-load-failed.png",
+      "viewport": "desktop",
+      "state": "catalog-load-failed",
+      "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+      "origin": "http://127.0.0.1:4173",
+      "browserVersion": "159.0.8154.113"
+    }
+  ],
+  "discrepancies": [
+    {
+      "discrepancyId": "D-05-01",
+      "reference": "docs/requirement/beranda-mobile.png",
+      "websiteCapture": "beranda-logged-in-mobile.png",
+      "observation": "Reference mobile header shows a menu icon; the current Logged in capture shows an avatar. M2-WP04 clarification accepts the avatar behavior. WP-06 owns visual disposition.",
+      "status": "candidate"
+    },
+    {
+      "discrepancyId": "D-05-02",
+      "reference": "docs/requirement/beranda-mobile.png",
+      "websiteCapture": "beranda-logged-in-mobile.png",
+      "observation": "Reference mobile footer repeats Perusahaan in the first two group labels; the current capture shows Kategori then Perusahaan. WP-06 should compare against the accepted content rules.",
+      "status": "candidate"
+    }
+  ],
+  "runtimeDivergence": "Node v24.19.0 differs from Stack v2 24.24.0; Playwright Test 1.66.1 executes on Node 24.x.",
+  "result": "pass",
+  "failedScenarioIds": []
+}
