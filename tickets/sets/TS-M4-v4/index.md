@@ -8,7 +8,7 @@
 | --- | --- | --- | --- |
 | 1 | [M4-WP11](../../M4-WP/M4-WP11.md) | `approved`; backend trust/session | `H-M4-11` |
 | 2 | [M4-WP12-v3](../../M4-WP/M4-WP12-v3.md) | `approved`; GIS UI, two-path Logout, static setup | `H-M4-12`, `H-M4-12-STATIC` |
-| 3 | [M4-WP13-v3](../../M4-WP/M4-WP13-v3.md) | `planned`; real Google and regression decision | `H-M4-13` to M4 closure |
+| 3 | [M4-WP13-v3](../../M4-WP/M4-WP13-v3.md) | `awaiting_review`; real Google and regression decision | [GO-001](../../../checkpoints/M4-WP13-GO-001.md) submitted to CK; `H-M4-13` after CK |
 
 WP-13 may proceed on the accepted predecessor outputs. Its real Google gate needs a Web Client ID, authorized origin, and human-operated account. Local tests and static checks can proceed independently. M4 remains in progress until all three effective WP-13 gates pass. M5 WP-10 consumes the confirmed SSO flow and discovers the actual GIS/CSP/COOP resource needs during its own work.
 
