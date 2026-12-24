@@ -104,7 +104,7 @@ Google Identity Services hanya mengautentikasi pengguna pada momen masuk; aplika
 
 Sesi Google memakai cookie `HttpOnly` dan state di memori server. Ini memenuhi reload dan Logout pada satu proses tanpa database. Restart server mengakhiri sesi; target produksi dengan lebih dari satu proses membutuhkan revisi penyimpanan sesi. Permintaan yang membuat atau mengakhiri sesi perlu proteksi terhadap CSRF dan origin yang tidak sah. Masa berlaku cookie dan sesi, strategi konflik demo/Google, serta bentuk antarmuka HTTP menjadi keputusan Implementation Context.
 
-M4 CSP yang direncanakan untuk demo lokal harus ditinjau ulang: Google Identity Services memuat sumber Google di browser. Kebijakan yang hanya mengizinkan `'self'` akan memblokir SSO. Tambahan sumber harus dibatasi sesuai dokumentasi Google dan diuji pada respons server yang benar-benar dipakai; pilihan host produksi masih terbuka.
+Rencana CSP yang dahulu bernomor M4 dan kini menjadi M5 harus mencakup Google Identity Services, yang memuat sumber Google di browser. Kebijakan yang hanya mengizinkan `'self'` akan memblokir SSO. Tambahan sumber harus dibatasi sesuai dokumentasi Google dan diuji pada respons server yang benar-benar dipakai; pilihan host produksi masih terbuka.
 
 ## Validation Scenarios and Residual Risks
 

@@ -10,8 +10,8 @@
 | Alur UI | Login dan Register membuka pilihan Google; valid → Beranda Logged in; gagal/batal → Public. Avatar dropdown dapat dipakai keyboard/mouse; Logout Google dan demo → Public setelah reload. Capture desktop/mobile. | Kembali ke `WP-12`. |
 | Koeksistensi | Bila demo dan Google aktif bersamaan, Google menang; Logout mengakhiri keduanya. Data Register demo tersedia untuk login ulang. | Tinjau D-10 dan `WP-12`/`WP-13`. |
 | Regresi M3 | Register/Login demo sukses/gagal, validasi, header, navigasi, JSON/filter, aset/kegagalan, dan tata letak desktop/mobile tetap lulus. | Kembali ke paket yang merusak seam. |
-| Integrasi nyata | Web Client ID dan authorized origin tersedia; uji browser dengan akun Google sungguhan membuktikan token → backend → sesi → reload/Logout. Simpan origin/versi/hasil tanpa credential. | M5 tetap terbuka; test double tidak menutup gate `WP-13`. |
-| CSP lokal | Setelah M5, server mengirim header pada tiga HTML route; cek GIS, popup/COOP, aset, API, form, katalog dan violation di browser. | Kembali ke `WP-09`/`WP-10`; M4 tetap revisiting. |
+| Integrasi nyata | Web Client ID dan authorized origin tersedia; uji browser dengan akun Google sungguhan membuktikan token → backend → sesi → reload/Logout. Simpan origin/versi/hasil tanpa credential. | M4 tetap terbuka; test double tidak menutup gate `WP-13`. |
+| CSP lokal | Setelah M4, server mengirim header pada tiga HTML route; cek GIS, popup/COOP, aset, API, form, katalog dan violation di browser. | Kembali ke `WP-09`/`WP-10`; M5 tetap planned sampai gerbang lulus. |
 
 ## Readiness board
 
@@ -21,8 +21,8 @@
 | Project state | complete | Existing-code: M1–M3 achieved, demo dan katalog menjadi baseline preservasi. |
 | Stack/batas trust | complete untuk rencana | Stack v3 memilih Node, GIS, library resmi, dan sesi memori; detail kontrak pada WP-11. |
 | Keputusan | partial | D-09 confirmed; D-10 prioritas state dan D-11 policy CSP masih proposed. |
-| Paket/dependensi | complete untuk peta kandidat | [M5](milestones/M5-google-sso.md) dan [M4 revisi](milestones/M4-csp-hardening-v2.md) memetakan WP-09–WP-13. |
-| Integrasi eksternal | blocked untuk exit M5 | Web Client ID dan authorized origin belum tersedia. |
+| Paket/dependensi | complete untuk peta kandidat | [M4](milestones/M4-google-sso.md) dan [M5 CSP](milestones/M5-csp-hardening.md) memetakan WP-09–WP-13. |
+| Integrasi eksternal | blocked untuk exit M4 | Web Client ID dan authorized origin belum tersedia. |
 | Bukti | pending | Belum ada kode backend, tes SSO, atau header CSP; closure M3 adalah baseline. |
 
 **Implementation Context:** siap sebagai sumber tiket awal `WP-11` dan `WP-09`. `WP-12` mengikuti kontrak WP-11, `WP-13` membutuhkan konfigurasi Google untuk bukti akhir, dan `WP-10` mengikuti bukti WP-09/WP-13. Tidak ada milestone baru yang achieved karena dokumen ini.
