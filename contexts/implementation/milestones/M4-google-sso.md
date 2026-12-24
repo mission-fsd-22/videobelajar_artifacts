@@ -1,5 +1,7 @@
 # M4 — Google SSO dan Logout dua jalur
 
+**WP-13 evidence update (AM-M4-03):** [TS-M4-v4](../../../tickets/sets/TS-M4-v4/index.md) and [M4-WP13-v3](../../../tickets/M4-WP/M4-WP13-v3.md) supersede the WP-13 evidence detail below. WP-12 is approved at `8b090ebb665192af09be30abfa211d06ab501430`; the older status line below is a planning snapshot. The real Google sign-in/reload/Logout gate, local regression, and formatting/linting remain required. WP-13 records one short summary; M5 WP-10 gathers GIS resource and popup/COOP observations while designing CSP. Earlier evidence-shape instructions here are historical where they conflict with revision 3.
+
 **Status:** `in-progress` (`WP-11` approved; `WP-12`/`WP-13` belum diterima). **Source code commit:** `703f6d558b3217c83a4f947bec313a1cdbe16693`. **Trace:** [Project v5](../../project/project-v5.md) `OUT-02`, `DEL-02`, `REQ-15`–`REQ-18`, `SC-05`–`SC-07` → M4 → `WP-11`–`WP-13` → Google SSO yang diverifikasi, sesi yang dapat diakhiri, dan regresi demo.
 
 **Purpose and end-product outcome:** pengguna dapat memilih Google pada Login atau Register dan masuk ke Beranda Logged in hanya setelah token diverifikasi backend Node. Reload mempertahankan sesi selama berlaku; dropdown avatar mengeluarkan pengguna Google maupun demo. Tanpa M4, tombol Google tetap dekoratif dan Logout belum ada. Alur demo, halaman responsif, dan katalog yang sudah diterima tetap tersedia.
