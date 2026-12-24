@@ -2,9 +2,9 @@
 
 ## Klaim dan target end product
 
-`user-intent`: [Project v5](../project/project-v5.md) menambahkan Google SSO pada Login/Register, mempertahankan login demo, dan mewajibkan Logout dari dropdown avatar untuk kedua jalur. Google yang valid menghasilkan Beranda Logged in dan bertahan saat reload; kegagalan atau pembatalan tetap Public. Tidak ada database akun. [Stack v3](../stack/stack-v3.md) memilih backend Node milik proyek, Google Identity Services, `google-auth-library`, dan sesi memori dengan cookie opaque.
+`user-intent`: [Project v5](../project/project-v5.md) menambahkan Google SSO pada Login/Register, mempertahankan login demo, dan mewajibkan Logout dari dropdown avatar untuk kedua jalur. Google yang valid menghasilkan Beranda Logged in dan bertahan saat reload; kegagalan atau pembatalan tetap Public. Tidak ada database akun. [Stack v4](../stack/stack-v4.md) memilih backend Node milik proyek, Google Identity Services, `google-auth-library`, sesi memori dengan cookie opaque, Prettier 3.10.3, dan ESLint 10.17.0.
 
-`observed`: source commit `df2905abcef5330f420ec4f64e680a9cee997923` memiliki halaman `/`, `/login`, `/register`; `demo-state.js` dan dua form memakai `localStorage`; `main.js` mengatur header dan memuat katalog JSON; tombol Google belum aktif; avatar bukan kontrol; `tests/serve.mjs` hanya melayani file statis. Playwright M3 telah lulus untuk alur demo desktop/mobile. Klasifikasi saat refresh adalah **existing-code**, berbeda dari keadaan greenfield pada perencanaan M1.
+`observed`: source commit `703f6d558b3217c83a4f947bec313a1cdbe16693` telah menyelesaikan backend `WP-11` dengan route aplikasi dan sesi pada server Node; [CK WP-11](../../feedback/M4-WP11-CK-001-703f6d5.md) memberi `PASS`. Alur demo, header, dan katalog dari M3 tetap menjadi baseline; UI Google dan avatar Logout belum diterima sebagai `WP-12`. `package.json` pada commit tersebut belum memuat Prettier/ESLint. Working tree terpisah memuat konfigurasi dan script keduanya yang belum dikomit; pemeriksaan lokal `npm run format:check` dan `npm run lint` lulus pada working tree itu. Klasifikasi saat refresh tetap **existing-code**.
 
 End product tahap baru adalah website tiga halaman yang tetap menampilkan Beranda Public, alur demo, filter course, dan tampilan responsif; pengguna juga dapat masuk melalui Google dan mendapat sesi aplikasi yang diverifikasi backend. Setelah Logout dari avatar, kedua jenis keadaan masuk berakhir dan Beranda kembali Public. Belum ada otorisasi course, database akun, atau host produksi yang dipilih. Penyelesaian SSO membutuhkan uji Google nyata pada origin terdaftar, selain uji lokal yang terisolasi.
 
@@ -17,6 +17,7 @@ End product tahap baru adalah website tiga halaman yang tetap menampilkan Berand
 | Tiga halaman dan aset Figma | Pertahankan struktur/responsivitas; integrasikan tombol resmi Google tanpa menyamakan gambar statis dengan SSO. | Perbandingan visual dan uji keyboard/popup. |
 | Katalog JSON/filter dan validasi gambar | Pertahankan perilaku; M5 dapat menghapus penggunaan `blob:` secara terpisah. | Seluruh tab dan kegagalan muat masih benar. |
 | `tests/serve.mjs` | Tetap dapat menjadi harness M3; jalur SSO memerlukan HTTP backend yang melayani aplikasi dan antarmuka sesi pada origin yang sama. | Tes mengakses server yang benar, bukan mock static server untuk klaim SSO nyata. |
+| Formatter/linter pada working tree | Prettier dan ESLint sudah dapat dijalankan lokal tetapi konfigurasi belum ada pada commit WP-11. WP-12 menghasilkan setup yang dikomit sebelum pemeriksaan statis menjadi handoff ke WP-13; WP-11 yang sudah approved tidak diberi syarat baru. | Bukti setup pada commit WP-12 dan hasil pemeriksaan scoped WP-12/WP-13. |
 
 ## Architecture Overview
 
@@ -26,6 +27,7 @@ End product tahap baru adalah website tiga halaman yang tetap menampilkan Berand
 - **Antarmuka:** tiga halaman, aset, katalog, dan batas auth tetap pada satu origin HTTP. Bentuk route, payload, cookie, masa berlaku, dan penanganan error ditetapkan saat ticket design tanpa mengubah keputusan trust.
 - **Keamanan browser:** request pembentukan dan pengakhiran sesi harus menolak origin/CSRF yang tidak sah. Cookie membutuhkan atribut yang sesuai untuk lingkungan. Google GIS dapat membutuhkan CSP/COOP yang berbeda dari kandidat lama M4 CSP; policy final harus diuji dari header respons server dengan Google sungguhan.
 - **Bukti:** tes lokal dengan verifier yang dapat dikendalikan membuktikan kontrak token/sesi, termasuk negatif. Ini tidak menggantikan uji Google sungguhan setelah Web Client ID tersedia. Screenshot dan regresi M3 tetap menjadi dasar tampilan.
+- **Disiplin kode M4:** pilihan Prettier dan ESLint dari Stack v4 berlaku bagi perubahan kode berikutnya. WP-12 menjadi pemilik setup yang dikomit; WP-13 mengonsumsi perintah dan konfigurasi itu untuk cakupan kodenya sendiri. Hasil pemeriksaan statis dicatat terpisah dari bukti uji fungsional. Aturan ini memerlukan pembaruan ticket set sebelum mengikat tiket WP-12/13; kontrak WP-11 yang approved tidak berubah.
 
 ## Decision Register
 
@@ -61,9 +63,19 @@ End product tahap baru adalah website tiga halaman yang tetap menampilkan Berand
 - **Dampak:** M5 `WP-09`/`WP-10`, setelah M4 `WP-13` untuk policy final.
 - **Revisit:** perubahan model GIS, host, browser, atau resource yang diamati.
 
+### D-12 Formatting dan linting untuk pekerjaan M4 berikutnya
+
+- **Status:** `confirmed` sebagai disiplin perencanaan dari [Stack v4](../stack/supporting-stack-v4.md#formatting-and-linting-selection) dan konfigurasi working tree yang diamati; penerapan pada tiket WP-12/13 menunggu revisi ticket set. Tidak berlaku surut pada WP-11 yang approved.
+- **Keputusan dan otoritas:** Prettier 3.10.3 menangani formatting JavaScript/CSS/HTML; ESLint 10.17.0 dengan `@eslint/js` recommended menangani linting JavaScript browser/Node. Satu otoritas pemilihan alat adalah Stack v4; konfigurasi repo yang dikomit oleh WP-12 menjadi otoritas perintah aktual.
+- **Cakupan dan owner:** WP-12 memiliki setup konfigurasi, script, dan dokumentasi pemakaian yang kini ada di working tree tetapi belum dikomit. WP-12 membuktikan file yang diubahnya; WP-13 mengonsumsi setup tersebut dan membuktikan file kode yang diubahnya. Berkas `node_modules`, hasil tes, `.agents`, dan `.atlas` bukan source yang diperiksa. M5 memiliki perencanaan tersendiri sebelum syarat baru ditambahkan ke tiketnya.
+- **Entrypoint dan hasil:** pada konfigurasi working tree yang diamati, `npm run format:check` menjalankan Prettier check untuk `js/mjs/cjs/css/html`; `npm run lint` menjalankan ESLint untuk JavaScript. Setiap pemeriksaan harus selesai dengan exit code 0 dan bukti perintah, commit, serta cakupan perubahan. ESLint recommended menghasilkan error yang memblokir exit code; tidak ada kebijakan `--max-warnings 0` yang dipilih. Formatting dan linting adalah hasil terpisah; tes fungsional tidak menggantikannya.
+- **Setup, baseline, dan pengecualian:** commit WP-11 belum berisi alat ini; WP-12 harus terlebih dahulu mengikat konfigurasi dan perintah ke commit kodenya. Working tree lulus kedua perintah pada 2026-12-24, tetapi itu bukan baseline commit yang diterima. Jika pemeriksaan penuh mengungkap pelanggaran lama, tentukan baseline dan cakupan perbaikan secara eksplisit sebelum mengubah tiket; jangan merapikan file tak terkait atau menganggap pengecualian sudah disetujui. Saat ini tidak ada pengecualian yang disetujui.
+- **Dampak/revisit:** M4 `WP-12` → `WP-13` untuk handoff setup; ticket set M4 perlu direvisi atau disupersesi sebelum GO WP-12. Tinjau ulang bila konfigurasi yang dikomit berbeda, lint severity berubah, atau baseline lama perlu pengecualian.
+
 ## Research and uncertainty
 
 - **R-03 — Apakah Google mengelola sesi aplikasi?** [Integrasi resmi Google](https://developers.google.com/identity/gsi/web/guides/integrate) menyatakan Google memberi ID token, sedangkan aplikasi mengelola sesi sendiri. `documented`, keyakinan tinggi. Dampak: WP-11 memiliki sesi backend; tombol di browser saja tidak memenuhi SSO.
 - **R-04 — Apa syarat verifikasi?** [Panduan token resmi](https://developers.google.com/identity/gsi/web/guides/verify-google-id-token) menjelaskan signature, audience, issuer, expiry, dan `sub`. `documented`, keyakinan tinggi. Dampak: uji negatif WP-11/WP-13.
 - **R-05 — Apa yang belum tersedia?** [Setup resmi Google](https://developers.google.com/identity/gsi/web/guides/get-google-api-clientid) mensyaratkan Web Client ID dan authorized origin. `documented`; kode dan percakapan menunjukkan nilai itu belum tersedia, `observed`/`user-intent`. Dampak: WP-13 tidak dapat menutup gerbang Google nyata sampai konfigurasi ada.
 - **R-06 — Apakah CSP lama cukup?** D-08 mengizinkan sumber sendiri saja, sedangkan dokumentasi setup Google menyebut resource GIS eksternal dan kemungkinan kebutuhan CSP/COOP. `documented` + `inferred`, keyakinan tinggi bahwa D-08 perlu revisi; policy final `unknown` sampai browser diuji. Dampak: WP-10 setelah integrasi.
+- **R-07 — Apakah pilihan formatter/linter Stack v4 sudah menjadi baseline kode?** `git show 703f6d5:package.json` dan inventaris file terlacak menunjukkan belum; working tree memiliki Prettier/ESLint dan kedua check lokal lulus. `observed`, keyakinan tinggi untuk status repo saat refresh. Dampak: D-12 menempatkan setup di WP-12 dan melarang klaim bahwa WP-11 telah memenuhi pemeriksaan statis baru; status perlu ditinjau pada commit WP-12.
