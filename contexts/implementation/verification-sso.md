@@ -1,0 +1,35 @@
+# Verifikasi lintas milestone dan readiness — SSO
+
+**Baseline:** source commit `df2905abcef5330f420ec4f64e680a9cee997923`, [M3 closure](../../checkpoints/M3-CLOSURE-001.md), [Project v5](../project/project-v5.md), dan [Stack v3](../stack/stack-v3.md). [Verifikasi awal](verification.md) mencatat gerbang M1–M3 sebelum penambahan SSO.
+
+| Concern | Pemeriksaan dan bukti minimum | Bila gagal |
+| --- | --- | --- |
+| Trust Google | Backend memverifikasi signature, audience, issuer, expiry; identitas aplikasi memakai `sub`. Uji token valid dan varian salah, tanpa log token. | Kembali ke `WP-11`; jangan membuat sesi dari klaim browser. |
+| Sesi | Cookie opaque/HttpOnly menunjuk sesi memori; status bertahan saat reload, cookie hilang/invalid/expired tidak masuk; Logout mencabut server session dan cookie. Catat hasil HTTP/browser. | Kembali ke `WP-11`/`WP-12`. |
+| CSRF/origin | Pembentukan dan pengakhiran sesi menolak request origin yang tidak sah; atribut cookie diuji pada origin lokal yang dipakai. | Kembali ke `WP-11`. |
+| Alur UI | Login dan Register membuka pilihan Google; valid → Beranda Logged in; gagal/batal → Public. Avatar dropdown dapat dipakai keyboard/mouse; Logout Google dan demo → Public setelah reload. Capture desktop/mobile. | Kembali ke `WP-12`. |
+| Koeksistensi | Bila demo dan Google aktif bersamaan, Google menang; Logout mengakhiri keduanya. Data Register demo tersedia untuk login ulang. | Tinjau D-10 dan `WP-12`/`WP-13`. |
+| Regresi M3 | Register/Login demo sukses/gagal, validasi, header, navigasi, JSON/filter, aset/kegagalan, dan tata letak desktop/mobile tetap lulus. | Kembali ke paket yang merusak seam. |
+| Integrasi nyata | Web Client ID dan authorized origin tersedia; uji browser dengan akun Google sungguhan membuktikan token → backend → sesi → reload/Logout. Simpan origin/versi/hasil tanpa credential. | M5 tetap terbuka; test double tidak menutup gate `WP-13`. |
+| CSP lokal | Setelah M5, server mengirim header pada tiga HTML route; cek GIS, popup/COOP, aset, API, form, katalog dan violation di browser. | Kembali ke `WP-09`/`WP-10`; M4 tetap revisiting. |
+
+## Readiness board
+
+| Area | Status | Alasan |
+| --- | --- | --- |
+| Target dan scope | complete | Project v5 menetapkan SSO jalur kedua, Logout kedua jalur, tanpa DB akun. |
+| Project state | complete | Existing-code: M1–M3 achieved, demo dan katalog menjadi baseline preservasi. |
+| Stack/batas trust | complete untuk rencana | Stack v3 memilih Node, GIS, library resmi, dan sesi memori; detail kontrak pada WP-11. |
+| Keputusan | partial | D-09 confirmed; D-10 prioritas state dan D-11 policy CSP masih proposed. |
+| Paket/dependensi | complete untuk peta kandidat | [M5](milestones/M5-google-sso.md) dan [M4 revisi](milestones/M4-csp-hardening-v2.md) memetakan WP-09–WP-13. |
+| Integrasi eksternal | blocked untuk exit M5 | Web Client ID dan authorized origin belum tersedia. |
+| Bukti | pending | Belum ada kode backend, tes SSO, atau header CSP; closure M3 adalah baseline. |
+
+**Implementation Context:** siap sebagai sumber tiket awal `WP-11` dan `WP-09`. `WP-12` mengikuti kontrak WP-11, `WP-13` membutuhkan konfigurasi Google untuk bukti akhir, dan `WP-10` mengikuti bukti WP-09/WP-13. Tidak ada milestone baru yang achieved karena dokumen ini.
+
+## Approval-needed dan change triggers
+
+- **D-10 proposed:** prioritas Google saat dua jalur aktif dan Logout mengakhiri kedua penanda masuk adalah interpretasi agar hasil Public setelah Logout konsisten. Jika pemilik produk menghendaki switch akun, revisi sebelum menerima WP-12.
+- **D-11 proposed:** policy CSP persisnya ditentukan dari resource nyata; produksi memerlukan host dan pemeriksaan header tersendiri.
+- **Konfigurasi Google:** Web Client ID dan authorized origin harus diberikan/dibuat sebelum gate `WP-13`; ketiadaannya tidak menghalangi pekerjaan backend lokal dan UI terisolasi.
+- Perubahan kebutuhan sesi lintas restart/multi-instance, database akun, protected course, atau hosting memicu revisi Project/Stack/arsitektur dan edge paket sebelum tiket terkait dijalankan.
