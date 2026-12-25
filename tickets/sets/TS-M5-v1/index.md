@@ -10,7 +10,7 @@
 | M5-A | [M5-WP14 v2](../../M5-WP/M5-WP14-v2.md) | `approved` (CK-003 PASS; AM-M5-01; v1 approved historically) | M4 closure; `H-M4-12-STATIC` | WP-15 and WP-16 |
 | M5-A | [M5-WP15](../../M5-WP/M5-WP15.md) | `approved` (CK-003 PASS) | M4 closure; accepted D-05 catalog/filter; `H-M4-12-STATIC` | WP-14 and WP-16 |
 | M5-A | [M5-WP16](../../M5-WP/M5-WP16.md) | `approved` (CK-001 PASS) | M4 closure; accepted D-05 course/assets; `H-M4-12-STATIC` | WP-14 and WP-15 |
-| M5-B | [M5-WP17](../../M5-WP/M5-WP17.md) | `ready` | `H-M5-16` approved card/detail route; `H-M4-12-STATIC` | WP-14 and WP-15 |
+| M5-B | [M5-WP17](../../M5-WP/M5-WP17.md) | `awaiting_review` (GO-001) | `H-M5-16` approved card/detail route; `H-M4-12-STATIC` | WP-14 and WP-15 |
 
 The original three tickets had distinct outcomes: local subscription, catalog navigation, and course detail. They could proceed in parallel, sharing `main.js`, `index.html`, and `styles.css` only with direct regressions on integration. WP-17 is a later repair of the card presentation and consumes the approved WP-16 card/detail route. Its own browser matrix and static checks keep the layout finding reviewable without changing WP-16's accepted contract.
 
