@@ -61,9 +61,9 @@ End product tahap baru adalah website tiga halaman yang tetap menampilkan Berand
 ### D-11 CSP setelah integrasi Google
 
 - **Status:** `proposed`; mengganti D-08.
-- **Arah:** WP-09 menghilangkan kebutuhan gambar `blob:`. WP-10 kemudian menetapkan header CSP lokal dari resource yang benar-benar dibutuhkan tiga halaman dan Google GIS; jangan membuka sumber luas hanya agar tes lulus. COOP dan popup diperiksa pada browser yang digunakan. Host produksi tetap terpisah.
+- **Arah:** WP-09 menghilangkan kebutuhan gambar `blob:` pada `beranda/beranda.js`. WP-10 memakai report-only sebagai diagnosis, kemudian menetapkan header CSP enforced dari resource yang benar-benar dibutuhkan `/beranda`, Login/Register, halaman respons 4xx/5xx, dan GIS. Perubahan working tree `server/csp.mjs`/`server/app.mjs` baru mengirim report-only dengan `img-src blob:` dan belum mengesahkan policy final. Laporan lokal menemukan enam pelanggaran inline style GIS; penyebab dan allowance sempit diuji pada origin terdaftar sebelum enforcement. COOP dan popup diperiksa pada browser yang digunakan. Host produksi tetap terpisah.
 - **Dampak:** M6 `WP-09`/`WP-10`, setelah M4 `WP-13` dan gate M5 untuk policy final; lihat [peta aktif](milestones-v2.md).
-- **Revisit:** perubahan model GIS, host, browser, atau resource yang diamati.
+- **Revisit:** perubahan model GIS, host, browser, resource yang diamati, atau hasil sign-in nyata di bawah policy. Lihat [rekonsiliasi bukti M6](milestones/M6-csp-hardening.md#rekonsiliasi-kode-dan-laporan-csp).
 
 ### D-12 Formatting dan linting untuk pekerjaan M4 berikutnya
 

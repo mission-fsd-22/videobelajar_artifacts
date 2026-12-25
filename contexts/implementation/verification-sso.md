@@ -13,7 +13,7 @@
 | Formatting M4 berikutnya | Setelah ticket set diperbarui, WP-12 menyiapkan konfigurasi Prettier 3.10.3 yang dikomit dan membuktikan `npm run format:check` untuk source `js/mjs/cjs/css/html`; WP-13 memakai setup itu dan membuktikan scope kode yang diubahnya. Simpan konfigurasi/commit, daftar file terdampak, output, dan exit code 0 per paket. Tidak berlaku surut pada WP-11. | Kembali ke pemilik paket terkait; bila masalah berasal dari kode lama yang tak termasuk scope, tetapkan baseline/pengecualian melalui planning sebelum menambah syarat tiket. |
 | Linting M4 berikutnya | Setelah ticket set diperbarui, WP-12 menyiapkan ESLint 10.17.0 dan `@eslint/js` recommended yang dikomit; WP-12/13 masing-masing membuktikan `npm run lint` untuk JavaScript yang diubah, dengan konfigurasi/commit, daftar file terdampak, output, dan exit code 0. Perlakuan warning mengikuti konfigurasi, tanpa kebijakan `--max-warnings 0` baru. Bukti tes fungsional tidak menggantikan baris ini. | Kembali ke pemilik paket terkait; jangan menambahkan blocking row pada tiket frozen atau mengubah lint severity diam-diam. |
 | Integrasi nyata | Web Client ID dan authorized origin tersedia; uji browser dengan akun Google sungguhan dari Login dan Register membuktikan backend sign-in → sesi → reload/Logout. Simpan ringkasan pendek berisi commit, origin, browser, hasil, dan observasi HTTP tersanitasi tanpa credential atau screenshot akun. [WP-13 revision 3](../../tickets/M4-WP/M4-WP13-v3.md) menetapkan format bukti efektif. | M4 tetap terbuka; test double tidak menutup gate `WP-13`. |
-| CSP lokal M6 | Setelah M5, server mengirim header pada tiga HTML route; cek GIS, popup/COOP, aset, API, form, katalog, newsletter, dropdown kategori, dan popup course serta violation di browser. | Kembali ke `WP-09`/`WP-10`; M6 tetap planned sampai gerbang lulus. |
+| CSP lokal M6 | Setelah M5, server mengirim header enforced pada `/beranda`, Login/Register, dan respons kesalahan dokumen; cek redirect, HEAD, GIS, popup/COOP, aset, API, form, katalog, newsletter, kategori, dan popup course serta violation di browser. | Kembali ke `WP-09`/`WP-10`; M6 tetap planned sampai gerbang lulus. |
 
 ## Verifikasi M5 dan handoff M6
 
@@ -29,6 +29,16 @@
 | Disiplin kode M5 / Stack v5 | Tiap paket yang mengubah kode mencatat `npm run format:check` dan `npm run lint` secara terpisah dengan commit, scope file, konfigurasi, output, dan exit code 0. Severity ESLint mengikuti konfigurasi yang dikomit; tidak ada `--max-warnings 0` baru. | Tentukan baseline/pengecualian untuk pelanggaran lama di planning; jangan perluas cleanup di tiket. |
 | Gate M5 → M6 | Regresi M4 dan katalog Public/Logged in tetap lulus pada `/beranda`. M6 `WP-10` kemudian mengulangi alur M5 dengan header CSP server yang nyata pada route dan path aset final. | M5 belum achieved; M6 `WP-10` belum boleh menutup gate. |
 
+## Verifikasi M6 CSP
+
+| Tahap / bukti | Batas penerimaan dan tindakan bila gagal |
+| --- | --- |
+| Diagnosis saat ini | [Laporan lokal](milestones/M6-csp-hardening.md#rekonsiliasi-kode-dan-laporan-csp) mencatat report-only, enam pelanggaran inline style GIS, serta dua respons `/gsi/button` 403 pada Client ID terkontrol. Laporan dengan `headerSource: playwright-injected-candidate` tidak membuktikan header server. Popup terbuka tidak membuktikan sign-in. Jangan naikkan status M6 dari bukti ini. |
+| `WP-09` | Pada commit paket, uji aset valid, hilang, MIME keliru, decode rusak, JSON gagal, filter, kartu dan popup pada desktop/mobile; buktikan kebutuhan `blob:` hilang. Bila salah, perbaiki jalur katalog dan ulangi regresi popup sebelum `WP-10`. |
+| Header `WP-10` | Catat header mentah `Content-Security-Policy` dari server dan policy tepat pada `/beranda`, `/login/`, `/register/`, dan contoh dokumen 404/5xx. Catat perilaku redirect `/`/`/beranda/`, HEAD, API dan aset tanpa mengubah status/body yang diterima M5. Report-only boleh menyertai diagnosis tetapi tidak memenuhi exit gate. |
+| Browser `WP-10` | Uji Public, demo, Login/Register Google nyata pada origin terdaftar, gagal/batal, sesi/reload/Logout, katalog gagal, newsletter, kategori, footer, popup course, desktop/mobile. Rekam violation, request gagal, console, COOP dan hasil popup; selesaikan pelanggaran inline style GIS dengan allowance terkecil yang dibuktikan. Jika alur terblokir, ubah policy atau dependensi yang tepat lalu ulangi. |
+| Reproduksibilitas | Simpan commit, asal header `server`, origin, browser/versi, viewport, skenario, hasil, path bukti, dan hasil `npm run format:check` serta `npm run lint` terpisah. Jangan simpan token, cookie, credential, atau identitas akun Google. Perubahan GIS, browser, origin, atau host memicu cek ulang yang relevan. |
+
 ## Readiness board
 
 | Area | Status | Dasar |
@@ -40,9 +50,9 @@
 | Tambahan route M5 | complete untuk ticket planning | `WP-18` memakai Project v7, Stack v6, dan D-14 confirmed pada code commit `4e8de03f`. |
 | Tambahan respons M5 | complete untuk ticket planning | `WP-19` dan D-15 memakai Project v8 `REQ-24`/`REQ-25`/`SC-12`/`SC-13` serta Stack v7 `CD-19`/`CD-20`. `H-M5-18` sudah approved. |
 | Integrasi eksternal | complete untuk baseline M4 | Uji Google nyata pada origin terdaftar lulus di M4 closure; perubahan origin/integrasi memerlukan pengujian ulang. |
-| M6 | planned | `WP-09` dapat paralel dengan M5; `WP-10` menunggu `WP-09` dan gate M5. |
+| M6 | planned; `WP-09` eligible | M5 sudah achieved; `WP-10` menunggu `WP-09`. Report-only dan laporan GIS adalah diagnosis, belum policy enforced atau gate M6. |
 
-**Implementation Context:** `ready` untuk perencanaan `WP-19` setelah sinkronisasi Project v8/Stack v7. **Ticket-generation readiness `WP-19`:** sumber bernomor tersedia untuk perincian tiket; `WP-18` tetap approved dan kontrak M5 terdahulu tidak dibuka ulang. **M6:** `WP-10` tetap menunggu gate M5 termasuk `H-M5-19`, route/path akhir, dan bukti `WP-09`; policy CSP final tetap berbasis resource yang diamati.
+**Implementation Context:** M5 telah ditutup dan sumber Project v8/Stack v7 tetap aktif. **Ticket-generation readiness M6:** `WP-09` eligible; `WP-10` menunggu hasil `WP-09`, memakai `H-M5-19`, route/path akhir, dan M4 `WP-13`. Policy CSP final tetap berbasis resource yang diamati dan diuji sebagai header enforced dari server.
 
 ## Change triggers
 
