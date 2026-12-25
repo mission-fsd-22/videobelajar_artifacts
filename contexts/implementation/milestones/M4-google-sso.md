@@ -1,5 +1,7 @@
 # M4 — Google SSO dan Logout dua jalur
 
+**Catatan penomoran:** rujukan `M5 WP-09/WP-10` dalam snapshot perencanaan di bawah kini bernama [M6 CSP](M6-csp-hardening.md); lihat [peta aktif](../milestones-v2.md).
+
 **Status:** `achieved` on code commit `a0dadcc2e82bec07f8587775ac674e75d02f576a`; [M4 closure](../../../checkpoints/M4-CLOSURE-001.md). WP-11, WP-12 and WP-13 are approved. `H-M4-13` supplies the verified Google flow and regression evidence to M5 WP-10. The planning snapshot below retains historical decisions.
 
 **WP-13 evidence update (AM-M4-03):** [TS-M4-v4](../../../tickets/sets/TS-M4-v4/index.md) and [M4-WP13-v3](../../../tickets/M4-WP/M4-WP13-v3.md) supersede the WP-13 evidence detail below. WP-12 is approved at `8b090ebb665192af09be30abfa211d06ab501430`; the older status line below is a planning snapshot. The real Google sign-in/reload/Logout gate, local regression, and formatting/linting remain required. WP-13 records one short summary; M5 WP-10 gathers GIS resource and popup/COOP observations while designing CSP. Earlier evidence-shape instructions here are historical where they conflict with revision 3.

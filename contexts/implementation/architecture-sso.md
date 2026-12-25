@@ -1,6 +1,8 @@
-# Architecture Overview and Decision Register — Google SSO extension
+# Architecture Overview and Decision Register — M4 baseline dan M5 Beranda
 
 ## Klaim dan target end product
+
+**Current M5 refresh:** [Project v6](../project/project-v6.md), [Stack v5](../stack/stack-v5.md), dan [M4 closure](../../checkpoints/M4-CLOSURE-001.md) kini menjadi baseline aktif pada source commit `a0dadcc2e82bec07f8587775ac674e75d02f576a`. Uraian M4 historis di bawah menjelaskan keputusan saat integrasi berlangsung; klaim bahwa WP-12/13, Google nyata, atau setup statis masih pending tidak berlaku untuk status aktif. M5 memperluas Beranda dengan newsletter browser lokal, kategori dari JSON yang sama, dan popup course; M6 tetap memiliki gate CSP server.
 
 `user-intent`: [Project v5](../project/project-v5.md) menambahkan Google SSO pada Login/Register, mempertahankan login demo, dan mewajibkan Logout dari dropdown avatar untuk kedua jalur. Google yang valid menghasilkan Beranda Logged in dan bertahan saat reload; kegagalan atau pembatalan tetap Public. Tidak ada database akun. [Stack v4](../stack/stack-v4.md) memilih backend Node milik proyek, Google Identity Services, `google-auth-library`, sesi memori dengan cookie opaque, Prettier 3.10.3, dan ESLint 10.17.0.
 
@@ -15,7 +17,7 @@ End product tahap baru adalah website tiga halaman yang tetap menampilkan Berand
 | Register/Login demo dan `localStorage` | Pertahankan alur dan data contoh; tambahkan penghapusan penanda masuk saat Logout. Jangan menganggapnya identitas tepercaya. | Regresi sukses/gagal demo dan Logout/reload. |
 | Header Beranda Public/Logged in | Perluas sumber keadaan untuk sesi Google; cegah perpindahan jalur masuk sampai Logout. Avatar menjadi kontrol dropdown Logout. | Capture desktop/mobile untuk Public, demo, Google, dan setelah keluar; uji percobaan berpindah jalur. |
 | Tiga halaman dan aset Figma | Pertahankan struktur/responsivitas; integrasikan tombol resmi Google tanpa menyamakan gambar statis dengan SSO. | Perbandingan visual dan uji keyboard/popup. |
-| Katalog JSON/filter dan validasi gambar | Pertahankan perilaku; M5 dapat menghapus penggunaan `blob:` secara terpisah. | Seluruh tab dan kegagalan muat masih benar. |
+| Katalog JSON/filter dan validasi gambar | Pertahankan perilaku; M6 `WP-09` dapat menghapus penggunaan `blob:` secara terpisah. | Seluruh tab dan kegagalan muat masih benar. |
 | `tests/serve.mjs` | Tetap dapat menjadi harness M3; jalur SSO memerlukan HTTP backend yang melayani aplikasi dan antarmuka sesi pada origin yang sama. | Tes mengakses server yang benar, bukan mock static server untuk klaim SSO nyata. |
 | Formatter/linter pada working tree | Prettier dan ESLint sudah dapat dijalankan lokal tetapi konfigurasi belum ada pada commit WP-11. WP-12 menghasilkan setup yang dikomit sebelum pemeriksaan statis menjadi handoff ke WP-13; WP-11 yang sudah approved tidak diberi syarat baru. | Bukti setup pada commit WP-12 dan hasil pemeriksaan scoped WP-12/WP-13. |
 
@@ -60,17 +62,24 @@ End product tahap baru adalah website tiga halaman yang tetap menampilkan Berand
 
 - **Status:** `proposed`; mengganti D-08.
 - **Arah:** WP-09 menghilangkan kebutuhan gambar `blob:`. WP-10 kemudian menetapkan header CSP lokal dari resource yang benar-benar dibutuhkan tiga halaman dan Google GIS; jangan membuka sumber luas hanya agar tes lulus. COOP dan popup diperiksa pada browser yang digunakan. Host produksi tetap terpisah.
-- **Dampak:** M5 `WP-09`/`WP-10`, setelah M4 `WP-13` untuk policy final.
+- **Dampak:** M6 `WP-09`/`WP-10`, setelah M4 `WP-13` dan gate M5 untuk policy final; lihat [peta aktif](milestones-v2.md).
 - **Revisit:** perubahan model GIS, host, browser, atau resource yang diamati.
 
 ### D-12 Formatting dan linting untuk pekerjaan M4 berikutnya
 
-- **Status:** `confirmed` sebagai disiplin perencanaan dari [Stack v4](../stack/supporting-stack-v4.md#formatting-and-linting-selection) dan konfigurasi working tree yang diamati; penerapan pada tiket WP-12/13 menunggu revisi ticket set. Tidak berlaku surut pada WP-11 yang approved.
+- **Status:** `confirmed`; diterapkan pada revisi tiket WP-12/13 dan dibuktikan pada [M4 closure](../../checkpoints/M4-CLOSURE-001.md). Tidak berlaku surut pada WP-11 yang approved. Pilihan alat kini dicatat [Stack v5](../stack/supporting-stack-v5.md#formatting-and-linting-selection).
 - **Keputusan dan otoritas:** Prettier 3.10.3 menangani formatting JavaScript/CSS/HTML; ESLint 10.17.0 dengan `@eslint/js` recommended menangani linting JavaScript browser/Node. Satu otoritas pemilihan alat adalah Stack v4; konfigurasi repo yang dikomit oleh WP-12 menjadi otoritas perintah aktual.
 - **Cakupan dan owner:** WP-12 memiliki setup konfigurasi, script, dan dokumentasi pemakaian yang kini ada di working tree tetapi belum dikomit. WP-12 membuktikan file yang diubahnya; WP-13 mengonsumsi setup tersebut dan membuktikan file kode yang diubahnya. Berkas `node_modules`, hasil tes, `.agents`, dan `.atlas` bukan source yang diperiksa. M5 memiliki perencanaan tersendiri sebelum syarat baru ditambahkan ke tiketnya.
 - **Entrypoint dan hasil:** pada konfigurasi working tree yang diamati, `npm run format:check` menjalankan Prettier check untuk `js/mjs/cjs/css/html`; `npm run lint` menjalankan ESLint untuk JavaScript. Setiap pemeriksaan harus selesai dengan exit code 0 dan bukti perintah, commit, serta cakupan perubahan. ESLint recommended menghasilkan error yang memblokir exit code; tidak ada kebijakan `--max-warnings 0` yang dipilih. Formatting dan linting adalah hasil terpisah; tes fungsional tidak menggantikannya.
 - **Setup, baseline, dan pengecualian:** commit WP-11 belum berisi alat ini; WP-12 harus terlebih dahulu mengikat konfigurasi dan perintah ke commit kodenya. Working tree lulus kedua perintah pada 2026-12-24, tetapi itu bukan baseline commit yang diterima. Jika pemeriksaan penuh mengungkap pelanggaran lama, tentukan baseline dan cakupan perbaikan secara eksplisit sebelum mengubah tiket; jangan merapikan file tak terkait atau menganggap pengecualian sudah disetujui. Saat ini tidak ada pengecualian yang disetujui.
 - **Dampak/revisit:** M4 `WP-12` → `WP-13` untuk handoff setup; ticket set M4 perlu direvisi atau disupersesi sebelum GO WP-12. Tinjau ulang bila konfigurasi yang dikomit berbeda, lint severity berubah, atau baseline lama perlu pengecualian.
+
+### D-13 Batas data dan interaksi M5 Beranda
+
+- **Status:** `confirmed` oleh Project v6, Stack v5, dan rencana M5 pada source commit `a0dadcc2`.
+- **Keputusan:** daftar newsletter adalah state `localStorage` browser yang terpisah dari akun demo dan sesi Google; tidak ada request pengiriman. Tab, dropdown header, footer, dan popup memakai satu `data/course-catalog.json` yang sudah divalidasi. Kegagalan katalog tidak menghasilkan kategori atau detail buatan. Popup memulihkan fokus ke kartu pemicu.
+- **Dampak:** M5 `WP-14`–`WP-16`; M6 `WP-10` menguji interaksi ini di bawah header CSP yang sebenarnya.
+- **Revisit:** pengiriman email nyata, sinkronisasi lintas perangkat, perubahan skema/kepemilikan katalog, atau perilaku pembelian/pemutaran.
 
 ## Research and uncertainty
 

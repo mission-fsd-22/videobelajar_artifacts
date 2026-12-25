@@ -1,6 +1,8 @@
 # M5 — Newsletter & Footer: catatan cakupan
 
-Status `proposed` untuk perencanaan M5. Sumber kebutuhan pengguna dan `docs/requirement/slide-2-4-mission-card-3.md` pada repositori kode. Baseline kode `a0dadcc2e82bec07f8587775ac674e75d02f576a` pada `videobelajar`.
+**Status dokumen:** sumber kebutuhan historis yang telah diadopsi [rencana M5 aktif](M5-newsletter-footer.md) dan [peta milestone](../milestones-v2.md). Catatan penutup tentang peta yang belum direvisi adalah keadaan saat catatan ini pertama dibuat.
+
+Status awal `proposed` saat catatan dibuat; Project v6/Stack v5 dan rencana M5 aktif telah mengadopsi cakupan ini. Sumber kebutuhan pengguna dan `docs/requirement/slide-2-4-mission-card-3.md` pada repositori kode. Baseline kode `a0dadcc2e82bec07f8587775ac674e75d02f576a` pada `videobelajar`.
 
 ## Newsletter
 

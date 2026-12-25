@@ -1,26 +1,31 @@
-# Peta milestone aktif — tahap Google SSO
+# Peta milestone aktif — M5 pengalaman Beranda, M6 CSP
 
-**Baseline:** [Project v5](../project/project-v5.md), [Stack v4](../stack/stack-v4.md), source commit `703f6d558b3217c83a4f947bec313a1cdbe16693`. [Peta awal](milestones.md) tetap menjadi catatan M1–M3 dan rancangan lama M4 CSP sebelum SSO.
+**Baseline terlaksana:** [Project v6](../project/project-v6.md), [Stack v5](../stack/stack-v5.md), source commit `a0dadcc2e82bec07f8587775ac674e75d02f576a`, dan [M4 closure](../../checkpoints/M4-CLOSURE-001.md). **Sumber perluasan:** [catatan kebutuhan M5](milestones/M5-newsletter-footer-scope-note.md). Project v6/Stack v5 telah memasukkan newsletter, dropdown kategori, dan popup course sebagai cakupan M5. [Peta awal](milestones.md) dan [rencana M5 CSP lama](milestones/M5-csp-hardening.md) adalah riwayat, bukan penomoran aktif.
 
-| Outcome | Milestone | Paket | Bukti akhir |
+| Outcome | Milestone | Paket rencana | Bukti akhir |
 | --- | --- | --- | --- |
-| `OUT-01`, `DEL-01`, `SC-01`–`SC-04` | M1–M3 achieved | `WP-01`–`WP-08` | [M3 closure](../../checkpoints/M3-CLOSURE-001.md) dan bukti browser/visual |
-| `OUT-02`, `REQ-16`/`REQ-17`, `SC-05` | [M4](milestones/M4-google-sso.md) achieved | `WP-11` approved | [CK PASS](../../feedback/M4-WP11-CK-001-703f6d5.md): verifikasi Google server dan sesi yang dapat dibaca/dicabut |
-| `OUT-02`, `REQ-15`/`REQ-18`, `SC-05`–`SC-07` | M4 achieved | `WP-12` approved | [CK PASS](../../feedback/M4-WP12-CK-002-8b090eb.md): Google pada Login/Register, Logout dua jalur, Prettier/ESLint |
-| `OUT-01`/`OUT-02`, `SC-01`–`SC-07` | M4 achieved | `WP-13` approved | [M4 closure](../../checkpoints/M4-CLOSURE-001.md): Google nyata, regresi dan pemeriksaan statis |
-| `OUT-01`, `SC-02` | [M5 CSP](milestones/M5-csp-hardening.md) planned | `WP-09` | Katalog tanpa URL gambar `blob:` dengan perilaku sama |
-| `OUT-01`/`OUT-02`, `SC-01`–`SC-07` | M5 | `WP-10` | CSP dari respons server lokal, GIS/popup dan seluruh alur lulus |
+| `OUT-01`, `DEL-01`, `SC-01`–`SC-04` | M1–M3 achieved | `WP-01`–`WP-08` | [M3 closure](../../checkpoints/M3-CLOSURE-001.md) |
+| `OUT-02`, `SC-05`–`SC-07` | [M4 Google SSO](milestones/M4-google-sso.md) achieved | `WP-11`–`WP-13` approved | [M4 closure](../../checkpoints/M4-CLOSURE-001.md): Google nyata, Logout dua jalur, regresi |
+| `OUT-03`, `REQ-19`, `SC-08`: langganan newsletter lokal | [M5 pengalaman Beranda](milestones/M5-newsletter-footer.md) planned | `WP-14` (usulan) | Email valid/duplikat, dua alert sesuai teks, persistensi reload, input tidak valid ditolak |
+| `OUT-03`, `REQ-20`, `SC-09`: footer dan dropdown kategori header | M5 planned | `WP-15` (usulan) | Keduanya memakai `categories` dari JSON; pilihan memfilter koleksi pada Public/Logged in, reset dan kegagalan JSON benar |
+| `OUT-03`, `REQ-21`, `SC-10`: detail kartu course | M5 planned | `WP-16` (usulan) | Popup dari data course JSON, tutup/Escape, fokus kembali, desktop/mobile |
+| `OUT-01`, `SC-02` | [M6 CSP lokal](milestones/M6-csp-hardening.md) planned | `WP-09` (ID lama dipertahankan) | Katalog tanpa URL gambar `blob:` dengan perilaku sama |
+| `OUT-01`/`OUT-02`, `SC-01`–`SC-07`, kebutuhan M5 | M6 planned | `WP-10` (ID lama dipertahankan) | Header CSP server pada tiga HTML route; alur M1–M5 dan Google/GIS/popup lulus |
 
-## Urutan dan pekerjaan paralel
+## Urutan dan dependensi
 
 ```text
-M3 achieved ──> WP-11 ──> WP-12 ──> WP-13 ──┐
-     │                                       │
-     └──────────────> WP-09 ────────────────┴──> WP-10
+M1–M3 achieved ──> M4 achieved ──> WP-14 ─┐
+                              ├──> WP-15 ──┼──> M5 gate ──┐
+                              └──> WP-16 ──┘              │
+M3/M4 baseline ────────────────────────────> WP-09 ────────┼──> WP-10 ──> M6 gate
+M4 WP-13 ───────────────────────────────────────────────────┘
 ```
 
-Adjacency paket aktif: `WP-11 -> WP-12` (backend interface; WP-11 approved), `WP-11 -> WP-13` (trust evidence), `WP-12 -> WP-13` (UI verification dan setup formatter/linter setelah revisi ticket set), `WP-09 -> WP-10` (catalog interface), `WP-13 -> WP-10` (GIS/CSP evidence). D-12 dan revisi ticket set adalah gate kontrak sebelum kewajiban statis WP-12 berlaku. M3 adalah baseline preservasi untuk kelimanya. Tidak ada edge `WP-09` ke paket M4. ID `WP-09`/`WP-10` dipertahankan dari rancangan CSP lama untuk keterlacakan. Web Client ID dan authorized origin adalah gerbang eksternal untuk exit `WP-13`.
+`WP-14`, `WP-15`, dan `WP-16` adalah ID perencanaan, belum tiket atau kontrak yang disetujui. Ketiganya dapat dikerjakan paralel berdasarkan Project v6/Stack v5 dan M4 closure. `WP-15` memakai master kategori yang sama dengan tab; `WP-16` memakai course dari JSON dan mekanisme gambar katalog. Bila `WP-09` mengubah mekanisme gambar yang dipakai popup, koordinasikan interface `WP-09`/`WP-16` sebelum implementasi. Tidak ada hard edge antar ketiga paket M5.
 
-**Fixture-replacement map:** verifier/respons terkontrol pada tes `WP-11`/`WP-12` → uji Google nyata `WP-13`, dengan invariant hanya identitas valid menghasilkan sesi. JSON katalog tetap fixture lokal; `WP-09` hanya mengganti jalur gambar `blob:` dan `WP-10` membuktikan perilaku di bawah CSP. Data demo `localStorage` tidak bermigrasi ke backend.
+Adjacency keras untuk M6: M3 → `WP-09` (baseline katalog); `WP-09` → `WP-10` (gambar tanpa `blob:`); M4 `WP-13` → `WP-10` (GIS dan sesi nyata); M5 gate → `WP-10` (perilaku baru yang harus lolos CSP). M3/M4 juga baseline regresi `WP-10`. `WP-09` boleh berjalan paralel dengan M5; penyelesaian M5 diperlukan sebelum gate akhir `WP-10`. ID `WP-09`/`WP-10` dipertahankan untuk keterlacakan rancangan CSP lama.
 
-**Readiness:** M4 achieved; `H-M4-13` tersedia untuk M5 `WP-10`. `WP-09` independen dan tetap perlu diselesaikan sebelum `WP-10`.
+**Fixture dan handoff:** JSON kategori/course serta aset lokal tetap sumber Beranda. `WP-15` dan `WP-16` mengonsumsi sumber itu; `WP-09` mengganti jalur gambar sementara tanpa mengubah skema atau perilaku gagal. Newsletter menyimpan email di `localStorage` browser sebagai simulasi, tanpa layanan pengiriman. `WP-10` membuktikan UI baru, katalog, demo, dan Google tetap bekerja di bawah policy server. Data akun demo tidak bermigrasi ke backend.
+
+**Readiness:** M4 achieved. M5 dan M6 masih planned. Peta paket M5 siap menjadi sumber ticket set; M6 `WP-10` menunggu gate M5, `WP-09`, dan hasil M4 `WP-13`. `H-M4-13` tersedia untuk pengujian M6. Klaim CSP hanya untuk server lokal sampai host produksi dipilih dan headernya diverifikasi.

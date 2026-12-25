@@ -1,5 +1,7 @@
 # M5 — CSP lokal setelah Google SSO
 
+**Arsip penomoran:** rencana ini telah dipindahkan ke [M6 CSP](M6-csp-hardening.md). Status dan rujukan M5 di bawah adalah snapshot perencanaan lama; gunakan [peta aktif](../milestones-v2.md) untuk urutan sekarang.
+
 **Status:** `planned`; disusun ulang dari [rencana lama M4 CSP](M4-csp-hardening.md). **Source code commit:** `df2905abcef5330f420ec4f64e680a9cee997923`. **Trace:** Project v5 `OUT-01`/`OUT-02`, `SC-01`–`SC-07` → M5 → `WP-09`/`WP-10` → CSP yang benar-benar dikirim server lokal dan tidak memutus website, demo, atau Google SSO.
 
 **Outcome:** katalog tidak membutuhkan gambar `blob:`; server HTTP aplikasi mengirim CSP yang sesuai dengan resource halaman dan Google Identity Services. Alur Public, demo, Google, Logout, dan katalog lulus di browser dengan header tersebut. Klaim ini terbatas pada server lokal hingga host produksi dipilih dan diperiksa.

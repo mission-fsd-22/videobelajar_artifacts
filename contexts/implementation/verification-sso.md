@@ -1,8 +1,8 @@
-# Verifikasi lintas milestone dan readiness — SSO
+# Verifikasi lintas milestone — M4 baseline, M5 Beranda, M6 CSP
 
-**Baseline:** source commit `703f6d558b3217c83a4f64e680a9cee997923`, [M3 closure](../../checkpoints/M3-CLOSURE-001.md), [WP-11 CK PASS](../../feedback/M4-WP11-CK-001-703f6d5.md), [Project v5](../project/project-v5.md), dan [Stack v4](../stack/stack-v4.md). [Verifikasi awal](verification.md) mencatat gerbang M1–M3 sebelum penambahan SSO.
+**Baseline aktif:** source commit `a0dadcc2e82bec07f8587775ac674e75d02f576a`, [M4 closure](../../checkpoints/M4-CLOSURE-001.md), [Project v6](../project/project-v6.md), dan [Stack v5](../stack/stack-v5.md). [Verifikasi awal](verification.md) mencatat gerbang M1–M3. Baris M4 di bawah merekam kontrak yang sudah diterima; bukti closure adalah status akhirnya.
 
-| Concern | Pemeriksaan dan bukti minimum | Bila gagal |
+| Kontrak M4 historis | Pemeriksaan dan bukti minimum | Bila gagal |
 | --- | --- | --- |
 | Trust Google | Backend memverifikasi signature, audience, issuer, expiry; identitas aplikasi memakai `sub`. Uji token valid dan varian salah, tanpa log token. | Kembali ke `WP-11`; jangan membuat sesi dari klaim browser. |
 | Sesi | Cookie opaque/HttpOnly menunjuk sesi memori; status bertahan saat reload, cookie hilang/invalid/expired tidak masuk; Logout mencabut server session dan cookie. Catat hasil HTTP/browser. | Kembali ke `WP-11`/`WP-12`. |
@@ -13,26 +13,33 @@
 | Formatting M4 berikutnya | Setelah ticket set diperbarui, WP-12 menyiapkan konfigurasi Prettier 3.10.3 yang dikomit dan membuktikan `npm run format:check` untuk source `js/mjs/cjs/css/html`; WP-13 memakai setup itu dan membuktikan scope kode yang diubahnya. Simpan konfigurasi/commit, daftar file terdampak, output, dan exit code 0 per paket. Tidak berlaku surut pada WP-11. | Kembali ke pemilik paket terkait; bila masalah berasal dari kode lama yang tak termasuk scope, tetapkan baseline/pengecualian melalui planning sebelum menambah syarat tiket. |
 | Linting M4 berikutnya | Setelah ticket set diperbarui, WP-12 menyiapkan ESLint 10.17.0 dan `@eslint/js` recommended yang dikomit; WP-12/13 masing-masing membuktikan `npm run lint` untuk JavaScript yang diubah, dengan konfigurasi/commit, daftar file terdampak, output, dan exit code 0. Perlakuan warning mengikuti konfigurasi, tanpa kebijakan `--max-warnings 0` baru. Bukti tes fungsional tidak menggantikan baris ini. | Kembali ke pemilik paket terkait; jangan menambahkan blocking row pada tiket frozen atau mengubah lint severity diam-diam. |
 | Integrasi nyata | Web Client ID dan authorized origin tersedia; uji browser dengan akun Google sungguhan dari Login dan Register membuktikan backend sign-in → sesi → reload/Logout. Simpan ringkasan pendek berisi commit, origin, browser, hasil, dan observasi HTTP tersanitasi tanpa credential atau screenshot akun. [WP-13 revision 3](../../tickets/M4-WP/M4-WP13-v3.md) menetapkan format bukti efektif. | M4 tetap terbuka; test double tidak menutup gate `WP-13`. |
-| CSP lokal | Setelah M4, server mengirim header pada tiga HTML route; cek GIS, popup/COOP, aset, API, form, katalog dan violation di browser. | Kembali ke `WP-09`/`WP-10`; M5 tetap planned sampai gerbang lulus. |
+| CSP lokal M6 | Setelah M5, server mengirim header pada tiga HTML route; cek GIS, popup/COOP, aset, API, form, katalog, newsletter, dropdown kategori, dan popup course serta violation di browser. | Kembali ke `WP-09`/`WP-10`; M6 tetap planned sampai gerbang lulus. |
+
+## Verifikasi M5 dan handoff M6
+
+| Paket / sumber | Bukti pada revisi kode paket | Bila gagal |
+| --- | --- | --- |
+| `WP-14` / `REQ-19`, `SC-08` | Browser Public/Logged in desktop/mobile: Subscribe dan Enter, email valid/duplikat/tidak valid, kedua teks alert, daftar unik di `localStorage` setelah reload, tanpa request pengiriman email. | Kembali ke `WP-14`; jangan mengganti simulasi dengan layanan yang tidak disetujui. |
+| `WP-15` / `REQ-20`, `SC-09` | Kategori tab/header/footer berasal dari JSON yang sama; klik dan keyboard memfilter, Semua Kelas mereset, Escape/klik luar menutup, keadaan aktif benar, JSON gagal tidak menghasilkan kategori palsu; navigasi akun tetap bekerja. | Kembali ke `WP-15`; jangan membuat daftar kategori kedua. |
+| `WP-16` / `REQ-21`, `SC-10` | Tiap kartu membuka detail field JSON yang cocok; close/Escape dan fokus kembali; desktop/mobile, keyboard, JSON/aset gagal, serta regresi akun. | Kembali ke `WP-16`; selaraskan dengan M6 `WP-09` bila jalur gambar berubah. |
+| Disiplin kode M5 / Stack v5 | Tiap paket yang mengubah kode mencatat `npm run format:check` dan `npm run lint` secara terpisah dengan commit, scope file, konfigurasi, output, dan exit code 0. Severity ESLint mengikuti konfigurasi yang dikomit; tidak ada `--max-warnings 0` baru. | Tentukan baseline/pengecualian untuk pelanggaran lama di planning; jangan perluas cleanup di tiket. |
+| Gate M5 → M6 | Regresi M4 dan katalog Public/Logged in tetap lulus. M6 `WP-10` kemudian mengulangi alur M5 dengan header CSP server yang nyata. | M5 belum achieved; M6 `WP-10` belum boleh menutup gate. |
 
 ## Readiness board
 
-| Area | Status | Alasan |
+| Area | Status | Dasar |
 | --- | --- | --- |
-| Target dan scope | complete | Project v5 menetapkan SSO jalur kedua, Logout kedua jalur, tanpa DB akun. |
-| Project state | complete | Existing-code: M1–M3 achieved, demo dan katalog menjadi baseline preservasi. |
-| Stack/batas trust | complete untuk rencana | Stack v4 mempertahankan Node, GIS, library resmi, dan sesi memori serta memilih Prettier/ESLint; WP-11 sudah approved. |
-| Keputusan | complete untuk konteks M4 | D-09, D-10, dan D-12 confirmed; D-11 policy CSP M5 masih proposed. Setup D-12 belum ada pada source commit. |
-| Paket/dependensi | partial untuk tiket berikutnya | [M4](milestones/M4-google-sso.md) memetakan WP-12 sebagai pemilik setup dan WP-13 konsumennya; ticket set M4 frozen belum memuat kewajiban ini. |
-| Integrasi eksternal | blocked untuk exit M4 | Web Client ID dan authorized origin belum tersedia. |
-| Bukti | partial | WP-11 memiliki CK PASS. Konfigurasi Prettier/ESLint baru diamati di working tree; belum ada bukti setup pada commit. Google nyata dan CSP tetap pending. |
+| Target dan scope | complete untuk planning M5 | Project v6 `OUT-03`/`REQ-19`–`REQ-22`; Stack v5 `CD-14`–`CD-17`. |
+| Project state dan batas | complete | Existing-code pada `a0dadcc2`; M4 closure mengikat demo, Google, Logout, katalog, dan visual sebagai baseline. |
+| Keputusan dan tooling | complete untuk M5 | D-01–D-10 confirmed; Prettier/ESLint dan perintahnya telah ada pada commit M4. D-11 adalah usulan M6, bukan gate M5. |
+| Paket/dependensi | complete untuk sumber tiket M5 | `WP-14`–`WP-16` memiliki scope dan bukti sendiri serta paralel setelah M4. |
+| Integrasi eksternal | complete untuk baseline M4 | Uji Google nyata pada origin terdaftar lulus di M4 closure; perubahan origin/integrasi memerlukan pengujian ulang. |
+| M6 | planned | `WP-09` dapat paralel dengan M5; `WP-10` menunggu `WP-09` dan gate M5. |
 
-**Implementation Context:** siap sebagai rencana M4 yang diperbarui. `WP-11` approved; `WP-12` mengikuti kontrak WP-11, `WP-13` mengikuti WP-12 dan membutuhkan konfigurasi Google untuk exit, serta `WP-10` mengikuti bukti WP-09/WP-13. **Ticket-generation readiness untuk kewajiban statis WP-12/13: `not-ready` sampai ticket set M4 direvisi**, dengan acceptance dan Review Contract terpisah untuk formatting serta linting. Dokumen ini tidak mengubah tiket frozen atau menandai M4 selesai.
+**Implementation Context:** `ready` untuk perencanaan M5. **Ticket-generation readiness M5:** `ready` sebagai sumber `WP-14`–`WP-16`; setiap tiket masih memerlukan kontrak review dan readiness specialist sendiri. **M6:** `WP-10` tetap menunggu gate M5 dan bukti `WP-09`; policy CSP final tetap berbasis resource yang diamati.
 
-## Approval-needed dan change triggers
+## Change triggers
 
-- **D-10 confirmed:** pengguna memilih Logout wajib sebelum berpindah antara demo dan Google. WP-12/13 membuktikan guard kedua arah dan penanganan state lama; perubahan ke switch langsung memerlukan revisi konteks.
-- **D-11 proposed:** policy CSP persisnya ditentukan dari resource nyata; produksi memerlukan host dan pemeriksaan header tersendiri.
-- **Konfigurasi Google:** Web Client ID dan authorized origin harus diberikan/dibuat sebelum gate `WP-13`; ketiadaannya tidak menghalangi pekerjaan backend lokal dan UI terisolasi.
-- **D-12 confirmed untuk planning:** setup formatter/linter yang belum dikomit harus menjadi output WP-12 dan input WP-13. Jika konfigurasi atau severity berbeda saat dikomit, revisi keputusan/verification dan ticket set sebelum bukti diterima.
-- Perubahan kebutuhan sesi lintas restart/multi-instance, database akun, protected course, atau hosting memicu revisi Project/Stack/arsitektur dan edge paket sebelum tiket terkait dijalankan.
+- Perubahan kebutuhan sesi lintas restart/multi-instance, database akun, protected course, pengiriman email nyata, sinkronisasi newsletter, atau hosting memicu revisi Project/Stack/arsitektur.
+- Perubahan GIS, origin, browser, atau resource memicu pengujian ulang M4/M6 yang relevan.
+- Perubahan konfigurasi Prettier/ESLint atau severity memicu penilaian ulang disiplin kode sebelum tiket berikutnya dibekukan.
