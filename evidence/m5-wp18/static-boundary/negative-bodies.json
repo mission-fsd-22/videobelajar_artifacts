@@ -1,0 +1,166 @@
+{
+  "codeCommit": "299442d92dd249714df77d8c2ed823c087116163",
+  "origin": "http://127.0.0.1:63930",
+  "rows": [
+    {
+      "route": "/index.html",
+      "method": "GET",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "body": "{\"error\":\"Not found\"}",
+      "hasBerandaHtml": false
+    },
+    {
+      "route": "/index.html",
+      "method": "HEAD",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "body": null,
+      "hasBerandaHtml": false
+    },
+    {
+      "route": "/main.js",
+      "method": "GET",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "body": "{\"error\":\"Not found\"}",
+      "hasBerandaHtml": false
+    },
+    {
+      "route": "/main.js",
+      "method": "HEAD",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "body": null,
+      "hasBerandaHtml": false
+    },
+    {
+      "route": "/beranda/index.html",
+      "method": "GET",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "body": "{\"error\":\"Not found\"}",
+      "hasBerandaHtml": false
+    },
+    {
+      "route": "/beranda/index.html",
+      "method": "HEAD",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "body": null,
+      "hasBerandaHtml": false
+    },
+    {
+      "route": "/.git/config",
+      "method": "GET",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "body": "{\"error\":\"Not found\"}",
+      "hasBerandaHtml": false
+    },
+    {
+      "route": "/.git/config",
+      "method": "HEAD",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "body": null,
+      "hasBerandaHtml": false
+    },
+    {
+      "route": "/server/app.mjs",
+      "method": "GET",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "body": "{\"error\":\"Not found\"}",
+      "hasBerandaHtml": false
+    },
+    {
+      "route": "/server/app.mjs",
+      "method": "HEAD",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "body": null,
+      "hasBerandaHtml": false
+    },
+    {
+      "route": "/assets/%2e%2e/server/app.mjs",
+      "method": "GET",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "body": "{\"error\":\"Not found\"}",
+      "hasBerandaHtml": false
+    },
+    {
+      "route": "/assets/%2e%2e/server/app.mjs",
+      "method": "HEAD",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "body": null,
+      "hasBerandaHtml": false
+    },
+    {
+      "route": "/%00",
+      "method": "GET",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "body": "{\"error\":\"Not found\"}",
+      "hasBerandaHtml": false
+    },
+    {
+      "route": "/%00",
+      "method": "HEAD",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "body": null,
+      "hasBerandaHtml": false
+    },
+    {
+      "route": "/%5cserver%5capp.mjs",
+      "method": "GET",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "body": "{\"error\":\"Not found\"}",
+      "hasBerandaHtml": false
+    },
+    {
+      "route": "/%5cserver%5capp.mjs",
+      "method": "HEAD",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "body": null,
+      "hasBerandaHtml": false
+    },
+    {
+      "route": "/unknown",
+      "method": "GET",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "body": "{\"error\":\"Not found\"}",
+      "hasBerandaHtml": false
+    },
+    {
+      "route": "/unknown",
+      "method": "HEAD",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "body": null,
+      "hasBerandaHtml": false
+    },
+    {
+      "route": "/api/unknown",
+      "method": "GET",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "body": "{\"error\":\"Not found\"}",
+      "hasBerandaHtml": false
+    },
+    {
+      "route": "/api/unknown",
+      "method": "HEAD",
+      "status": 404,
+      "type": "application/json; charset=utf-8",
+      "body": null,
+      "hasBerandaHtml": false
+    }
+  ]
+}

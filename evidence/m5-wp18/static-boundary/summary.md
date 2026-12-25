@@ -1,0 +1,3 @@
+# Static boundary observations
+
+Code commit: `299442d92dd249714df77d8c2ed823c087116163`. The [WP-18 route matrix](../route/routes.json) checks production and harness GET/HEAD status and `Location` for root, `/beranda/`, `/beranda`, retired file URLs, malformed/traversal paths, allowed CSS/JS/JSON/images, Login/Register, and unsupported methods. The [production negative body probe](negative-bodies.json) records 404 for the retired paths, unknown paths, malformed encodings, and an unknown API path. GET bodies contain only `{"error":"Not found"}`; HEAD bodies are empty. No negative response contains Beranda HTML. [M4 WP-11](../m4-wp11.txt) rechecks the static-file and auth API boundary.
