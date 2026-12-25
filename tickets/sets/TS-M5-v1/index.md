@@ -2,6 +2,7 @@
 
 - Status: `ready`; artifact revision 3; selected milestone M5, `WP-14`–`WP-18` (WP-18 added under `AM-M5-03`).
 - Code repository: `https://github.com/mission-fsd-22/videobelajar.git`; original set baseline `a0dadcc2e82bec07f8587775ac674e75d02f576a`; WP-17 inspection commit `93d5bda82f71ff94ff8f9ab6f30816352f6cf273`. Artifact repository: `https://github.com/mission-fsd-22/videobelajar_artifacts.git`.
+- WP-18 workflow state: `awaiting_review` at code commit `299442d92dd249714df77d8c2ed823c087116163`, with [GO-001](../../../checkpoints/M5-WP18-GO-001.md) as the CK target. The set's frozen scope and artifact revision 3 are unchanged.
 - Authority: [Project v6](../../../contexts/project/project-v6.md) `OUT-03`, `DEL-03`, `REQ-19`–`REQ-22`, `SC-08`–`SC-10`; [Stack v5](../../../contexts/stack/stack-v5.md) `CD-14`–`CD-17` and [format/lint selection](../../../contexts/stack/supporting-stack-v5.md#formatting-and-linting-selection); [Implementation index](../../../contexts/implementation/index.md), [M5 contract](../../../contexts/implementation/milestones/M5-newsletter-footer.md), [D-13](../../../contexts/implementation/architecture-sso.md#d-13-batas-data-dan-interaksi-m5-beranda), [M5 verification](../../../contexts/implementation/verification-sso.md#verifikasi-m5-dan-handoff-m6), [visual rules](../../../contexts/implementation/visual-rules.md), and [M4 closure](../../../checkpoints/M4-CLOSURE-001.md) with `H-M4-13`.
 - Pre-write artifact status: clean index and tracked files; untracked `evidence/m4-wp13-go-001/` and `evidence/m4-wp13-static-checks/` (individual path inventory recorded before writing). These are outside this set and are not staged.
 
@@ -11,7 +12,7 @@
 | M5-A | [M5-WP15](../../M5-WP/M5-WP15.md) | `approved` (CK-003 PASS) | M4 closure; accepted D-05 catalog/filter; `H-M4-12-STATIC` | WP-14 and WP-16 |
 | M5-A | [M5-WP16](../../M5-WP/M5-WP16.md) | `approved` (CK-001 PASS) | M4 closure; accepted D-05 course/assets; `H-M4-12-STATIC` | WP-14 and WP-15 |
 | M5-B | [M5-WP17](../../M5-WP/M5-WP17.md) | `approved` (CK-001 PASS) | `H-M5-16` approved card/detail route; `H-M4-12-STATIC` | WP-14 and WP-15 |
-| M5-C | [M5-WP18](../../M5-WP/M5-WP18.md) | `ready` | M4 closure; approved `H-M5-14`–`H-M5-17`; D-14; `H-M4-12-STATIC` | None within M5 after predecessors |
+| M5-C | [M5-WP18](../../M5-WP/M5-WP18.md) | `awaiting_review` (GO-001) | M4 closure; approved `H-M5-14`–`H-M5-17`; D-14; `H-M4-12-STATIC` | None within M5 after predecessors |
 
 The original three tickets had distinct outcomes: local subscription, catalog navigation, and course detail. They could proceed in parallel, sharing `main.js`, `index.html`, and `styles.css` only with direct regressions on integration. WP-17 is a later repair of the card presentation and consumes the approved WP-16 card/detail route. Its own browser matrix and static checks keep the layout finding reviewable without changing WP-16's accepted contract.
 
@@ -41,7 +42,7 @@ The user requested `/` → `/beranda` and a coherent Beranda file boundary after
 
 The first four handoffs are committed code and ticket-revision browser evidence, not a new runtime API. Each carries `{codeCommit, route, browser, origin, viewport, accountState, scenarioId, result, evidencePaths}`; WP-15 adds selected `category.id` and observed card IDs, WP-16 adds `course.id` and observed fields, WP-17 adds card metadata bounds, and WP-14 adds only test-controlled storage observations. No account credentials or subscriber addresses belong in the durable evidence. M6 `WP-10` consumes the active UI paths, not a duplicate implementation. M6 `WP-09` may run in parallel; a changed image interface requires fresh popup observation when relevant.
 
-`H-M5-17` carries the committed card layout and fresh rating/price bounds plus visual evidence keyed by `course.id`, viewport, category, and account state. It consumes the approved `H-M5-16` card/detail route and is the remaining card-layout input to the M5 gate. WP-17 is approved. The next eligible ticket is WP-18 after confirming the current code commit and approved WP-14–WP-17 handoffs.
+`H-M5-17` carries the committed card layout and fresh rating/price bounds plus visual evidence keyed by `course.id`, viewport, category, and account state. It consumes the approved `H-M5-16` card/detail route and is the remaining card-layout input to the M5 gate. WP-17 is approved. WP-18 has completed GO and awaits CK review at the code commit named above.
 
 ## Reuse decisions
 
