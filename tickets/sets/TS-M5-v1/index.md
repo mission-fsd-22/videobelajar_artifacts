@@ -1,17 +1,18 @@
 # TS-M5-v1 — M5 Newsletter dan pengalaman Beranda
 
-- Status: `ready`; artifact revision 1; selected milestone M5, `WP-14`–`WP-16`.
-- Code repository: `https://github.com/mission-fsd-22/videobelajar.git`; inspected source commit `a0dadcc2e82bec07f8587775ac674e75d02f576a`. Artifact repository: `https://github.com/mission-fsd-22/videobelajar_artifacts.git`.
+- Status: `ready`; artifact revision 2; selected milestone M5, `WP-14`–`WP-17` (WP-17 added under `AM-M5-02`).
+- Code repository: `https://github.com/mission-fsd-22/videobelajar.git`; original set baseline `a0dadcc2e82bec07f8587775ac674e75d02f576a`; WP-17 inspection commit `93d5bda82f71ff94ff8f9ab6f30816352f6cf273`. Artifact repository: `https://github.com/mission-fsd-22/videobelajar_artifacts.git`.
 - Authority: [Project v6](../../../contexts/project/project-v6.md) `OUT-03`, `DEL-03`, `REQ-19`–`REQ-22`, `SC-08`–`SC-10`; [Stack v5](../../../contexts/stack/stack-v5.md) `CD-14`–`CD-17` and [format/lint selection](../../../contexts/stack/supporting-stack-v5.md#formatting-and-linting-selection); [Implementation index](../../../contexts/implementation/index.md), [M5 contract](../../../contexts/implementation/milestones/M5-newsletter-footer.md), [D-13](../../../contexts/implementation/architecture-sso.md#d-13-batas-data-dan-interaksi-m5-beranda), [M5 verification](../../../contexts/implementation/verification-sso.md#verifikasi-m5-dan-handoff-m6), [visual rules](../../../contexts/implementation/visual-rules.md), and [M4 closure](../../../checkpoints/M4-CLOSURE-001.md) with `H-M4-13`.
 - Pre-write artifact status: clean index and tracked files; untracked `evidence/m4-wp13-go-001/` and `evidence/m4-wp13-static-checks/` (individual path inventory recorded before writing). These are outside this set and are not staged.
 
 | Batch | Ticket | State | Direct dependency | Parallel-safe |
 | --- | --- | --- | --- | --- |
 | M5-A | [M5-WP14 v2](../../M5-WP/M5-WP14-v2.md) | `approved` (CK-003 PASS; AM-M5-01; v1 approved historically) | M4 closure; `H-M4-12-STATIC` | WP-15 and WP-16 |
-| M5-A | [M5-WP15](../../M5-WP/M5-WP15.md) | `awaiting_review` | M4 closure; accepted D-05 catalog/filter; `H-M4-12-STATIC` | WP-14 and WP-16 |
-| M5-A | [M5-WP16](../../M5-WP/M5-WP16.md) | `awaiting_review` | M4 closure; accepted D-05 course/assets; `H-M4-12-STATIC` | WP-14 and WP-15 |
+| M5-A | [M5-WP15](../../M5-WP/M5-WP15.md) | `approved` (CK-003 PASS) | M4 closure; accepted D-05 catalog/filter; `H-M4-12-STATIC` | WP-14 and WP-16 |
+| M5-A | [M5-WP16](../../M5-WP/M5-WP16.md) | `approved` (CK-001 PASS) | M4 closure; accepted D-05 course/assets; `H-M4-12-STATIC` | WP-14 and WP-15 |
+| M5-B | [M5-WP17](../../M5-WP/M5-WP17.md) | `ready` | `H-M5-16` approved card/detail route; `H-M4-12-STATIC` | WP-14 and WP-15 |
 
-All three are eligible for GO after verifying the bound source commit and clean ownership of their edit surfaces. They have distinct user outcomes, authority and review paths: local subscription; catalog navigation; course detail. Combining them would conceal independent failures. Each adds its own browser matrix and static-check cost. They may share `main.js`, `index.html`, and `styles.css` in parallel planning, but concurrent implementation must integrate against the latest accepted source and rerun direct regressions before CK. No ticket depends on another M5 ticket's PASS.
+The original three tickets had distinct outcomes: local subscription, catalog navigation, and course detail. They could proceed in parallel, sharing `main.js`, `index.html`, and `styles.css` only with direct regressions on integration. WP-17 is a later repair of the card presentation and consumes the approved WP-16 card/detail route. Its own browser matrix and static checks keep the layout finding reviewable without changing WP-16's accepted contract.
 
 ## AM-M5-01 — Newsletter feedback without browser alerts
 
@@ -19,7 +20,7 @@ The user requested that the two `window.alert` calls be removed and committed fi
 
 ## AM-M5-02 — Card rating and price overlap
 
-The user reported that rating and price overlap on the first Beranda course card at a 790 px viewport and requested the fix in M5. [M5 WP-17](../../../contexts/implementation/milestones/M5-newsletter-footer.md#wp-17--perbaikan-rating-dan-harga-kartu-course) records the additional planned package. Create its own ticket and verification before the M5 gate; test all course cards in Public and Logged in states across the reported width, desktop, and mobile. Preserve the approved `WP-16` popup result and its code-bound review; this report does not retroactively alter that approval.
+The user reported that rating and price overlap on the first Beranda course card at a 790 px viewport and requested the fix in M5. [M5 WP-17](../../../contexts/implementation/milestones/M5-newsletter-footer.md#wp-17--perbaikan-rating-dan-harga-kartu-course) is owned by the new [M5-WP17 ticket](../../M5-WP/M5-WP17.md). The approved `WP-16` popup result is a predecessor, not a reopened ticket: its review was bound to its own code revision, while this later, separately observed card layout defect has a distinct visual outcome and browser matrix. WP-17 reuses `H-M5-16` card/detail behavior and adds current-revision bounds/capture checks for all cards at the reported width, desktop, mobile, Public, and Logged in. It must pass before the M5 gate; `WP-16` approval is unchanged.
 
 ## Activation, use paths, and handoff graph
 
@@ -28,8 +29,11 @@ The user reported that rating and price overlap on the first Beranda course card
 | `UP-M5-14` | `/` newsletter form submit (Subscribe/Enter) → validation and unique browser storage → visible on-page message, no browser alert, plus stored list after reload | `active-in-this-ticket` | `H-M5-14` → M5 gate → M6 `WP-10` CSP browser check |
 | `UP-M5-15` | `/` validated JSON categories → tab/header/footer choice → one collection filter and selected state | `active-in-this-ticket` | `H-M5-15` → M5 gate → M6 `WP-10` |
 | `UP-M5-16` | `/` validated JSON course → rendered card activation → detail popup → close/Escape and focus return | `active-in-this-ticket` | `H-M5-16` → M5 gate → M6 `WP-10` |
+| `UP-M5-17` | `/` validated JSON course → existing `cardFor(course)` metadata row and responsive CSS → readable rating/reviews/price → card remains a `WP-16` popup trigger | `active-in-this-ticket` | `H-M5-17` → M5 gate → M6 `WP-10` |
 
-The three handoffs are committed code and ticket-revision browser evidence, not a new runtime API. Each carries `{codeCommit, route, browser, origin, viewport, accountState, scenarioId, result, evidencePaths}`; WP-15 adds selected `category.id` and observed card IDs, WP-16 adds `course.id` and observed fields, WP-14 adds only test-controlled storage observations. No account credentials or subscriber addresses belong in the durable evidence. M6 `WP-10` consumes the active UI paths, not a duplicate implementation. M6 `WP-09` may run in parallel; a changed image interface requires WP-16 coordination and fresh popup observation before its CK.
+The four handoffs are committed code and ticket-revision browser evidence, not a new runtime API. Each carries `{codeCommit, route, browser, origin, viewport, accountState, scenarioId, result, evidencePaths}`; WP-15 adds selected `category.id` and observed card IDs, WP-16 adds `course.id` and observed fields, WP-17 adds card metadata bounds, and WP-14 adds only test-controlled storage observations. No account credentials or subscriber addresses belong in the durable evidence. M6 `WP-10` consumes the active UI paths, not a duplicate implementation. M6 `WP-09` may run in parallel; a changed image interface requires fresh popup observation when relevant.
+
+`H-M5-17` carries the committed card layout and fresh rating/price bounds plus visual evidence keyed by `course.id`, viewport, category, and account state. It consumes the approved `H-M5-16` card/detail route and is the remaining card-layout input to the M5 gate. The next eligible ticket is WP-17 after confirming the current code commit and unchanged catalog/card interface.
 
 ## Reuse decisions
 
@@ -40,6 +44,7 @@ The three handoffs are committed code and ticket-revision browser evidence, not 
 | `RD-M5-03` | `keep-local`: newsletter email list and demo `markerKey` both use `localStorage` but have different lifecycle and meaning; Google session is server authority. | WP-14 owns a distinct newsletter key and read/write error behavior; M4 remains owner of demo/session. No shared identity or storage registry. |
 | `RD-M5-04` | `keep-local`: account dropdown, category navigation, and course detail popup have different actions, focus destinations, and dismissal behavior. | WP-15 owns category navigation; WP-16 owns detail dialog; M4 owns avatar Logout. Reuse accepted styling where suitable without a generic overlay controller. |
 | `RD-M5-05` | `reuse-existing`: committed Prettier 3.10.3 and ESLint 10.17.0 scripts/configuration. | M4 `WP-12` produced `H-M4-12-STATIC`; each M5 ticket consumes it and proves checks for its changed source. No M5 setup producer or severity change. |
+| `RD-M5-06` | `keep-local`: the rating/review/price arrangement belongs to the existing course-card metadata row. | WP-17 repairs its CSS/DOM presentation, using the validated card fields from `RD-M5-02`. Popup detail has different available width and hierarchy; no shared layout abstraction or second course renderer is warranted. |
 
 ## Readiness and evidence policy
 
