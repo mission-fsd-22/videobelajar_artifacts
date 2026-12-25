@@ -1,0 +1,13 @@
+
+> test:m4-wp12
+> playwright test --config=playwright.m4.config.cjs
+
+
+Running 1 test using 1 worker
+
+(node:22100) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\m4-wp12.spec.cjs:17:1 › WP-12 browser session paths (9.4s)
+
+  1 passed (14.2s)
+exit_code=0
