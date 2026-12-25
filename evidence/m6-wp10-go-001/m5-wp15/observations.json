@@ -1,0 +1,2460 @@
+[
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-initial",
+    "categoryId": "semua-kelas",
+    "visibleCourseIds": [
+      "course-01",
+      "course-02",
+      "course-03",
+      "course-04",
+      "course-05",
+      "course-06",
+      "course-07",
+      "course-08",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "semua-kelas"
+      ],
+      "header": [
+        "semua-kelas"
+      ],
+      "footer": [
+        "semua-kelas"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "public-1440-initial.png"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-tab-semua-kelas",
+    "categoryId": "semua-kelas",
+    "visibleCourseIds": [
+      "course-01",
+      "course-02",
+      "course-03",
+      "course-04",
+      "course-05",
+      "course-06",
+      "course-07",
+      "course-08",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "semua-kelas"
+      ],
+      "header": [
+        "semua-kelas"
+      ],
+      "footer": [
+        "semua-kelas"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-header-semua-kelas",
+    "categoryId": "semua-kelas",
+    "visibleCourseIds": [
+      "course-01",
+      "course-02",
+      "course-03",
+      "course-04",
+      "course-05",
+      "course-06",
+      "course-07",
+      "course-08",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "semua-kelas"
+      ],
+      "header": [
+        "semua-kelas"
+      ],
+      "footer": [
+        "semua-kelas"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-footer-semua-kelas",
+    "categoryId": "semua-kelas",
+    "visibleCourseIds": [
+      "course-01",
+      "course-02",
+      "course-03",
+      "course-04",
+      "course-05",
+      "course-06",
+      "course-07",
+      "course-08",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "semua-kelas"
+      ],
+      "header": [
+        "semua-kelas"
+      ],
+      "footer": [
+        "semua-kelas"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "public-1440-footer-semua-kelas.png"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-tab-pemasaran",
+    "categoryId": "pemasaran",
+    "visibleCourseIds": [
+      "course-01",
+      "course-05",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "pemasaran"
+      ],
+      "header": [
+        "pemasaran"
+      ],
+      "footer": [
+        "pemasaran"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-header-pemasaran",
+    "categoryId": "pemasaran",
+    "visibleCourseIds": [
+      "course-01",
+      "course-05",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "pemasaran"
+      ],
+      "header": [
+        "pemasaran"
+      ],
+      "footer": [
+        "pemasaran"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-footer-pemasaran",
+    "categoryId": "pemasaran",
+    "visibleCourseIds": [
+      "course-01",
+      "course-05",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "pemasaran"
+      ],
+      "header": [
+        "pemasaran"
+      ],
+      "footer": [
+        "pemasaran"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-tab-desain",
+    "categoryId": "desain",
+    "visibleCourseIds": [
+      "course-02",
+      "course-06"
+    ],
+    "selectedState": {
+      "tab": [
+        "desain"
+      ],
+      "header": [
+        "desain"
+      ],
+      "footer": [
+        "desain"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-header-desain",
+    "categoryId": "desain",
+    "visibleCourseIds": [
+      "course-02",
+      "course-06"
+    ],
+    "selectedState": {
+      "tab": [
+        "desain"
+      ],
+      "header": [
+        "desain"
+      ],
+      "footer": [
+        "desain"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "public-1440-header-desain.png"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-footer-desain",
+    "categoryId": "desain",
+    "visibleCourseIds": [
+      "course-02",
+      "course-06"
+    ],
+    "selectedState": {
+      "tab": [
+        "desain"
+      ],
+      "header": [
+        "desain"
+      ],
+      "footer": [
+        "desain"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-tab-pengembangan-diri",
+    "categoryId": "pengembangan-diri",
+    "visibleCourseIds": [
+      "course-03",
+      "course-07"
+    ],
+    "selectedState": {
+      "tab": [
+        "pengembangan-diri"
+      ],
+      "header": [
+        "pengembangan-diri"
+      ],
+      "footer": [
+        "pengembangan-diri"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-header-pengembangan-diri",
+    "categoryId": "pengembangan-diri",
+    "visibleCourseIds": [
+      "course-03",
+      "course-07"
+    ],
+    "selectedState": {
+      "tab": [
+        "pengembangan-diri"
+      ],
+      "header": [
+        "pengembangan-diri"
+      ],
+      "footer": [
+        "pengembangan-diri"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-footer-pengembangan-diri",
+    "categoryId": "pengembangan-diri",
+    "visibleCourseIds": [
+      "course-03",
+      "course-07"
+    ],
+    "selectedState": {
+      "tab": [
+        "pengembangan-diri"
+      ],
+      "header": [
+        "pengembangan-diri"
+      ],
+      "footer": [
+        "pengembangan-diri"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-tab-bisnis",
+    "categoryId": "bisnis",
+    "visibleCourseIds": [
+      "course-04",
+      "course-08"
+    ],
+    "selectedState": {
+      "tab": [
+        "bisnis"
+      ],
+      "header": [
+        "bisnis"
+      ],
+      "footer": [
+        "bisnis"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-header-bisnis",
+    "categoryId": "bisnis",
+    "visibleCourseIds": [
+      "course-04",
+      "course-08"
+    ],
+    "selectedState": {
+      "tab": [
+        "bisnis"
+      ],
+      "header": [
+        "bisnis"
+      ],
+      "footer": [
+        "bisnis"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-footer-bisnis",
+    "categoryId": "bisnis",
+    "visibleCourseIds": [
+      "course-04",
+      "course-08"
+    ],
+    "selectedState": {
+      "tab": [
+        "bisnis"
+      ],
+      "header": [
+        "bisnis"
+      ],
+      "footer": [
+        "bisnis"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-initial",
+    "categoryId": "semua-kelas",
+    "visibleCourseIds": [
+      "course-01",
+      "course-02",
+      "course-03",
+      "course-04",
+      "course-05",
+      "course-06",
+      "course-07",
+      "course-08",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "semua-kelas"
+      ],
+      "header": [
+        "semua-kelas"
+      ],
+      "footer": [
+        "semua-kelas"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "public-390-initial.png"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-tab-semua-kelas",
+    "categoryId": "semua-kelas",
+    "visibleCourseIds": [
+      "course-01",
+      "course-02",
+      "course-03",
+      "course-04",
+      "course-05",
+      "course-06",
+      "course-07",
+      "course-08",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "semua-kelas"
+      ],
+      "header": [
+        "semua-kelas"
+      ],
+      "footer": [
+        "semua-kelas"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-header-semua-kelas",
+    "categoryId": "semua-kelas",
+    "visibleCourseIds": [
+      "course-01",
+      "course-02",
+      "course-03",
+      "course-04",
+      "course-05",
+      "course-06",
+      "course-07",
+      "course-08",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "semua-kelas"
+      ],
+      "header": [
+        "semua-kelas"
+      ],
+      "footer": [
+        "semua-kelas"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-footer-semua-kelas",
+    "categoryId": "semua-kelas",
+    "visibleCourseIds": [
+      "course-01",
+      "course-02",
+      "course-03",
+      "course-04",
+      "course-05",
+      "course-06",
+      "course-07",
+      "course-08",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "semua-kelas"
+      ],
+      "header": [
+        "semua-kelas"
+      ],
+      "footer": [
+        "semua-kelas"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "public-390-footer-semua-kelas.png"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-tab-pemasaran",
+    "categoryId": "pemasaran",
+    "visibleCourseIds": [
+      "course-01",
+      "course-05",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "pemasaran"
+      ],
+      "header": [
+        "pemasaran"
+      ],
+      "footer": [
+        "pemasaran"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-header-pemasaran",
+    "categoryId": "pemasaran",
+    "visibleCourseIds": [
+      "course-01",
+      "course-05",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "pemasaran"
+      ],
+      "header": [
+        "pemasaran"
+      ],
+      "footer": [
+        "pemasaran"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-footer-pemasaran",
+    "categoryId": "pemasaran",
+    "visibleCourseIds": [
+      "course-01",
+      "course-05",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "pemasaran"
+      ],
+      "header": [
+        "pemasaran"
+      ],
+      "footer": [
+        "pemasaran"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-tab-desain",
+    "categoryId": "desain",
+    "visibleCourseIds": [
+      "course-02",
+      "course-06"
+    ],
+    "selectedState": {
+      "tab": [
+        "desain"
+      ],
+      "header": [
+        "desain"
+      ],
+      "footer": [
+        "desain"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-header-desain",
+    "categoryId": "desain",
+    "visibleCourseIds": [
+      "course-02",
+      "course-06"
+    ],
+    "selectedState": {
+      "tab": [
+        "desain"
+      ],
+      "header": [
+        "desain"
+      ],
+      "footer": [
+        "desain"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "public-390-header-desain.png"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-footer-desain",
+    "categoryId": "desain",
+    "visibleCourseIds": [
+      "course-02",
+      "course-06"
+    ],
+    "selectedState": {
+      "tab": [
+        "desain"
+      ],
+      "header": [
+        "desain"
+      ],
+      "footer": [
+        "desain"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-tab-pengembangan-diri",
+    "categoryId": "pengembangan-diri",
+    "visibleCourseIds": [
+      "course-03",
+      "course-07"
+    ],
+    "selectedState": {
+      "tab": [
+        "pengembangan-diri"
+      ],
+      "header": [
+        "pengembangan-diri"
+      ],
+      "footer": [
+        "pengembangan-diri"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-header-pengembangan-diri",
+    "categoryId": "pengembangan-diri",
+    "visibleCourseIds": [
+      "course-03",
+      "course-07"
+    ],
+    "selectedState": {
+      "tab": [
+        "pengembangan-diri"
+      ],
+      "header": [
+        "pengembangan-diri"
+      ],
+      "footer": [
+        "pengembangan-diri"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-footer-pengembangan-diri",
+    "categoryId": "pengembangan-diri",
+    "visibleCourseIds": [
+      "course-03",
+      "course-07"
+    ],
+    "selectedState": {
+      "tab": [
+        "pengembangan-diri"
+      ],
+      "header": [
+        "pengembangan-diri"
+      ],
+      "footer": [
+        "pengembangan-diri"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-tab-bisnis",
+    "categoryId": "bisnis",
+    "visibleCourseIds": [
+      "course-04",
+      "course-08"
+    ],
+    "selectedState": {
+      "tab": [
+        "bisnis"
+      ],
+      "header": [
+        "bisnis"
+      ],
+      "footer": [
+        "bisnis"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-header-bisnis",
+    "categoryId": "bisnis",
+    "visibleCourseIds": [
+      "course-04",
+      "course-08"
+    ],
+    "selectedState": {
+      "tab": [
+        "bisnis"
+      ],
+      "header": [
+        "bisnis"
+      ],
+      "footer": [
+        "bisnis"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-footer-bisnis",
+    "categoryId": "bisnis",
+    "visibleCourseIds": [
+      "course-04",
+      "course-08"
+    ],
+    "selectedState": {
+      "tab": [
+        "bisnis"
+      ],
+      "header": [
+        "bisnis"
+      ],
+      "footer": [
+        "bisnis"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-initial",
+    "categoryId": "semua-kelas",
+    "visibleCourseIds": [
+      "course-01",
+      "course-02",
+      "course-03",
+      "course-04",
+      "course-05",
+      "course-06",
+      "course-07",
+      "course-08",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "semua-kelas"
+      ],
+      "header": [
+        "semua-kelas"
+      ],
+      "footer": [
+        "semua-kelas"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "demo-1440-initial.png"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-tab-semua-kelas",
+    "categoryId": "semua-kelas",
+    "visibleCourseIds": [
+      "course-01",
+      "course-02",
+      "course-03",
+      "course-04",
+      "course-05",
+      "course-06",
+      "course-07",
+      "course-08",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "semua-kelas"
+      ],
+      "header": [
+        "semua-kelas"
+      ],
+      "footer": [
+        "semua-kelas"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-header-semua-kelas",
+    "categoryId": "semua-kelas",
+    "visibleCourseIds": [
+      "course-01",
+      "course-02",
+      "course-03",
+      "course-04",
+      "course-05",
+      "course-06",
+      "course-07",
+      "course-08",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "semua-kelas"
+      ],
+      "header": [
+        "semua-kelas"
+      ],
+      "footer": [
+        "semua-kelas"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-footer-semua-kelas",
+    "categoryId": "semua-kelas",
+    "visibleCourseIds": [
+      "course-01",
+      "course-02",
+      "course-03",
+      "course-04",
+      "course-05",
+      "course-06",
+      "course-07",
+      "course-08",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "semua-kelas"
+      ],
+      "header": [
+        "semua-kelas"
+      ],
+      "footer": [
+        "semua-kelas"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "demo-1440-footer-semua-kelas.png"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-tab-pemasaran",
+    "categoryId": "pemasaran",
+    "visibleCourseIds": [
+      "course-01",
+      "course-05",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "pemasaran"
+      ],
+      "header": [
+        "pemasaran"
+      ],
+      "footer": [
+        "pemasaran"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-header-pemasaran",
+    "categoryId": "pemasaran",
+    "visibleCourseIds": [
+      "course-01",
+      "course-05",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "pemasaran"
+      ],
+      "header": [
+        "pemasaran"
+      ],
+      "footer": [
+        "pemasaran"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-footer-pemasaran",
+    "categoryId": "pemasaran",
+    "visibleCourseIds": [
+      "course-01",
+      "course-05",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "pemasaran"
+      ],
+      "header": [
+        "pemasaran"
+      ],
+      "footer": [
+        "pemasaran"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-tab-desain",
+    "categoryId": "desain",
+    "visibleCourseIds": [
+      "course-02",
+      "course-06"
+    ],
+    "selectedState": {
+      "tab": [
+        "desain"
+      ],
+      "header": [
+        "desain"
+      ],
+      "footer": [
+        "desain"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-header-desain",
+    "categoryId": "desain",
+    "visibleCourseIds": [
+      "course-02",
+      "course-06"
+    ],
+    "selectedState": {
+      "tab": [
+        "desain"
+      ],
+      "header": [
+        "desain"
+      ],
+      "footer": [
+        "desain"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "demo-1440-header-desain.png"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-footer-desain",
+    "categoryId": "desain",
+    "visibleCourseIds": [
+      "course-02",
+      "course-06"
+    ],
+    "selectedState": {
+      "tab": [
+        "desain"
+      ],
+      "header": [
+        "desain"
+      ],
+      "footer": [
+        "desain"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-tab-pengembangan-diri",
+    "categoryId": "pengembangan-diri",
+    "visibleCourseIds": [
+      "course-03",
+      "course-07"
+    ],
+    "selectedState": {
+      "tab": [
+        "pengembangan-diri"
+      ],
+      "header": [
+        "pengembangan-diri"
+      ],
+      "footer": [
+        "pengembangan-diri"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-header-pengembangan-diri",
+    "categoryId": "pengembangan-diri",
+    "visibleCourseIds": [
+      "course-03",
+      "course-07"
+    ],
+    "selectedState": {
+      "tab": [
+        "pengembangan-diri"
+      ],
+      "header": [
+        "pengembangan-diri"
+      ],
+      "footer": [
+        "pengembangan-diri"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-footer-pengembangan-diri",
+    "categoryId": "pengembangan-diri",
+    "visibleCourseIds": [
+      "course-03",
+      "course-07"
+    ],
+    "selectedState": {
+      "tab": [
+        "pengembangan-diri"
+      ],
+      "header": [
+        "pengembangan-diri"
+      ],
+      "footer": [
+        "pengembangan-diri"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-tab-bisnis",
+    "categoryId": "bisnis",
+    "visibleCourseIds": [
+      "course-04",
+      "course-08"
+    ],
+    "selectedState": {
+      "tab": [
+        "bisnis"
+      ],
+      "header": [
+        "bisnis"
+      ],
+      "footer": [
+        "bisnis"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-header-bisnis",
+    "categoryId": "bisnis",
+    "visibleCourseIds": [
+      "course-04",
+      "course-08"
+    ],
+    "selectedState": {
+      "tab": [
+        "bisnis"
+      ],
+      "header": [
+        "bisnis"
+      ],
+      "footer": [
+        "bisnis"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-footer-bisnis",
+    "categoryId": "bisnis",
+    "visibleCourseIds": [
+      "course-04",
+      "course-08"
+    ],
+    "selectedState": {
+      "tab": [
+        "bisnis"
+      ],
+      "header": [
+        "bisnis"
+      ],
+      "footer": [
+        "bisnis"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-initial",
+    "categoryId": "semua-kelas",
+    "visibleCourseIds": [
+      "course-01",
+      "course-02",
+      "course-03",
+      "course-04",
+      "course-05",
+      "course-06",
+      "course-07",
+      "course-08",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "semua-kelas"
+      ],
+      "header": [
+        "semua-kelas"
+      ],
+      "footer": [
+        "semua-kelas"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "demo-390-initial.png"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-tab-semua-kelas",
+    "categoryId": "semua-kelas",
+    "visibleCourseIds": [
+      "course-01",
+      "course-02",
+      "course-03",
+      "course-04",
+      "course-05",
+      "course-06",
+      "course-07",
+      "course-08",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "semua-kelas"
+      ],
+      "header": [
+        "semua-kelas"
+      ],
+      "footer": [
+        "semua-kelas"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-header-semua-kelas",
+    "categoryId": "semua-kelas",
+    "visibleCourseIds": [
+      "course-01",
+      "course-02",
+      "course-03",
+      "course-04",
+      "course-05",
+      "course-06",
+      "course-07",
+      "course-08",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "semua-kelas"
+      ],
+      "header": [
+        "semua-kelas"
+      ],
+      "footer": [
+        "semua-kelas"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-footer-semua-kelas",
+    "categoryId": "semua-kelas",
+    "visibleCourseIds": [
+      "course-01",
+      "course-02",
+      "course-03",
+      "course-04",
+      "course-05",
+      "course-06",
+      "course-07",
+      "course-08",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "semua-kelas"
+      ],
+      "header": [
+        "semua-kelas"
+      ],
+      "footer": [
+        "semua-kelas"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "demo-390-footer-semua-kelas.png"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-tab-pemasaran",
+    "categoryId": "pemasaran",
+    "visibleCourseIds": [
+      "course-01",
+      "course-05",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "pemasaran"
+      ],
+      "header": [
+        "pemasaran"
+      ],
+      "footer": [
+        "pemasaran"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-header-pemasaran",
+    "categoryId": "pemasaran",
+    "visibleCourseIds": [
+      "course-01",
+      "course-05",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "pemasaran"
+      ],
+      "header": [
+        "pemasaran"
+      ],
+      "footer": [
+        "pemasaran"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-footer-pemasaran",
+    "categoryId": "pemasaran",
+    "visibleCourseIds": [
+      "course-01",
+      "course-05",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "pemasaran"
+      ],
+      "header": [
+        "pemasaran"
+      ],
+      "footer": [
+        "pemasaran"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-tab-desain",
+    "categoryId": "desain",
+    "visibleCourseIds": [
+      "course-02",
+      "course-06"
+    ],
+    "selectedState": {
+      "tab": [
+        "desain"
+      ],
+      "header": [
+        "desain"
+      ],
+      "footer": [
+        "desain"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-header-desain",
+    "categoryId": "desain",
+    "visibleCourseIds": [
+      "course-02",
+      "course-06"
+    ],
+    "selectedState": {
+      "tab": [
+        "desain"
+      ],
+      "header": [
+        "desain"
+      ],
+      "footer": [
+        "desain"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "demo-390-header-desain.png"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-footer-desain",
+    "categoryId": "desain",
+    "visibleCourseIds": [
+      "course-02",
+      "course-06"
+    ],
+    "selectedState": {
+      "tab": [
+        "desain"
+      ],
+      "header": [
+        "desain"
+      ],
+      "footer": [
+        "desain"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-tab-pengembangan-diri",
+    "categoryId": "pengembangan-diri",
+    "visibleCourseIds": [
+      "course-03",
+      "course-07"
+    ],
+    "selectedState": {
+      "tab": [
+        "pengembangan-diri"
+      ],
+      "header": [
+        "pengembangan-diri"
+      ],
+      "footer": [
+        "pengembangan-diri"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-header-pengembangan-diri",
+    "categoryId": "pengembangan-diri",
+    "visibleCourseIds": [
+      "course-03",
+      "course-07"
+    ],
+    "selectedState": {
+      "tab": [
+        "pengembangan-diri"
+      ],
+      "header": [
+        "pengembangan-diri"
+      ],
+      "footer": [
+        "pengembangan-diri"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-footer-pengembangan-diri",
+    "categoryId": "pengembangan-diri",
+    "visibleCourseIds": [
+      "course-03",
+      "course-07"
+    ],
+    "selectedState": {
+      "tab": [
+        "pengembangan-diri"
+      ],
+      "header": [
+        "pengembangan-diri"
+      ],
+      "footer": [
+        "pengembangan-diri"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-tab-bisnis",
+    "categoryId": "bisnis",
+    "visibleCourseIds": [
+      "course-04",
+      "course-08"
+    ],
+    "selectedState": {
+      "tab": [
+        "bisnis"
+      ],
+      "header": [
+        "bisnis"
+      ],
+      "footer": [
+        "bisnis"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-header-bisnis",
+    "categoryId": "bisnis",
+    "visibleCourseIds": [
+      "course-04",
+      "course-08"
+    ],
+    "selectedState": {
+      "tab": [
+        "bisnis"
+      ],
+      "header": [
+        "bisnis"
+      ],
+      "footer": [
+        "bisnis"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-footer-bisnis",
+    "categoryId": "bisnis",
+    "visibleCourseIds": [
+      "course-04",
+      "course-08"
+    ],
+    "selectedState": {
+      "tab": [
+        "bisnis"
+      ],
+      "header": [
+        "bisnis"
+      ],
+      "footer": [
+        "bisnis"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "failure-json",
+    "categoryId": null,
+    "visibleCourseIds": [],
+    "selectedState": {
+      "tab": [],
+      "header": [],
+      "footer": []
+    },
+    "failureState": "json",
+    "status": "Koleksi course tidak dapat dimuat.",
+    "evidencePaths": [
+      "failure-json.png"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "recovery-json",
+    "categoryId": "semua-kelas",
+    "visibleCourseIds": [
+      "course-01",
+      "course-02",
+      "course-03",
+      "course-04",
+      "course-05",
+      "course-06",
+      "course-07",
+      "course-08",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "semua-kelas"
+      ],
+      "header": [
+        "semua-kelas"
+      ],
+      "footer": [
+        "semua-kelas"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "recovery-json.png"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "failure-asset",
+    "categoryId": null,
+    "visibleCourseIds": [],
+    "selectedState": {
+      "tab": [],
+      "header": [],
+      "footer": []
+    },
+    "failureState": "asset",
+    "status": "Koleksi course tidak dapat dimuat.",
+    "evidencePaths": [
+      "failure-asset.png"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "recovery-asset",
+    "categoryId": "semua-kelas",
+    "visibleCourseIds": [
+      "course-01",
+      "course-02",
+      "course-03",
+      "course-04",
+      "course-05",
+      "course-06",
+      "course-07",
+      "course-08",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "semua-kelas"
+      ],
+      "header": [
+        "semua-kelas"
+      ],
+      "footer": [
+        "semua-kelas"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "recovery-asset.png"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "failure-invalid",
+    "categoryId": null,
+    "visibleCourseIds": [],
+    "selectedState": {
+      "tab": [],
+      "header": [],
+      "footer": []
+    },
+    "failureState": "invalid",
+    "status": "Koleksi course tidak dapat dimuat.",
+    "evidencePaths": [
+      "failure-invalid.png"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "recovery-invalid",
+    "categoryId": "semua-kelas",
+    "visibleCourseIds": [
+      "course-01",
+      "course-02",
+      "course-03",
+      "course-04",
+      "course-05",
+      "course-06",
+      "course-07",
+      "course-08",
+      "course-09"
+    ],
+    "selectedState": {
+      "tab": [
+        "semua-kelas"
+      ],
+      "header": [
+        "semua-kelas"
+      ],
+      "footer": [
+        "semua-kelas"
+      ]
+    },
+    "failureState": null,
+    "status": "",
+    "evidencePaths": [
+      "recovery-invalid.png"
+    ]
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:59227",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "empty-filter",
+    "categoryId": "desain",
+    "visibleCourseIds": [],
+    "selectedState": {
+      "tab": [
+        "desain"
+      ],
+      "header": [
+        "desain"
+      ],
+      "footer": [
+        "desain"
+      ]
+    },
+    "failureState": "valid-empty",
+    "status": "Belum ada course dalam kategori ini.",
+    "evidencePaths": [
+      "empty-filter.png"
+    ]
+  }
+]

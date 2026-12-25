@@ -1,0 +1,20 @@
+{
+  "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+  "origin": "http://127.0.0.1:3000",
+  "browser": "Firefox 162.0 regular browser; Firefox Playwright probe for structured violations",
+  "viewport": ["1440x900", "390x844"],
+  "appDocumentPolicyViolations": 0,
+  "appFailedRequests": 0,
+  "googleButtonHttp403": true,
+  "googleButtonRequest": "https://accounts.google.com/gsi/button (query excluded)",
+  "googleIframeConsoleWarnings": [
+    "Google-hosted button frame reports script-src strict-dynamic warnings under its own CSP",
+    "GIS logger reports origin not allowed for one button frame request"
+  ],
+  "coopHeader": "absent",
+  "coopWarningObserved": false,
+  "popupObserved": true,
+  "functionalCorrelation": "Despite the provider button-frame 403/logger message, both regular-Firefox Login and Register produced POST /api/auth/google 200, later session checks, reload avatar, Logout 200 and Public after reload. Cancel had no successful Google POST and stayed Public.",
+  "assessment": "The 403 is a Google HTTP response, not an app CSP block. The strict-dynamic warnings are from Google's own frame, which the app document policy does not govern. No broad inline-script/style bypass or COOP change is used. The provider's reason for the secondary button-frame 403 is not established; recheck if the real sign-in result changes.",
+  "evidencePaths": ["browser-observations.json", "real-google-run.json", "real-google-events.jsonl", "http-matrix.json"]
+}
