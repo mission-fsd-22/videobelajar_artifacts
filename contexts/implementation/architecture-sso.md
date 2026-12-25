@@ -2,7 +2,7 @@
 
 ## Klaim dan target end product
 
-**Current M5 refresh:** [Project v6](../project/project-v6.md), [Stack v5](../stack/stack-v5.md), dan [M4 closure](../../checkpoints/M4-CLOSURE-001.md) kini menjadi baseline aktif pada source commit `a0dadcc2e82bec07f8587775ac674e75d02f576a`. Uraian M4 historis di bawah menjelaskan keputusan saat integrasi berlangsung; klaim bahwa WP-12/13, Google nyata, atau setup statis masih pending tidak berlaku untuk status aktif. M5 memperluas Beranda dengan newsletter browser lokal, kategori dari JSON yang sama, dan popup course; M6 tetap memiliki gate CSP server.
+**Status aktif:** [Project v8](../project/project-v8.md), [Stack v7](../stack/stack-v7.md), dan [M6 closure](../../checkpoints/M6-CLOSURE-001.md) pada source commit `60b42ae0b12a82ba8c3efa1a7aefb9796445c813`. Uraian M4/M5 historis di bawah menjelaskan keputusan saat integrasi berlangsung; klaim lama bahwa WP-12/13, Google nyata, setup statis, atau gate CSP masih pending tidak berlaku untuk status aktif. D-11 telah dikonfirmasi untuk server lokal yang diuji.
 
 `user-intent`: [Project v5](../project/project-v5.md) menambahkan Google SSO pada Login/Register, mempertahankan login demo, dan mewajibkan Logout dari dropdown avatar untuk kedua jalur. Google yang valid menghasilkan Beranda Logged in dan bertahan saat reload; kegagalan atau pembatalan tetap Public. Tidak ada database akun. [Stack v4](../stack/stack-v4.md) memilih backend Node milik proyek, Google Identity Services, `google-auth-library`, sesi memori dengan cookie opaque, Prettier 3.10.3, dan ESLint 10.17.0.
 
@@ -60,9 +60,9 @@ End product tahap baru adalah website tiga halaman yang tetap menampilkan Berand
 
 ### D-11 CSP setelah integrasi Google
 
-- **Status:** `proposed`; mengganti D-08.
-- **Arah:** WP-09 menghilangkan kebutuhan gambar `blob:` pada `beranda/beranda.js`. WP-10 memakai report-only sebagai diagnosis, kemudian menetapkan header CSP enforced dari resource yang benar-benar dibutuhkan `/beranda`, Login/Register, halaman respons 4xx/5xx, dan GIS. Perubahan working tree `server/csp.mjs`/`server/app.mjs` baru mengirim report-only dengan `img-src blob:` dan belum mengesahkan policy final. Laporan lokal menemukan enam pelanggaran inline style GIS; penyebab dan allowance sempit diuji pada origin terdaftar sebelum enforcement. COOP dan popup diperiksa pada browser yang digunakan. Host produksi tetap terpisah.
-- **Dampak:** M6 `WP-09`/`WP-10`, setelah M4 `WP-13` dan gate M5 untuk policy final; lihat [peta aktif](milestones-v2.md).
+- **Status:** `confirmed` untuk server lokal pada [M6 closure](../../checkpoints/M6-CLOSURE-001.md); mengganti D-08. Host produksi belum dipilih.
+- **Keputusan:** WP-09 menghilangkan kebutuhan gambar `blob:` pada `beranda/beranda.js`. WP-10 mengirim header CSP enforced dari server untuk `/beranda`, Login/Register, dan halaman respons dokumen 4xx/5xx. Policy memakai sumber GIS yang diamati dan hash tepat untuk inline style GIS, tanpa allowance inline umum. [H-M6-10](../../evidence/m6-wp10-cfc-001/handoff.json) mencatat policy lengkap dan asal header; alur Google nyata, popup/COOP, dan regresi browser telah diuji pada origin lokal terdaftar. Laporan report-only awal hanya diagnosis historis.
+- **Dampak:** M6 `WP-09`/`WP-10` approved; lihat [peta aktif](milestones-v2.md) dan [closure](../../checkpoints/M6-CLOSURE-001.md).
 - **Revisit:** perubahan model GIS, host, browser, resource yang diamati, atau hasil sign-in nyata di bawah policy. Lihat [rekonsiliasi bukti M6](milestones/M6-csp-hardening.md#rekonsiliasi-kode-dan-laporan-csp).
 
 ### D-12 Formatting dan linting untuk pekerjaan M4 berikutnya

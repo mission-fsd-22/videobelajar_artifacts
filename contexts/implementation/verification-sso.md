@@ -1,6 +1,6 @@
 # Verifikasi lintas milestone — M4 baseline, M5 Beranda, M6 CSP
 
-**Baseline aktif:** source commit `a0dadcc2e82bec07f8587775ac674e75d02f576a`, [M4 closure](../../checkpoints/M4-CLOSURE-001.md), [Project v6](../project/project-v6.md), dan [Stack v5](../stack/stack-v5.md). [Verifikasi awal](verification.md) mencatat gerbang M1–M3. Baris M4 di bawah merekam kontrak yang sudah diterima; bukti closure adalah status akhirnya.
+**Baseline aktif:** source commit `60b42ae0b12a82ba8c3efa1a7aefb9796445c813`, [M6 closure](../../checkpoints/M6-CLOSURE-001.md), [Project v8](../project/project-v8.md), dan [Stack v7](../stack/stack-v7.md). [Verifikasi awal](verification.md) mencatat gerbang M1–M3. Baris M4/M5/M6 di bawah merekam kontrak yang sudah diterima; bukti closure adalah status akhirnya.
 
 | Kontrak M4 historis | Pemeriksaan dan bukti minimum | Bila gagal |
 | --- | --- | --- |
@@ -13,11 +13,11 @@
 | Formatting M4 berikutnya | Setelah ticket set diperbarui, WP-12 menyiapkan konfigurasi Prettier 3.10.3 yang dikomit dan membuktikan `npm run format:check` untuk source `js/mjs/cjs/css/html`; WP-13 memakai setup itu dan membuktikan scope kode yang diubahnya. Simpan konfigurasi/commit, daftar file terdampak, output, dan exit code 0 per paket. Tidak berlaku surut pada WP-11. | Kembali ke pemilik paket terkait; bila masalah berasal dari kode lama yang tak termasuk scope, tetapkan baseline/pengecualian melalui planning sebelum menambah syarat tiket. |
 | Linting M4 berikutnya | Setelah ticket set diperbarui, WP-12 menyiapkan ESLint 10.17.0 dan `@eslint/js` recommended yang dikomit; WP-12/13 masing-masing membuktikan `npm run lint` untuk JavaScript yang diubah, dengan konfigurasi/commit, daftar file terdampak, output, dan exit code 0. Perlakuan warning mengikuti konfigurasi, tanpa kebijakan `--max-warnings 0` baru. Bukti tes fungsional tidak menggantikan baris ini. | Kembali ke pemilik paket terkait; jangan menambahkan blocking row pada tiket frozen atau mengubah lint severity diam-diam. |
 | Integrasi nyata | Web Client ID dan authorized origin tersedia; uji browser dengan akun Google sungguhan dari Login dan Register membuktikan backend sign-in → sesi → reload/Logout. Simpan ringkasan pendek berisi commit, origin, browser, hasil, dan observasi HTTP tersanitasi tanpa credential atau screenshot akun. [WP-13 revision 3](../../tickets/M4-WP/M4-WP13-v3.md) menetapkan format bukti efektif. | M4 tetap terbuka; test double tidak menutup gate `WP-13`. |
-| CSP lokal M6 | Setelah M5, server mengirim header enforced pada `/beranda`, Login/Register, dan respons kesalahan dokumen; cek redirect, HEAD, GIS, popup/COOP, aset, API, form, katalog, newsletter, kategori, dan popup course serta violation di browser. | Kembali ke `WP-09`/`WP-10`; M6 tetap planned sampai gerbang lulus. |
+| CSP lokal M6 | Setelah M5, server mengirim header enforced pada `/beranda`, Login/Register, dan respons kesalahan dokumen; cek redirect, HEAD, GIS, popup/COOP, aset, API, form, katalog, newsletter, kategori, dan popup course serta violation di browser. | Jika gagal, kembali ke `WP-09`/`WP-10`; [gerbang M6](../../checkpoints/M6-CLOSURE-001.md) kini lulus. |
 
 ## Verifikasi M5 dan handoff M6
 
-**Hasil gate:** M5 `achieved` pada [M5 closure](../../checkpoints/M5-CLOSURE-001.md). Tabel di bawah tetap menjadi kontrak verifikasi yang digunakan; catatan readiness perencanaan di bawahnya merekam keadaan sebelum penutupan. M6 `WP-10` mengonsumsi handoff M5 dan masih memerlukan `WP-09`.
+**Hasil gate:** M5 `achieved` pada [M5 closure](../../checkpoints/M5-CLOSURE-001.md); M6 `achieved` pada [M6 closure](../../checkpoints/M6-CLOSURE-001.md). Tabel di bawah tetap menjadi kontrak verifikasi yang digunakan; catatan readiness perencanaan di bawahnya merekam keadaan sebelum penutupan. M6 `WP-10` telah mengonsumsi handoff M5 dan `WP-09`.
 
 | Paket / sumber | Bukti pada revisi kode paket | Bila gagal |
 | --- | --- | --- |
@@ -31,9 +31,11 @@
 
 ## Verifikasi M6 CSP
 
+**Hasil gate:** [M6 closure](../../checkpoints/M6-CLOSURE-001.md) menetapkan `achieved` pada code commit `60b42ae0b12a82ba8c3efa1a7aefb9796445c813`. [WP-09 CK-001](../../feedback/M6-WP09-CK-001.md) dan [WP-10 CK-002](../../feedback/M6-WP10-CK-002.md) `PASS`; matriks HTTP, alur browser, Google nyata, kegagalan/batal, dan pemeriksaan statis memenuhi baris di bawah untuk server lokal. Baris diagnosis merekam kondisi sebelum implementasi.
+
 | Tahap / bukti | Batas penerimaan dan tindakan bila gagal |
 | --- | --- |
-| Diagnosis saat ini | [Laporan lokal](milestones/M6-csp-hardening.md#rekonsiliasi-kode-dan-laporan-csp) mencatat report-only, enam pelanggaran inline style GIS, serta dua respons `/gsi/button` 403 pada Client ID terkontrol. Laporan dengan `headerSource: playwright-injected-candidate` tidak membuktikan header server. Popup terbuka tidak membuktikan sign-in. Jangan naikkan status M6 dari bukti ini. |
+| Diagnosis pra-implementasi | [Laporan lokal](milestones/M6-csp-hardening.md#rekonsiliasi-kode-dan-laporan-csp) mencatat report-only, enam pelanggaran inline style GIS, serta dua respons `/gsi/button` 403 pada Client ID terkontrol. Laporan dengan `headerSource: playwright-injected-candidate` tidak membuktikan header server. Popup terbuka tidak membuktikan sign-in. Bukti ini tidak menjadi dasar [closure M6](../../checkpoints/M6-CLOSURE-001.md). |
 | `WP-09` | Pada commit paket, uji aset valid, hilang, MIME keliru, decode rusak, JSON gagal, filter, kartu dan popup pada desktop/mobile; buktikan kebutuhan `blob:` hilang. Bila salah, perbaiki jalur katalog dan ulangi regresi popup sebelum `WP-10`. |
 | Header `WP-10` | Catat header mentah `Content-Security-Policy` dari server dan policy tepat pada `/beranda`, `/login/`, `/register/`, dan contoh dokumen 404/5xx. Catat perilaku redirect `/`/`/beranda/`, HEAD, API dan aset tanpa mengubah status/body yang diterima M5. Report-only boleh menyertai diagnosis tetapi tidak memenuhi exit gate. |
 | Browser `WP-10` | Uji Public, demo, Login/Register Google nyata pada origin terdaftar, gagal/batal, sesi/reload/Logout, katalog gagal, newsletter, kategori, footer, popup course, desktop/mobile. Rekam violation, request gagal, console, COOP dan hasil popup; selesaikan pelanggaran inline style GIS dengan allowance terkecil yang dibuktikan. Jika alur terblokir, ubah policy atau dependensi yang tepat lalu ulangi. |
@@ -50,9 +52,9 @@
 | Tambahan route M5 | complete untuk ticket planning | `WP-18` memakai Project v7, Stack v6, dan D-14 confirmed pada code commit `4e8de03f`. |
 | Tambahan respons M5 | complete untuk ticket planning | `WP-19` dan D-15 memakai Project v8 `REQ-24`/`REQ-25`/`SC-12`/`SC-13` serta Stack v7 `CD-19`/`CD-20`. `H-M5-18` sudah approved. |
 | Integrasi eksternal | complete untuk baseline M4 | Uji Google nyata pada origin terdaftar lulus di M4 closure; perubahan origin/integrasi memerlukan pengujian ulang. |
-| M6 | planned; `WP-09` eligible | M5 sudah achieved; `WP-10` menunggu `WP-09`. Report-only dan laporan GIS adalah diagnosis, belum policy enforced atau gate M6. |
+| M6 | achieved untuk server lokal | `WP-09`/`WP-10` approved; [M6 closure](../../checkpoints/M6-CLOSURE-001.md) mengikat header enforced server, Google nyata, dan regresi pada commit final. |
 
-**Implementation Context:** M5 telah ditutup dan sumber Project v8/Stack v7 tetap aktif. **Ticket-generation readiness M6:** `WP-09` eligible; `WP-10` menunggu hasil `WP-09`, memakai `H-M5-19`, route/path akhir, dan M4 `WP-13`. Policy CSP final tetap berbasis resource yang diamati dan diuji sebagai header enforced dari server.
+**Implementation Context:** M6 telah ditutup untuk server lokal dan sumber Project v8/Stack v7 tetap aktif. `WP-09`/`WP-10` approved; policy CSP final didasarkan pada resource yang diamati dan diuji sebagai header enforced dari server. Host produksi memerlukan keputusan dan verifikasi tersendiri.
 
 ## Change triggers
 

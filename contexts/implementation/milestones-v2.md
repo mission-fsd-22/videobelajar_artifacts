@@ -1,8 +1,8 @@
 # Peta milestone aktif — M5 pengalaman Beranda, M6 CSP
 
-**Baseline aktif:** [Project v8](../project/project-v8.md), [Stack v7](../stack/stack-v7.md), source commit M5 `d8cc75c474e3e04ecdd4e00222f58649e95f1c7f`, [M4 closure](../../checkpoints/M4-CLOSURE-001.md), dan [M5 closure](../../checkpoints/M5-CLOSURE-001.md). [Catatan kebutuhan M5](milestones/M5-newsletter-footer-scope-note.md), Project v6/Stack v5, [peta awal](milestones.md), dan [rencana M5 CSP lama](milestones/M5-csp-hardening.md) merekam asal rencana, bukan status saat ini.
+**Baseline aktif:** [Project v8](../project/project-v8.md), [Stack v7](../stack/stack-v7.md), source commit M6 `60b42ae0b12a82ba8c3efa1a7aefb9796445c813`, [M4 closure](../../checkpoints/M4-CLOSURE-001.md), [M5 closure](../../checkpoints/M5-CLOSURE-001.md), dan [M6 closure](../../checkpoints/M6-CLOSURE-001.md). [Catatan kebutuhan M5](milestones/M5-newsletter-footer-scope-note.md), Project v6/Stack v5, [peta awal](milestones.md), dan [rencana M5 CSP lama](milestones/M5-csp-hardening.md) merekam asal rencana, bukan status saat ini.
 
-**Status saat ini:** M5 `achieved` pada code commit `d8cc75c474e3e04ecdd4e00222f58649e95f1c7f` menurut [M5 closure](../../checkpoints/M5-CLOSURE-001.md). Uraian kesiapan dan urutan paket M5 di bawah merekam rencana sebelum penutupan. M6 tetap `planned`: `WP-09` eligible; laporan CSP report-only pada working tree adalah [diagnosis](milestones/M6-csp-hardening.md#rekonsiliasi-kode-dan-laporan-csp), belum gate `WP-10`.
+**Status saat ini:** M5 `achieved` pada [M5 closure](../../checkpoints/M5-CLOSURE-001.md); M6 `achieved` pada [M6 closure](../../checkpoints/M6-CLOSURE-001.md). `WP-09` dan `WP-10` approved. Uraian urutan dan kesiapan paket di bawah merekam rencana sebelum penutupan. Hasil CSP M6 berlaku untuk server lokal yang diuji, bukan host produksi.
 
 | Outcome | Milestone | Paket rencana | Bukti akhir |
 | --- | --- | --- | --- |
@@ -14,8 +14,8 @@
 | `OUT-03`, `REQ-22`: keterbacaan rating dan harga kartu course | M5 achieved | `WP-17` approved | Rating, ulasan, dan harga tidak bertabrakan atau terpotong pada viewport 790 px, desktop, dan mobile |
 | Permintaan route Beranda; `OUT-03` dan preservasi `SC-01`–`SC-10` | M5 achieved | `WP-18` approved | `/` redirect ke `/beranda`; halaman, aset, dan alur akun tetap bekerja setelah penataan berkas |
 | `OUT-03`, `REQ-24`/`REQ-25`, `SC-12`/`SC-13`; preservasi halaman M5 | M5 achieved | `WP-19` approved | Satu halaman respons dokumen 4xx/5xx memetakan kode asli ke judul/deskripsi Bahasa Indonesia dengan fallback, tombol `/beranda`, dan header dari satu sumber |
-| `OUT-01`, `SC-02` | [M6 CSP lokal](milestones/M6-csp-hardening.md) planned | `WP-09` (ID lama dipertahankan) | `beranda/beranda.js` memvalidasi aset tanpa URL gambar `blob:`; katalog dan popup tetap bekerja |
-| `OUT-01`–`OUT-03`, `SC-01`–`SC-13` | M6 planned | `WP-10` (ID lama dipertahankan) | Header CSP enforced dari server pada `/beranda`, Login/Register, dan respons 4xx/5xx; status redirect/HEAD/API/aset terjaga; alur M1–M5 dan Google nyata lulus |
+| `OUT-01`, `SC-02` | [M6 CSP lokal](milestones/M6-csp-hardening.md) achieved | `WP-09` approved | `beranda/beranda.js` memvalidasi aset tanpa URL gambar `blob:`; katalog dan popup tetap bekerja; [closure](../../checkpoints/M6-CLOSURE-001.md) |
+| `OUT-01`–`OUT-03`, `SC-01`–`SC-13` | M6 achieved | `WP-10` approved | Header CSP enforced dari server pada `/beranda`, Login/Register, dan respons 4xx/5xx; status redirect/HEAD/API/aset terjaga; alur M1–M5 dan Google nyata lulus pada server lokal |
 
 ## Urutan dan dependensi
 
@@ -39,4 +39,4 @@ Adjacency keras untuk M6 pada kondisi sekarang: M3 dan M5 closure → `WP-09` (p
 
 **Fixture dan handoff:** JSON kategori/course serta aset lokal tetap sumber Beranda. `WP-15` dan `WP-16` mengonsumsi sumber itu; `WP-09` mengganti jalur gambar sementara tanpa mengubah skema atau perilaku gagal. Newsletter menyimpan email di `localStorage` browser sebagai simulasi, tanpa layanan pengiriman. `WP-10` membuktikan UI baru, katalog, demo, dan Google tetap bekerja di bawah policy server. Data akun demo tidak bermigrasi ke backend.
 
-**Readiness:** M4 dan M5 achieved. `WP-14`–`WP-19` approved dan [gate M5](../../checkpoints/M5-CLOSURE-001.md) telah lulus. `WP-09` dapat direncanakan sekarang; `WP-10` menunggu hasilnya dan menggunakan route, header, serta bukti M5 dan M4 `WP-13`. `H-M4-13` tersedia untuk pengujian M6. Header report-only dan popup yang diamati dalam laporan lokal belum membuktikan enforcement, Google sign-in, atau server pada origin laporan yang memakai injeksi Playwright. Klaim CSP hanya untuk server lokal sampai host produksi dipilih dan headernya diverifikasi.
+**Readiness:** M4–M6 achieved. `WP-09`/`WP-10` approved dan [gate M6](../../checkpoints/M6-CLOSURE-001.md) telah lulus pada source commit `60b42ae0b12a82ba8c3efa1a7aefb9796445c813`. Bukti report-only awal tetap hanya diagnosis historis; bukti closure menggunakan header enforced dari server dan alur Google nyata. Klaim CSP hanya untuk server lokal sampai host produksi dipilih dan headernya diverifikasi.

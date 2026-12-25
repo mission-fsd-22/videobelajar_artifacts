@@ -1,10 +1,12 @@
 # M6 — CSP lokal setelah M5 dan Google SSO
 
-**Status:** `planned`; M5 [achieved](../../../checkpoints/M5-CLOSURE-001.md), M4 Google nyata [achieved](../../../checkpoints/M4-CLOSURE-001.md). Sumber produk [Project v8](../../project/project-v8.md) (`OUT-01`–`OUT-03`, `SC-01`–`SC-13`) dan batas teknis [Stack v7](../../stack/stack-v7.md) (`CD-08`, `CD-13`, `CD-17`–`CD-20`). ID `WP-09`/`WP-10` dipertahankan. Baseline kode committed adalah `d8cc75c474e3e04ecdd4e00222f58649e95f1c7f`; diagnosis CSP di bawah berasal dari working tree yang belum dikomit dan laporan lokal, sehingga belum menjadi bukti gate M6.
+**Status:** `achieved` pada [M6 closure](../../../checkpoints/M6-CLOSURE-001.md), code commit `60b42ae0b12a82ba8c3efa1a7aefb9796445c813`; `WP-09` dan `WP-10` approved. Sumber produk [Project v8](../../project/project-v8.md) (`OUT-01`–`OUT-03`, `SC-01`–`SC-13`) dan batas teknis [Stack v7](../../stack/stack-v7.md) (`CD-08`, `CD-13`, `CD-17`–`CD-20`). Diagnosis CSP di bawah berasal dari masa perencanaan dan bukan bukti gate; hasil akhir menggunakan header enforced dari server serta alur Google nyata pada origin lokal terdaftar.
 
 **Hasil yang dituju:** server aplikasi mengirim CSP yang *enforced* pada dokumen `/beranda`, `/login/`, `/register/`, dan respons kesalahan dokumen 4xx/5xx. Redirect `/` dan `/beranda/`, API, aset, serta HEAD mempertahankan status dan perilaku M5. Public, demo, Google SSO nyata, Logout, katalog, newsletter, kategori, footer, dan popup course bekerja pada desktop/mobile dengan policy tersebut. Klaim hanya untuk server lokal dan origin yang diuji; host produksi belum dipilih.
 
 ## Rekonsiliasi kode dan laporan CSP
+
+Catatan bagian ini merekam diagnosis sebelum implementasi. Bukti akhir dan keputusan status ada pada [M6 closure](../../../checkpoints/M6-CLOSURE-001.md).
 
 | Bukti | Temuan dan dampak |
 | --- | --- |
@@ -40,4 +42,4 @@ Laporan pada `test-results/` adalah hasil lokal yang diabaikan Git. Ikat bukti g
 - **Evidence/handoff:** header mentah dari server untuk `/beranda`, `/login/`, `/register/`, dan contoh dokumen 404/5xx terkontrol; bukti status/header redirect, HEAD, API/aset; policy tepat, violation dan request gagal, sumber GIS, COOP/popup, serta alur positif/negatif Public/demo/Google/Logout/M5 di desktop/mobile. Catat commit, origin, browser, viewport, skenario, dan hasil tanpa credential atau data pribadi. Jalankan `npm run format:check` dan `npm run lint` terpisah pada revisi kode yang sama. Hasil gate menjadi batas klaim CSP lokal.
 - **Trigger:** pelanggaran GIS inline style, sumber baru, popup/COOP, origin, browser, atau perubahan host memicu penilaian policy dan regresi ulang. Jika perilaku terblokir, revisi dependensi atau policy secara terbatas dan ulangi gate.
 
-**Dependensi:** M3/M5 → `WP-09` → `WP-10`; M4 `WP-13` dan M5 closure → `WP-10`. `WP-09` adalah paket berikutnya yang eligible. D-08 self-only sudah [superseded](../architecture-sso.md#d-11-csp-setelah-integrasi-google) oleh D-11 yang masih `proposed` sampai policy final dibuktikan. Tidak ada migrasi database. Aktivasi produksi membutuhkan keputusan host dan verifikasi header pada host itu.
+**Dependensi yang telah dipenuhi:** M3/M5 → `WP-09` → `WP-10`; M4 `WP-13` dan M5 closure → `WP-10`. D-08 self-only [superseded](../architecture-sso.md#d-11-csp-setelah-integrasi-google) oleh D-11 yang telah dikonfirmasi untuk server lokal melalui [M6 closure](../../../checkpoints/M6-CLOSURE-001.md). Tidak ada migrasi database. Aktivasi produksi membutuhkan keputusan host dan verifikasi header pada host itu.
