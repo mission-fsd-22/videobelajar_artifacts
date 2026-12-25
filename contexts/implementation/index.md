@@ -3,11 +3,11 @@
 | Metadata | Nilai |
 | --- | --- |
 | Context ID / revisi | `IC-v3` |
-| Format / status | `implementation-context-creation@v1` / `needs-review` untuk tambahan route M5; M1–M4 achieved, M5/M6 planned |
+| Format / status | `implementation-context-creation@v1` / `ready` untuk perencanaan WP-18; M1–M4 achieved, M5/M6 planned |
 | Project state | `existing-code` pada source commit aktif; `greenfield` hanya baseline sejarah M1 |
-| Ticket-generation readiness | `WP-18` not-ready sampai Project/Stack sinkron dan aturan alias diputuskan; paket M5 terdahulu mempertahankan kontrak tiketnya; M6 `WP-10` menunggu gate M5 dan `WP-09` |
+| Ticket-generation readiness | `WP-18` ready untuk ticket generation setelah D-14 confirmed; paket M5 terdahulu mempertahankan kontrak tiketnya; M6 `WP-10` menunggu gate M5 dan `WP-09` |
 | Code repository / source commit | `https://github.com/mission-fsd-22/videobelajar.git` / `4e8de03f24198a801092f2363e7d41c6eaecb0ee` |
-| Sumber aktif | [Project v6](../project/project-v6.md), [supporting v6](../project/supporting-project-v6.md), [Stack v5](../stack/stack-v5.md), [supporting v5](../stack/supporting-stack-v5.md) |
+| Sumber aktif | [Project v7](../project/project-v7.md), [supporting v7](../project/supporting-project-v7.md), [Stack v6](../stack/stack-v6.md), [supporting v6](../stack/supporting-stack-v6.md) |
 
 ## Read first
 
@@ -15,7 +15,7 @@ Untuk urutan aktif, baca [peta milestone](milestones-v2.md), [M5 pengalaman Bera
 
 ## Current execution
 
-Kebutuhan [M5 Newsletter & Footer](milestones/M5-newsletter-footer-scope-note.md) telah dimasukkan ke peta aktif. Permintaan route baru ditambahkan sebagai `WP-18` pada source commit di atas. Project v6 dan Stack v5 belum memuat route `/beranda`; pembaruan keduanya dan keputusan alias D-14 diperlukan sebelum `WP-18` menjadi sumber tiket. M4 closure tetap baseline.
+Kebutuhan [M5 Newsletter & Footer](milestones/M5-newsletter-footer-scope-note.md) telah dimasukkan ke peta aktif. Permintaan route baru ditambahkan sebagai `WP-18` pada source commit di atas. Project v7, Stack v6, dan D-14 confirmed kini memuat route `/beranda` beserta aturan alias; `WP-18` dapat menjadi sumber tiket. M4 closure tetap baseline.
 
 - M1 **achieved** pada code commit `8d253d6b90a7ff96a1ca0531fb10779734caa4de`; [closure](../../checkpoints/M1-CLOSURE-001.md), `WP-01`/`WP-02`/`WP-07`/`WP-08` approved.
 - M2 **achieved** pada code commit `9018b69790f0f7d1daace2dd6eabc190381e4394`; [closure](../../checkpoints/M2-CLOSURE-001.md), `WP-03`/`WP-04` approved. Demo `localStorage` tetap berlaku.
@@ -46,7 +46,7 @@ Kebutuhan [M5 Newsletter & Footer](milestones/M5-newsletter-footer-scope-note.md
 | D-11 | proposed | [CSP setelah Google](architecture-sso.md#d-11-csp-setelah-integrasi-google) | M6 `WP-09`/`WP-10` |
 | D-12 | confirmed; applied to M4 ticket set | [Formatting dan linting M4](architecture-sso.md#d-12-formatting-dan-linting-untuk-pekerjaan-m4-berikutnya), [verifikasi](verification-sso.md) | M4 `WP-12` pemilik setup; `WP-13` konsumen; tidak berlaku surut pada `WP-11` |
 | D-13 | confirmed | [Batas M5 Beranda](architecture-sso.md#d-13-batas-data-dan-interaksi-m5-beranda) | M5 `WP-14`–`WP-16`; M6 `WP-10` |
-| D-14 | proposed | [Route Beranda](architecture-sso.md#d-14-route-kanonis-dan-batas-berkas-beranda) | M5 `WP-18`; M6 `WP-10`; keputusan alias/status redirect sebelum tiket |
+| D-14 | confirmed | [Route Beranda](architecture-sso.md#d-14-route-kanonis-dan-batas-berkas-beranda) | M5 `WP-18`; M6 `WP-10`; alias/status redirect ditetapkan |
 
 ## Change routing
 

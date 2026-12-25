@@ -10,7 +10,7 @@
 | `OUT-03`, `REQ-20`, `SC-09`: footer dan dropdown kategori header | M5 planned | `WP-15` (usulan) | Keduanya memakai `categories` dari JSON; pilihan memfilter koleksi pada Public/Logged in, reset dan kegagalan JSON benar |
 | `OUT-03`, `REQ-21`, `SC-10`: detail kartu course | M5 planned | `WP-16` (usulan) | Popup dari data course JSON, tutup/Escape, fokus kembali, desktop/mobile |
 | `OUT-03`, `REQ-22`: keterbacaan rating dan harga kartu course | M5 planned | `WP-17` (tambahan dari komentar browser) | Rating, ulasan, dan harga tidak bertabrakan atau terpotong pada viewport 790 px, desktop, dan mobile |
-| Permintaan route Beranda; `OUT-03` dan preservasi `SC-01`–`SC-10` | M5 planned | `WP-18` (usulan, perlu sinkronisasi Project/Stack) | `/` redirect ke `/beranda`; halaman, aset, dan alur akun tetap bekerja setelah penataan berkas |
+| Permintaan route Beranda; `OUT-03` dan preservasi `SC-01`–`SC-10` | M5 planned | `WP-18` (Project v7/Stack v6 dan D-14 confirmed) | `/` redirect ke `/beranda`; halaman, aset, dan alur akun tetap bekerja setelah penataan berkas |
 | `OUT-01`, `SC-02` | [M6 CSP lokal](milestones/M6-csp-hardening.md) planned | `WP-09` (ID lama dipertahankan) | Katalog tanpa URL gambar `blob:` dengan perilaku sama |
 | `OUT-01`/`OUT-02`, `SC-01`–`SC-07`, kebutuhan M5 | M6 planned | `WP-10` (ID lama dipertahankan) | Header CSP server pada tiga HTML route; alur M1–M5 dan Google/GIS/popup lulus |
 
@@ -26,7 +26,7 @@ M4 WP-13 ───────────────────────�
 
 Tambahan setelah persetujuan `WP-16`: [perbaikan tata letak kartu `WP-17`](milestones/M5-newsletter-footer.md#wp-17--perbaikan-rating-dan-harga-kartu-course) mengikuti hasil kartu `WP-16` dan harus selesai sebelum M5 gate.
 
-Permintaan route baru menjadi [paket `WP-18`](milestones/M5-newsletter-footer.md#wp-18--route-kanonis-beranda-dan-penataan-berkas). `WP-18` mengikuti hasil `WP-14`–`WP-17` agar pemindahan berkas dapat diuji terhadap perilaku Beranda yang lengkap. `WP-18` kemudian menjadi bagian dari M5 gate dan masukan path final untuk M6 `WP-10`. Perubahan URL belum masuk Project v6/Stack v5; sinkronkan konteks sumber sebelum tiket `WP-18` dibekukan.
+Permintaan route baru menjadi [paket `WP-18`](milestones/M5-newsletter-footer.md#wp-18--route-kanonis-beranda-dan-penataan-berkas). `WP-18` mengikuti hasil `WP-14`–`WP-17` agar pemindahan berkas dapat diuji terhadap perilaku Beranda yang lengkap. `WP-18` kemudian menjadi bagian dari M5 gate dan masukan path final untuk M6 `WP-10`. Project v7/Stack v6 serta D-14 telah menyelaraskan URL dan alias sebelum tiket `WP-18` dibekukan.
 
 `WP-14`, `WP-15`, dan `WP-16` adalah ID perencanaan, belum tiket atau kontrak yang disetujui. Ketiganya dapat dikerjakan paralel berdasarkan Project v6/Stack v5 dan M4 closure. `WP-15` memakai master kategori yang sama dengan tab; `WP-16` memakai course dari JSON dan mekanisme gambar katalog. Bila `WP-09` mengubah mekanisme gambar yang dipakai popup, koordinasikan interface `WP-09`/`WP-16` sebelum implementasi. Tidak ada hard edge antar ketiga paket M5.
 
@@ -34,4 +34,4 @@ Adjacency keras untuk M6: M3 → `WP-09` (baseline katalog); `WP-09` → `WP-10`
 
 **Fixture dan handoff:** JSON kategori/course serta aset lokal tetap sumber Beranda. `WP-15` dan `WP-16` mengonsumsi sumber itu; `WP-09` mengganti jalur gambar sementara tanpa mengubah skema atau perilaku gagal. Newsletter menyimpan email di `localStorage` browser sebagai simulasi, tanpa layanan pengiriman. `WP-10` membuktikan UI baru, katalog, demo, dan Google tetap bekerja di bawah policy server. Data akun demo tidak bermigrasi ke backend.
 
-**Readiness:** M4 achieved. M5 dan M6 masih planned. `WP-18` belum siap menjadi tiket sampai Project/Stack sinkron dan aturan alias diputuskan; paket M5 terdahulu memiliki kontrak tiket masing-masing. M6 `WP-10` menunggu gate M5 termasuk route final, `WP-09`, dan hasil M4 `WP-13`. `H-M4-13` tersedia untuk pengujian M6. Klaim CSP hanya untuk server lokal sampai host produksi dipilih dan headernya diverifikasi.
+**Readiness:** M4 achieved. M5 dan M6 masih planned. `WP-18` siap menjadi tiket setelah Project v7/Stack v6 dan D-14 confirmed; paket M5 terdahulu memiliki kontrak tiket masing-masing. M6 `WP-10` menunggu gate M5 termasuk route final, `WP-09`, dan hasil M4 `WP-13`. `H-M4-13` tersedia untuk pengujian M6. Klaim CSP hanya untuk server lokal sampai host produksi dipilih dan headernya diverifikasi.

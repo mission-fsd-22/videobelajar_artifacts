@@ -83,11 +83,11 @@ End product tahap baru adalah website tiga halaman yang tetap menampilkan Berand
 
 ### D-14 Route kanonis dan batas berkas Beranda
 
-- **Status:** `proposed` untuk aturan alias dan kompatibilitas; `user-intent` mengonfirmasi `/` redirect ke `/beranda` serta mengizinkan penataan `index.html`, `main.js`, dan `styles.css`.
-- **Evidence/rationale:** pada code commit `4e8de03f24198a801092f2363e7d41c6eaecb0ee`, `server/app.mjs` mengizinkan `/`, `/index.html`, `/main.js`, dan `/styles.css`; HTML Beranda ada di root. Login/Register mengonsumsi `/styles.css`, dan beberapa navigasi akun mengarah ke `/`. `tests/serve.mjs` memiliki aturan direktori sendiri. Project v6 meminta Beranda sebagai halaman awal tetapi belum menetapkan URL kanonis.
-- **Arah:** server aplikasi mempertahankan satu origin dan menjadikan `/beranda` URL halaman Beranda; root memberi redirect HTTP. Penataan berkas mengikuti batas halaman tanpa memutus CSS bersama atau pemuatan aset. Bentuk nama berkas HTML dan status redirect adalah detail tiket setelah seluruh konsumen path lama diperiksa; alias `/beranda/` dan `/index.html` harus diputuskan secara eksplisit.
+- **Status:** `confirmed`. Project v7 menetapkan URL kanonis `/beranda` dan pengalihan dari `/`; Stack v6 CD-18 mempertahankan HTTP satu origin.
+- **Evidence/rationale:** pada code commit `4e8de03f24198a801092f2363e7d41c6eaecb0ee`, `server/app.mjs` mengizinkan `/`, `/index.html`, `/main.js`, dan `/styles.css`; HTML Beranda ada di root. Login/Register mengonsumsi `/styles.css`, dan beberapa navigasi akun mengarah ke `/`. `tests/serve.mjs` memiliki aturan direktori sendiri. Project v7 menetapkan URL kanonis. Pemeriksaan referensi pada source commit tersebut menemukan `/index.html` hanya dalam allowlist server, sedangkan `/styles.css` dipakai Login/Register dan `/` dipakai tautan serta tujuan login/logout. Tidak ditemukan konsumen eksternal yang didokumentasikan.
+- **Keputusan:** server aplikasi dan harness memberi respons 302 untuk GET/HEAD `/` dan `/beranda/` dengan `Location: /beranda`; GET/HEAD `/beranda` menyajikan Beranda dengan 200. `/index.html` tidak menjadi alias dan memberi 404 setelah berkas root lama dipensiunkan. Status 302 dipilih untuk pengalihan lokal yang tidak perlu dicache permanen. CSS bersama yang dipakai Login/Register tetap dapat dimuat; path skrip/aset Beranda mengikuti lokasi final tanpa alias file internal lama yang tidak memiliki konsumen. Bentuk berkas dan pemisahan CSS adalah detail tiket.
 - **Dampak:** M5 `WP-18`, tautan Login/Register, tujuan setelah auth/Logout, harness statis, regresi M4/M5; M6 `WP-10` harus menguji CSP pada route HTML dan path aset final.
-- **Revisit:** konsumen eksternal path berkas lama, perbedaan route server/harness, atau perubahan kebutuhan URL kanonis. Sinkronkan Project dan Stack Context sebelum ticket set `WP-18` dibekukan.
+- **Revisit:** bila konsumen eksternal path berkas lama ditemukan, kebutuhan redirect permanen muncul, atau server/harness tidak dapat menyamakan route, buka ulang D-14 sebelum GO. Project v7 dan Stack v6 sudah sinkron.
 
 ## Research and uncertainty
 

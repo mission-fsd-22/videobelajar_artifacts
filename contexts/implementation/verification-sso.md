@@ -22,7 +22,7 @@
 | `WP-14` / `REQ-19`, `SC-08` | Browser Public/Logged in desktop/mobile: Subscribe dan Enter, email valid/duplikat/tidak valid, kedua teks alert, daftar unik di `localStorage` setelah reload, tanpa request pengiriman email. | Kembali ke `WP-14`; jangan mengganti simulasi dengan layanan yang tidak disetujui. |
 | `WP-15` / `REQ-20`, `SC-09` | Kategori tab/header/footer berasal dari JSON yang sama; klik dan keyboard memfilter, Semua Kelas mereset, Escape/klik luar menutup, keadaan aktif benar, JSON gagal tidak menghasilkan kategori palsu; navigasi akun tetap bekerja. | Kembali ke `WP-15`; jangan membuat daftar kategori kedua. |
 | `WP-16` / `REQ-21`, `SC-10` | Tiap kartu membuka detail field JSON yang cocok; close/Escape dan fokus kembali; desktop/mobile, keyboard, JSON/aset gagal, serta regresi akun. | Kembali ke `WP-16`; selaraskan dengan M6 `WP-09` bila jalur gambar berubah. |
-| `WP-18` / permintaan route Beranda | `GET`/`HEAD /` memberi redirect dengan `Location: /beranda`; `/beranda` menyajikan Beranda pada direct load dan reload. Periksa tujuan navigasi logo, Login/Register, login demo/Google, dan Logout; semua CSS/JS/JSON/gambar termuat tanpa 404 pada Public/Logged in desktop/mobile. Catat perilaku `/beranda/` dan `/index.html`, tes server/harness, serta `npm run format:check` dan `npm run lint`. | Kembali ke `WP-18`; jangan menutup M5 atau membekukan CSP M6 pada path lama. |
+| `WP-18` / permintaan route Beranda | `GET`/`HEAD /` memberi redirect dengan `Location: /beranda`; `/beranda` menyajikan Beranda pada direct load dan reload. Periksa tujuan navigasi logo, Login/Register, login demo/Google, dan Logout; semua CSS/JS/JSON/gambar termuat tanpa 404 pada Public/Logged in desktop/mobile. Buktikan 302 `/beranda/` menuju `/beranda` serta 404 `/index.html` sesuai D-14, lalu jalankan tes server/harness, `npm run format:check` dan `npm run lint`. | Kembali ke `WP-18`; jangan menutup M5 atau membekukan CSP M6 pada path lama. |
 | Disiplin kode M5 / Stack v5 | Tiap paket yang mengubah kode mencatat `npm run format:check` dan `npm run lint` secara terpisah dengan commit, scope file, konfigurasi, output, dan exit code 0. Severity ESLint mengikuti konfigurasi yang dikomit; tidak ada `--max-warnings 0` baru. | Tentukan baseline/pengecualian untuk pelanggaran lama di planning; jangan perluas cleanup di tiket. |
 | Gate M5 → M6 | Regresi M4 dan katalog Public/Logged in tetap lulus pada `/beranda`. M6 `WP-10` kemudian mengulangi alur M5 dengan header CSP server yang nyata pada route dan path aset final. | M5 belum achieved; M6 `WP-10` belum boleh menutup gate. |
 
@@ -30,15 +30,15 @@
 
 | Area | Status | Dasar |
 | --- | --- | --- |
-| Target dan scope | complete untuk planning M5 | Project v6 `OUT-03`/`REQ-19`–`REQ-22`; Stack v5 `CD-14`–`CD-17`. |
+| Target dan scope | complete untuk planning M5 | Project v7 `OUT-03`/`REQ-19`–`REQ-23`; Stack v6 `CD-14`–`CD-18`. |
 | Project state dan batas | complete | Existing-code pada `a0dadcc2`; M4 closure mengikat demo, Google, Logout, katalog, dan visual sebagai baseline. |
 | Keputusan dan tooling | complete untuk M5 | D-01–D-10 confirmed; Prettier/ESLint dan perintahnya telah ada pada commit M4. D-11 adalah usulan M6, bukan gate M5. |
 | Paket/dependensi | complete untuk sumber tiket M5 | `WP-14`–`WP-16` memiliki scope dan bukti sendiri serta paralel setelah M4. |
-| Tambahan route M5 | partial | `WP-18` telah dipetakan dari permintaan pengguna dan code commit `4e8de03f`; Project/Stack belum disinkronkan dan alias path lama perlu keputusan D-14 sebelum tiket. |
+| Tambahan route M5 | complete untuk ticket planning | `WP-18` memakai Project v7, Stack v6, dan D-14 confirmed pada code commit `4e8de03f`. |
 | Integrasi eksternal | complete untuk baseline M4 | Uji Google nyata pada origin terdaftar lulus di M4 closure; perubahan origin/integrasi memerlukan pengujian ulang. |
 | M6 | planned | `WP-09` dapat paralel dengan M5; `WP-10` menunggu `WP-09` dan gate M5. |
 
-**Implementation Context:** `needs-review` untuk tambahan route M5. **Ticket-generation readiness `WP-18`:** `not-ready` sampai Project/Stack disinkronkan dan D-14 diputuskan; kontrak tiket M5 yang telah terbit tidak dibuka ulang oleh tambahan ini. **M6:** `WP-10` tetap menunggu gate M5, route/path akhir, dan bukti `WP-09`; policy CSP final tetap berbasis resource yang diamati.
+**Implementation Context:** `ready` untuk ticket planning route M5. **Ticket-generation readiness `WP-18`:** `ready` setelah Project v7/Stack v6 dan D-14 confirmed; kontrak tiket M5 yang telah terbit tidak dibuka ulang oleh tambahan ini. **M6:** `WP-10` tetap menunggu gate M5, route/path akhir, dan bukti `WP-09`; policy CSP final tetap berbasis resource yang diamati.
 
 ## Change triggers
 
