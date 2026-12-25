@@ -3,10 +3,10 @@
 | Metadata | Nilai |
 | --- | --- |
 | Context ID / revisi | `IC-v5` |
-| Format / status | `implementation-context-creation@v1` / `ready` untuk perencanaan WP-19; M1–M4 achieved, M5/M6 planned |
+| Format / status | `implementation-context-creation@v1` / M1–M5 achieved, M6 planned; [M5 closure](../../checkpoints/M5-CLOSURE-001.md) |
 | Project state | `existing-code` pada source commit aktif; `greenfield` hanya baseline sejarah M1 |
-| Ticket-generation readiness | `WP-19` siap dirinci menjadi tiket dari Project v8 `REQ-24`/`REQ-25`, `SC-12`/`SC-13` dan Stack v7 `CD-19`/`CD-20`; `WP-18` approved; M6 `WP-10` menunggu gate M5 dan `WP-09` |
-| Code repository / source commit | `https://github.com/mission-fsd-22/videobelajar.git` / `75e2b4bdd4b2d721a9eefd47016c2e50395e16f6` |
+| Ticket-generation readiness | `WP-14`–`WP-19` approved; gate M5 lulus; M6 `WP-10` menunggu `WP-09` |
+| Code repository / source commit | `https://github.com/mission-fsd-22/videobelajar.git` / `d8cc75c474e3e04ecdd4e00222f58649e95f1c7f` (M5 closure; planning source `75e2b4bdd4b2d721a9eefd47016c2e50395e16f6`) |
 | Sumber aktif | [Project v8](../project/project-v8.md), [supporting v8](../project/supporting-project-v8.md), [Stack v7](../stack/stack-v7.md), [supporting v7](../stack/supporting-stack-v7.md) |
 
 ## Read first
@@ -15,14 +15,14 @@ Untuk urutan aktif, baca [peta milestone](milestones-v2.md), [M5 pengalaman Bera
 
 ## Current execution
 
-Kebutuhan [M5 Newsletter & Footer](milestones/M5-newsletter-footer-scope-note.md) telah dimasukkan ke peta aktif. `WP-18` sudah approved sebagai route `/beranda`. `WP-19` merencanakan satu halaman HTML respons 4xx/5xx berbahasa Indonesia dengan pemetaan kode → judul → deskripsi dan fallback, tombol Beranda, serta satu sumber header untuk seluruh halaman. D-15 confirmed; Project v8/Stack v7 sudah memuat kebutuhan ini. M4 closure dan `H-M5-18` menjadi baseline.
+Kebutuhan [M5 Newsletter & Footer](milestones/M5-newsletter-footer-scope-note.md) telah diwujudkan melalui `WP-14`–`WP-19` dan [M5 closure](../../checkpoints/M5-CLOSURE-001.md). Route `/beranda`, respons dokumen 4xx/5xx, serta header bersama menjadi baseline M6 bersama M4 closure. D-15 confirmed; Project v8/Stack v7 tetap sumber kebutuhan.
 
 - M1 **achieved** pada code commit `8d253d6b90a7ff96a1ca0531fb10779734caa4de`; [closure](../../checkpoints/M1-CLOSURE-001.md), `WP-01`/`WP-02`/`WP-07`/`WP-08` approved.
 - M2 **achieved** pada code commit `9018b69790f0f7d1daace2dd6eabc190381e4394`; [closure](../../checkpoints/M2-CLOSURE-001.md), `WP-03`/`WP-04` approved. Demo `localStorage` tetap berlaku.
 - M3 **achieved** pada code commit `df2905abcef5330f420ec4f64e680a9cee997923`; [closure](../../checkpoints/M3-CLOSURE-001.md), `WP-05`/`WP-06` approved. Inilah baseline regresi saat ini.
 - M4 **achieved** pada code commit `a0dadcc2e82bec07f8587775ac674e75d02f576a`; [closure](../../checkpoints/M4-CLOSURE-001.md), `WP-11`–`WP-13` approved. Google SSO dan Logout kedua jalur terverifikasi.
-- M5 **planned** untuk newsletter lokal, kategori, popup, perbaikan kartu, route Beranda, serta `WP-19` respons 4xx/5xx dan header bersama; `WP-18` sudah approved.
-- M6 **planned** untuk CSP lokal. `WP-09` dapat maju paralel dengan M5; `WP-10` menunggu `WP-09`, hasil `WP-13`, dan gate M5.
+- M5 **achieved** pada code commit `d8cc75c474e3e04ecdd4e00222f58649e95f1c7f`; [closure](../../checkpoints/M5-CLOSURE-001.md), `WP-14`–`WP-19` approved.
+- M6 **planned** untuk CSP lokal. Gate M5 dan hasil `WP-13` tersedia; `WP-10` masih menunggu `WP-09`.
 
 ## Milestone registry
 
@@ -32,7 +32,7 @@ Kebutuhan [M5 Newsletter & Footer](milestones/M5-newsletter-footer-scope-note.md
 | M2 | achieved | [M2](milestones/M2-account-flow.md) / [closure](../../checkpoints/M2-CLOSURE-001.md) | M1; baseline demo |
 | M3 | achieved | [M3](milestones/M3-review-evidence.md) / [closure](../../checkpoints/M3-CLOSURE-001.md) | M1/M2; baseline bukti |
 | M4 | achieved | [M4](milestones/M4-google-sso.md) / [closure](../../checkpoints/M4-CLOSURE-001.md) | M3; `WP-11`–`WP-13` approved |
-| M5 | planned | [M5 pengalaman Beranda](milestones/M5-newsletter-footer.md) | M4; `WP-14`–`WP-18` approved; `WP-19` setelah `H-M5-18`, sebelum gate M5 |
+| M5 | achieved | [M5 pengalaman Beranda](milestones/M5-newsletter-footer.md) / [closure](../../checkpoints/M5-CLOSURE-001.md) | M4; `WP-14`–`WP-19` approved |
 | M6 | planned | [M6 CSP](milestones/M6-csp-hardening.md) | M3 → `WP-09`; `WP-09`, `WP-13`, dan gate M5 → `WP-10` |
 
 ## Decision registry

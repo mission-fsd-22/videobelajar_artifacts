@@ -2,16 +2,18 @@
 
 **Baseline terlaksana:** [Project v6](../project/project-v6.md), [Stack v5](../stack/stack-v5.md), source commit `a0dadcc2e82bec07f8587775ac674e75d02f576a`, dan [M4 closure](../../checkpoints/M4-CLOSURE-001.md). **Sumber perluasan:** [catatan kebutuhan M5](milestones/M5-newsletter-footer-scope-note.md). Project v6/Stack v5 telah memasukkan newsletter, dropdown kategori, dan popup course sebagai cakupan M5. [Peta awal](milestones.md) dan [rencana M5 CSP lama](milestones/M5-csp-hardening.md) adalah riwayat, bukan penomoran aktif.
 
+**Status saat ini:** M5 `achieved` pada code commit `d8cc75c474e3e04ecdd4e00222f58649e95f1c7f` menurut [M5 closure](../../checkpoints/M5-CLOSURE-001.md). Uraian kesiapan dan urutan paket di bawah merekam rencana sebelum penutupan. M6 tetap `planned`.
+
 | Outcome | Milestone | Paket rencana | Bukti akhir |
 | --- | --- | --- | --- |
 | `OUT-01`, `DEL-01`, `SC-01`–`SC-04` | M1–M3 achieved | `WP-01`–`WP-08` | [M3 closure](../../checkpoints/M3-CLOSURE-001.md) |
 | `OUT-02`, `SC-05`–`SC-07` | [M4 Google SSO](milestones/M4-google-sso.md) achieved | `WP-11`–`WP-13` approved | [M4 closure](../../checkpoints/M4-CLOSURE-001.md): Google nyata, Logout dua jalur, regresi |
-| `OUT-03`, `REQ-19`, `SC-08`: langganan newsletter lokal | [M5 pengalaman Beranda](milestones/M5-newsletter-footer.md) planned | `WP-14` (usulan) | Email valid/duplikat, dua alert sesuai teks, persistensi reload, input tidak valid ditolak |
-| `OUT-03`, `REQ-20`, `SC-09`: footer dan dropdown kategori header | M5 planned | `WP-15` (usulan) | Keduanya memakai `categories` dari JSON; pilihan memfilter koleksi pada Public/Logged in, reset dan kegagalan JSON benar |
-| `OUT-03`, `REQ-21`, `SC-10`: detail kartu course | M5 planned | `WP-16` (usulan) | Popup dari data course JSON, tutup/Escape, fokus kembali, desktop/mobile |
-| `OUT-03`, `REQ-22`: keterbacaan rating dan harga kartu course | M5 planned | `WP-17` (tambahan dari komentar browser) | Rating, ulasan, dan harga tidak bertabrakan atau terpotong pada viewport 790 px, desktop, dan mobile |
-| Permintaan route Beranda; `OUT-03` dan preservasi `SC-01`–`SC-10` | M5 planned | `WP-18` (Project v7/Stack v6 dan D-14 confirmed) | `/` redirect ke `/beranda`; halaman, aset, dan alur akun tetap bekerja setelah penataan berkas |
-| `OUT-03`, `REQ-24`/`REQ-25`, `SC-12`/`SC-13`; preservasi halaman M5 | M5 planned | `WP-19` (Project v8/Stack v7; D-15 confirmed) | Satu halaman respons dokumen 4xx/5xx memetakan kode asli ke judul/deskripsi Bahasa Indonesia dengan fallback, tombol `/beranda`, dan header dari satu sumber |
+| `OUT-03`, `REQ-19`, `SC-08`: langganan newsletter lokal | [M5 pengalaman Beranda](milestones/M5-newsletter-footer.md) achieved | `WP-14` approved | Email valid/duplikat, pesan pada halaman, persistensi reload, input tidak valid ditolak |
+| `OUT-03`, `REQ-20`, `SC-09`: footer dan dropdown kategori header | M5 achieved | `WP-15` approved | Keduanya memakai `categories` dari JSON; pilihan memfilter koleksi pada Public/Logged in, reset dan kegagalan JSON benar |
+| `OUT-03`, `REQ-21`, `SC-10`: detail kartu course | M5 achieved | `WP-16` approved | Popup dari data course JSON, tutup/Escape, fokus kembali, desktop/mobile |
+| `OUT-03`, `REQ-22`: keterbacaan rating dan harga kartu course | M5 achieved | `WP-17` approved | Rating, ulasan, dan harga tidak bertabrakan atau terpotong pada viewport 790 px, desktop, dan mobile |
+| Permintaan route Beranda; `OUT-03` dan preservasi `SC-01`–`SC-10` | M5 achieved | `WP-18` approved | `/` redirect ke `/beranda`; halaman, aset, dan alur akun tetap bekerja setelah penataan berkas |
+| `OUT-03`, `REQ-24`/`REQ-25`, `SC-12`/`SC-13`; preservasi halaman M5 | M5 achieved | `WP-19` approved | Satu halaman respons dokumen 4xx/5xx memetakan kode asli ke judul/deskripsi Bahasa Indonesia dengan fallback, tombol `/beranda`, dan header dari satu sumber |
 | `OUT-01`, `SC-02` | [M6 CSP lokal](milestones/M6-csp-hardening.md) planned | `WP-09` (ID lama dipertahankan) | Katalog tanpa URL gambar `blob:` dengan perilaku sama |
 | `OUT-01`/`OUT-02`, `SC-01`–`SC-07`, kebutuhan M5 | M6 planned | `WP-10` (ID lama dipertahankan) | Header CSP server pada route HTML termasuk respons 4xx/5xx WP-19; alur M1–M5 dan Google/GIS/popup lulus |
 
@@ -37,4 +39,4 @@ Adjacency keras untuk M6: M3 → `WP-09` (baseline katalog); `WP-09` → `WP-10`
 
 **Fixture dan handoff:** JSON kategori/course serta aset lokal tetap sumber Beranda. `WP-15` dan `WP-16` mengonsumsi sumber itu; `WP-09` mengganti jalur gambar sementara tanpa mengubah skema atau perilaku gagal. Newsletter menyimpan email di `localStorage` browser sebagai simulasi, tanpa layanan pengiriman. `WP-10` membuktikan UI baru, katalog, demo, dan Google tetap bekerja di bawah policy server. Data akun demo tidak bermigrasi ke backend.
 
-**Readiness:** M4 achieved. M5 dan M6 masih planned. `WP-18` approved pada baseline Project v7/Stack v6 dan D-14; `WP-19` siap dirinci dari Project v8/Stack v7 dan D-15. Paket M5 terdahulu memiliki kontrak tiket masing-masing. M6 `WP-10` menunggu gate M5 termasuk route final, `WP-09`, dan hasil M4 `WP-13`. `H-M4-13` tersedia untuk pengujian M6. Klaim CSP hanya untuk server lokal sampai host produksi dipilih dan headernya diverifikasi.
+**Readiness:** M4 dan M5 achieved. `WP-14`–`WP-19` approved dan [gate M5](../../checkpoints/M5-CLOSURE-001.md) telah lulus. M6 `WP-10` menunggu `WP-09` dan menggunakan route, header, serta bukti M5 dan hasil M4 `WP-13`. `H-M4-13` tersedia untuk pengujian M6. Klaim CSP hanya untuk server lokal sampai host produksi dipilih dan headernya diverifikasi.

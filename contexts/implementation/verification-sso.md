@@ -17,6 +17,8 @@
 
 ## Verifikasi M5 dan handoff M6
 
+**Hasil gate:** M5 `achieved` pada [M5 closure](../../checkpoints/M5-CLOSURE-001.md). Tabel di bawah tetap menjadi kontrak verifikasi yang digunakan; catatan readiness perencanaan di bawahnya merekam keadaan sebelum penutupan. M6 `WP-10` mengonsumsi handoff M5 dan masih memerlukan `WP-09`.
+
 | Paket / sumber | Bukti pada revisi kode paket | Bila gagal |
 | --- | --- | --- |
 | `WP-14` / `REQ-19`, `SC-08` | Browser Public/Logged in desktop/mobile: Subscribe dan Enter, email valid/duplikat/tidak valid, kedua teks alert, daftar unik di `localStorage` setelah reload, tanpa request pengiriman email. | Kembali ke `WP-14`; jangan mengganti simulasi dengan layanan yang tidak disetujui. |

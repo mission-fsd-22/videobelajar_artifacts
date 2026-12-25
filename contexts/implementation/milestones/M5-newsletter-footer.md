@@ -1,6 +1,6 @@
 # M5 — Newsletter dan pengalaman Beranda
 
-**Status:** `planned`. **Sumber:** [Project v6](../../project/project-v6.md) (`OUT-03`, `DEL-03`, `REQ-19`–`REQ-22`, `SC-08`–`SC-10`), [Stack v5](../../stack/stack-v5.md) (`CD-14`–`CD-17`), [catatan cakupan dan visual](M5-newsletter-footer-scope-note.md), serta [M4 closure](../../../checkpoints/M4-CLOSURE-001.md). Baseline source commit `a0dadcc2e82bec07f8587775ac674e75d02f576a`. [Peta aktif](../milestones-v2.md) menempatkan CSP di M6. `WP-14`–`WP-16` bermula sebagai paket perencanaan dan kini memiliki tiket tersendiri.
+**Status:** `achieved` pada code commit `d8cc75c474e3e04ecdd4e00222f58649e95f1c7f`; [M5 closure](../../../checkpoints/M5-CLOSURE-001.md). **Sumber:** [Project v6](../../project/project-v6.md) (`OUT-03`, `DEL-03`, `REQ-19`–`REQ-22`, `SC-08`–`SC-10`), [Stack v5](../../stack/stack-v5.md) (`CD-14`–`CD-17`), [catatan cakupan dan visual](M5-newsletter-footer-scope-note.md), serta [M4 closure](../../../checkpoints/M4-CLOSURE-001.md). Baseline source commit `a0dadcc2e82bec07f8587775ac674e75d02f576a`. [Peta aktif](../milestones-v2.md) menempatkan CSP di M6. `WP-14`–`WP-16` bermula sebagai paket perencanaan dan kini memiliki tiket tersendiri.
 
 **Refresh route:** `WP-18` berasal dari permintaan pengguna dan observasi source commit `4e8de03f24198a801092f2363e7d41c6eaecb0ee`. Deskripsi awal `WP-14`–`WP-16` di bawah adalah baseline perencanaan historis; tiket serta bukti paket yang telah terbit tetap otoritas eksekusinya. Route baru telah masuk Project v7/Stack v6 dan D-14 confirmed.
 
