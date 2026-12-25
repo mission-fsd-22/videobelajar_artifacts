@@ -15,13 +15,13 @@ Untuk urutan aktif, baca [peta milestone](milestones-v2.md), [M5 pengalaman Bera
 
 ## Current execution
 
-Kebutuhan [M5 Newsletter & Footer](milestones/M5-newsletter-footer-scope-note.md) telah dimasukkan ke peta aktif. `WP-18` sudah approved sebagai route `/beranda`. Permintaan pengguna terbaru ditambahkan sebagai `WP-19`: halaman HTML 404/500 berbahasa Indonesia dengan tombol Beranda dan satu sumber header untuk seluruh halaman. D-15 confirmed dan M4 closure serta `H-M5-18` menjadi baseline; Project v7/Stack v6 belum memasukkan kebutuhan baru ini.
+Kebutuhan [M5 Newsletter & Footer](milestones/M5-newsletter-footer-scope-note.md) telah dimasukkan ke peta aktif. `WP-18` sudah approved sebagai route `/beranda`. Permintaan pengguna terbaru ditambahkan sebagai `WP-19`: halaman HTML 404 dan kelas 5xx (termasuk 502) berbahasa Indonesia dengan kode status asli, tombol Beranda, dan satu sumber header untuk seluruh halaman. D-15 confirmed dan M4 closure serta `H-M5-18` menjadi baseline; Project v7/Stack v6 belum memasukkan kebutuhan baru ini.
 
 - M1 **achieved** pada code commit `8d253d6b90a7ff96a1ca0531fb10779734caa4de`; [closure](../../checkpoints/M1-CLOSURE-001.md), `WP-01`/`WP-02`/`WP-07`/`WP-08` approved.
 - M2 **achieved** pada code commit `9018b69790f0f7d1daace2dd6eabc190381e4394`; [closure](../../checkpoints/M2-CLOSURE-001.md), `WP-03`/`WP-04` approved. Demo `localStorage` tetap berlaku.
 - M3 **achieved** pada code commit `df2905abcef5330f420ec4f64e680a9cee997923`; [closure](../../checkpoints/M3-CLOSURE-001.md), `WP-05`/`WP-06` approved. Inilah baseline regresi saat ini.
 - M4 **achieved** pada code commit `a0dadcc2e82bec07f8587775ac674e75d02f576a`; [closure](../../checkpoints/M4-CLOSURE-001.md), `WP-11`–`WP-13` approved. Google SSO dan Logout kedua jalur terverifikasi.
-- M5 **planned** untuk newsletter lokal, kategori, popup, perbaikan kartu, route Beranda, serta `WP-19` respons 404/500 dan header bersama; `WP-18` sudah approved.
+- M5 **planned** untuk newsletter lokal, kategori, popup, perbaikan kartu, route Beranda, serta `WP-19` respons 404/5xx dan header bersama; `WP-18` sudah approved.
 - M6 **planned** untuk CSP lokal. `WP-09` dapat maju paralel dengan M5; `WP-10` menunggu `WP-09`, hasil `WP-13`, dan gate M5.
 
 ## Milestone registry
