@@ -81,6 +81,14 @@ End product tahap baru adalah website tiga halaman yang tetap menampilkan Berand
 - **Dampak:** M5 `WP-14`–`WP-16`; M6 `WP-10` menguji interaksi ini di bawah header CSP yang sebenarnya.
 - **Revisit:** pengiriman email nyata, sinkronisasi lintas perangkat, perubahan skema/kepemilikan katalog, atau perilaku pembelian/pemutaran.
 
+### D-14 Route kanonis dan batas berkas Beranda
+
+- **Status:** `proposed` untuk aturan alias dan kompatibilitas; `user-intent` mengonfirmasi `/` redirect ke `/beranda` serta mengizinkan penataan `index.html`, `main.js`, dan `styles.css`.
+- **Evidence/rationale:** pada code commit `4e8de03f24198a801092f2363e7d41c6eaecb0ee`, `server/app.mjs` mengizinkan `/`, `/index.html`, `/main.js`, dan `/styles.css`; HTML Beranda ada di root. Login/Register mengonsumsi `/styles.css`, dan beberapa navigasi akun mengarah ke `/`. `tests/serve.mjs` memiliki aturan direktori sendiri. Project v6 meminta Beranda sebagai halaman awal tetapi belum menetapkan URL kanonis.
+- **Arah:** server aplikasi mempertahankan satu origin dan menjadikan `/beranda` URL halaman Beranda; root memberi redirect HTTP. Penataan berkas mengikuti batas halaman tanpa memutus CSS bersama atau pemuatan aset. Bentuk nama berkas HTML dan status redirect adalah detail tiket setelah seluruh konsumen path lama diperiksa; alias `/beranda/` dan `/index.html` harus diputuskan secara eksplisit.
+- **Dampak:** M5 `WP-18`, tautan Login/Register, tujuan setelah auth/Logout, harness statis, regresi M4/M5; M6 `WP-10` harus menguji CSP pada route HTML dan path aset final.
+- **Revisit:** konsumen eksternal path berkas lama, perbedaan route server/harness, atau perubahan kebutuhan URL kanonis. Sinkronkan Project dan Stack Context sebelum ticket set `WP-18` dibekukan.
+
 ## Research and uncertainty
 
 - **R-03 — Apakah Google mengelola sesi aplikasi?** [Integrasi resmi Google](https://developers.google.com/identity/gsi/web/guides/integrate) menyatakan Google memberi ID token, sedangkan aplikasi mengelola sesi sendiri. `documented`, keyakinan tinggi. Dampak: WP-11 memiliki sesi backend; tombol di browser saja tidak memenuhi SSO.
