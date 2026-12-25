@@ -2,26 +2,26 @@
 
 | Metadata | Nilai |
 | --- | --- |
-| Context ID / revisi | `IC-v3` |
-| Format / status | `implementation-context-creation@v1` / `ready` untuk perencanaan WP-18; M1–M4 achieved, M5/M6 planned |
+| Context ID / revisi | `IC-v4` |
+| Format / status | `implementation-context-creation@v1` / `needs-review` untuk sinkronisasi sumber WP-19; M1–M4 achieved, M5/M6 planned |
 | Project state | `existing-code` pada source commit aktif; `greenfield` hanya baseline sejarah M1 |
-| Ticket-generation readiness | `WP-18` ready untuk ticket generation setelah D-14 confirmed; paket M5 terdahulu mempertahankan kontrak tiketnya; M6 `WP-10` menunggu gate M5 dan `WP-09` |
-| Code repository / source commit | `https://github.com/mission-fsd-22/videobelajar.git` / `4e8de03f24198a801092f2363e7d41c6eaecb0ee` |
+| Ticket-generation readiness | `WP-19` menunggu sinkronisasi Project/Stack Context untuk requirement/case baru sebelum tiket dibekukan; `WP-18` approved; M6 `WP-10` menunggu gate M5 dan `WP-09` |
+| Code repository / source commit | `https://github.com/mission-fsd-22/videobelajar.git` / `75e2b4bdd4b2d721a9eefd47016c2e50395e16f6` |
 | Sumber aktif | [Project v7](../project/project-v7.md), [supporting v7](../project/supporting-project-v7.md), [Stack v6](../stack/stack-v6.md), [supporting v6](../stack/supporting-stack-v6.md) |
 
 ## Read first
 
-Untuk urutan aktif, baca [peta milestone](milestones-v2.md), [M5 pengalaman Beranda](milestones/M5-newsletter-footer.md), dan [M6 CSP](milestones/M6-csp-hardening.md). Untuk route baru M5 baca [D-14](architecture-sso.md#d-14-route-kanonis-dan-batas-berkas-beranda) dan [verifikasi M5](verification-sso.md#verifikasi-m5-dan-handoff-m6); [D-13](architecture-sso.md#d-13-batas-data-dan-interaksi-m5-beranda) tetap mengatur data/interaksi Beranda. Untuk baseline SSO, baca [M4 Google SSO](milestones/M4-google-sso.md), [arsitektur SSO](architecture-sso.md), dan [verifikasi SSO](verification-sso.md). [Aturan visual Figma](visual-rules.md) tetap menjadi acuan UI. [Arsitektur awal](architecture.md), [peta awal](milestones.md), [verifikasi awal](verification.md), [rencana M4 CSP lama](milestones/M4-csp-hardening.md), dan [rencana M5 CSP lama](milestones/M5-csp-hardening.md) adalah riwayat.
+Untuk urutan aktif, baca [peta milestone](milestones-v2.md), [M5 pengalaman Beranda](milestones/M5-newsletter-footer.md), dan [M6 CSP](milestones/M6-csp-hardening.md). Untuk `WP-19`, baca [D-15](architecture-sso.md#d-15-header-bersama-dan-respons-kesalahan-halaman) dan [verifikasi M5](verification-sso.md#verifikasi-m5-dan-handoff-m6); [D-14](architecture-sso.md#d-14-route-kanonis-dan-batas-berkas-beranda) tetap mengatur route `/beranda`, dan [D-13](architecture-sso.md#d-13-batas-data-dan-interaksi-m5-beranda) mengatur data/interaksi Beranda. Untuk baseline SSO, baca [M4 Google SSO](milestones/M4-google-sso.md), [arsitektur SSO](architecture-sso.md), dan [verifikasi SSO](verification-sso.md). [Aturan visual Figma](visual-rules.md) tetap menjadi acuan UI. [Arsitektur awal](architecture.md), [peta awal](milestones.md), [verifikasi awal](verification.md), [rencana M4 CSP lama](milestones/M4-csp-hardening.md), dan [rencana M5 CSP lama](milestones/M5-csp-hardening.md) adalah riwayat.
 
 ## Current execution
 
-Kebutuhan [M5 Newsletter & Footer](milestones/M5-newsletter-footer-scope-note.md) telah dimasukkan ke peta aktif. Permintaan route baru ditambahkan sebagai `WP-18` pada source commit di atas. Project v7, Stack v6, dan D-14 confirmed kini memuat route `/beranda` beserta aturan alias; `WP-18` dapat menjadi sumber tiket. M4 closure tetap baseline.
+Kebutuhan [M5 Newsletter & Footer](milestones/M5-newsletter-footer-scope-note.md) telah dimasukkan ke peta aktif. `WP-18` sudah approved sebagai route `/beranda`. Permintaan pengguna terbaru ditambahkan sebagai `WP-19`: halaman HTML 404/500 berbahasa Indonesia dengan tombol Beranda dan satu sumber header untuk seluruh halaman. D-15 confirmed dan M4 closure serta `H-M5-18` menjadi baseline; Project v7/Stack v6 belum memasukkan kebutuhan baru ini.
 
 - M1 **achieved** pada code commit `8d253d6b90a7ff96a1ca0531fb10779734caa4de`; [closure](../../checkpoints/M1-CLOSURE-001.md), `WP-01`/`WP-02`/`WP-07`/`WP-08` approved.
 - M2 **achieved** pada code commit `9018b69790f0f7d1daace2dd6eabc190381e4394`; [closure](../../checkpoints/M2-CLOSURE-001.md), `WP-03`/`WP-04` approved. Demo `localStorage` tetap berlaku.
 - M3 **achieved** pada code commit `df2905abcef5330f420ec4f64e680a9cee997923`; [closure](../../checkpoints/M3-CLOSURE-001.md), `WP-05`/`WP-06` approved. Inilah baseline regresi saat ini.
 - M4 **achieved** pada code commit `a0dadcc2e82bec07f8587775ac674e75d02f576a`; [closure](../../checkpoints/M4-CLOSURE-001.md), `WP-11`–`WP-13` approved. Google SSO dan Logout kedua jalur terverifikasi.
-- M5 **planned** untuk newsletter lokal, kategori, popup, perbaikan kartu, dan route Beranda; `WP-18` adalah paket route usulan setelah `WP-14`–`WP-17`.
+- M5 **planned** untuk newsletter lokal, kategori, popup, perbaikan kartu, route Beranda, serta `WP-19` respons 404/500 dan header bersama; `WP-18` sudah approved.
 - M6 **planned** untuk CSP lokal. `WP-09` dapat maju paralel dengan M5; `WP-10` menunggu `WP-09`, hasil `WP-13`, dan gate M5.
 
 ## Milestone registry
@@ -32,7 +32,7 @@ Kebutuhan [M5 Newsletter & Footer](milestones/M5-newsletter-footer-scope-note.md
 | M2 | achieved | [M2](milestones/M2-account-flow.md) / [closure](../../checkpoints/M2-CLOSURE-001.md) | M1; baseline demo |
 | M3 | achieved | [M3](milestones/M3-review-evidence.md) / [closure](../../checkpoints/M3-CLOSURE-001.md) | M1/M2; baseline bukti |
 | M4 | achieved | [M4](milestones/M4-google-sso.md) / [closure](../../checkpoints/M4-CLOSURE-001.md) | M3; `WP-11`–`WP-13` approved |
-| M5 | planned | [M5 pengalaman Beranda](milestones/M5-newsletter-footer.md) | M4; `WP-14`–`WP-17` baseline paket; `WP-18` usulan sesudahnya |
+| M5 | planned | [M5 pengalaman Beranda](milestones/M5-newsletter-footer.md) | M4; `WP-14`–`WP-18` approved; `WP-19` setelah `H-M5-18`, sebelum gate M5 |
 | M6 | planned | [M6 CSP](milestones/M6-csp-hardening.md) | M3 → `WP-09`; `WP-09`, `WP-13`, dan gate M5 → `WP-10` |
 
 ## Decision registry
@@ -47,6 +47,7 @@ Kebutuhan [M5 Newsletter & Footer](milestones/M5-newsletter-footer-scope-note.md
 | D-12 | confirmed; applied to M4 ticket set | [Formatting dan linting M4](architecture-sso.md#d-12-formatting-dan-linting-untuk-pekerjaan-m4-berikutnya), [verifikasi](verification-sso.md) | M4 `WP-12` pemilik setup; `WP-13` konsumen; tidak berlaku surut pada `WP-11` |
 | D-13 | confirmed | [Batas M5 Beranda](architecture-sso.md#d-13-batas-data-dan-interaksi-m5-beranda) | M5 `WP-14`–`WP-16`; M6 `WP-10` |
 | D-14 | confirmed | [Route Beranda](architecture-sso.md#d-14-route-kanonis-dan-batas-berkas-beranda) | M5 `WP-18`; M6 `WP-10`; alias/status redirect ditetapkan |
+| D-15 | confirmed | [Header dan halaman error](architecture-sso.md#d-15-header-bersama-dan-respons-kesalahan-halaman) | M5 `WP-19`; M6 `WP-10`; Project/Stack perlu sinkronisasi sebelum tiket |
 
 ## Change routing
 

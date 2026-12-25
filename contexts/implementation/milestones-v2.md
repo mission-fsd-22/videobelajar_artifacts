@@ -11,18 +11,21 @@
 | `OUT-03`, `REQ-21`, `SC-10`: detail kartu course | M5 planned | `WP-16` (usulan) | Popup dari data course JSON, tutup/Escape, fokus kembali, desktop/mobile |
 | `OUT-03`, `REQ-22`: keterbacaan rating dan harga kartu course | M5 planned | `WP-17` (tambahan dari komentar browser) | Rating, ulasan, dan harga tidak bertabrakan atau terpotong pada viewport 790 px, desktop, dan mobile |
 | Permintaan route Beranda; `OUT-03` dan preservasi `SC-01`–`SC-10` | M5 planned | `WP-18` (Project v7/Stack v6 dan D-14 confirmed) | `/` redirect ke `/beranda`; halaman, aset, dan alur akun tetap bekerja setelah penataan berkas |
+| Permintaan pengguna tentang 404/500 dan header bersama; preservasi halaman M5 | M5 planned | `WP-19` (D-15 confirmed; sinkronisasi Project/Stack menunggu ticket planning) | Navigasi gagal menampilkan HTML 404/500 berbahasa Indonesia dengan tombol `/beranda`; header berasal dari satu sumber dan perilaku halaman lama tetap bekerja |
 | `OUT-01`, `SC-02` | [M6 CSP lokal](milestones/M6-csp-hardening.md) planned | `WP-09` (ID lama dipertahankan) | Katalog tanpa URL gambar `blob:` dengan perilaku sama |
-| `OUT-01`/`OUT-02`, `SC-01`–`SC-07`, kebutuhan M5 | M6 planned | `WP-10` (ID lama dipertahankan) | Header CSP server pada tiga HTML route; alur M1–M5 dan Google/GIS/popup lulus |
+| `OUT-01`/`OUT-02`, `SC-01`–`SC-07`, kebutuhan M5 | M6 planned | `WP-10` (ID lama dipertahankan) | Header CSP server pada route HTML termasuk respons 404/500 WP-19; alur M1–M5 dan Google/GIS/popup lulus |
 
 ## Urutan dan dependensi
 
 ```text
 M1–M3 achieved ──> M4 achieved ──> WP-14 ─────────┐
-                              ├──> WP-15 ──────────┼──> WP-18 ──> M5 gate ──┐
-                              └──> WP-16 → WP-17 ──┘                         │
-M3/M4 baseline ─────────────────────────────> WP-09 ──────────────────────────┼──> WP-10 ──> M6 gate
-M4 WP-13 ──────────────────────────────────────────────────────────────────────┘
+                              ├──> WP-15 ──────────┼──> WP-18 ──> WP-19 ──> M5 gate ──┐
+                              └──> WP-16 → WP-17 ──┘                                    │
+M3/M4 baseline ─────────────────────────────> WP-09 ─────────────────────────────────────┼──> WP-10 ──> M6 gate
+M4 WP-13 ─────────────────────────────────────────────────────────────────────────────────┘
 ```
+
+`WP-19` mengikuti `WP-18` dan mendahului M5 gate. `H-M5-18` menyediakan route `/beranda` dan path aset akhir; `WP-19` menambahkan halaman respons 404/500 serta satu sumber header untuk seluruh halaman. `WP-19` memberi `H-M5-19` kepada M6 `WP-10` untuk pemeriksaan CSP. Lihat [rincian paket](milestones/M5-newsletter-footer.md#wp-19--halaman-respons-404500-dan-header-bersama) dan D-15.
 
 Tambahan setelah persetujuan `WP-16`: [perbaikan tata letak kartu `WP-17`](milestones/M5-newsletter-footer.md#wp-17--perbaikan-rating-dan-harga-kartu-course) mengikuti hasil kartu `WP-16` dan harus selesai sebelum M5 gate.
 

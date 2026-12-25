@@ -89,6 +89,14 @@ End product tahap baru adalah website tiga halaman yang tetap menampilkan Berand
 - **Dampak:** M5 `WP-18`, tautan Login/Register, tujuan setelah auth/Logout, harness statis, regresi M4/M5; M6 `WP-10` harus menguji CSP pada route HTML dan path aset final.
 - **Revisit:** bila konsumen eksternal path berkas lama ditemukan, kebutuhan redirect permanen muncul, atau server/harness tidak dapat menyamakan route, buka ulang D-14 sebelum GO. Project v7 dan Stack v6 sudah sinkron.
 
+### D-15 Header bersama dan respons kesalahan halaman
+
+- **Status:** `confirmed` untuk hasil yang diminta pengguna pada `WP-19`; Project v7/Stack v6 mendahului permintaan ini dan perlu disinkronkan sebelum tiket dibekukan bila requirement/case bernomor diwajibkan.
+- **Evidence/rationale:** pada source commit `75e2b4bdd4b2d721a9eefd47016c2e50395e16f6`, `beranda/index.html`, `login/index.html`, dan `register/index.html` masing-masing menulis markup header, sedangkan `server/app.mjs` mengirim JSON untuk route halaman yang tidak dikenal dan pada catch 500. Pengguna menerima preview 404/500 dengan header, kode, judul, deskripsi, dan tombol Beranda, serta meminta header menjadi komponen yang dapat digunakan ulang.
+- **Keputusan:** satu sumber header melayani halaman yang ada dan halaman error dengan variasi yang mempertahankan perilaku setiap halaman. Navigasi dokumen yang gagal memakai HTML berstatus 404/500 dan tombol `/beranda`; API tetap memakai JSON, aset hilang tetap dapat dibedakan dari navigasi halaman, dan `HEAD` tidak mengirim body. Tidak ada framework baru yang dipilih; bentuk komponen tepatnya ditentukan pada implementasi `WP-19`.
+- **Dampak:** M5 `WP-19` setelah `H-M5-18`; regresi Beranda Public/Logged in, Login/Register, kategori, avatar, Logout, dan mobile; M6 `WP-10` menguji halaman/error HTML dan resource header akhir di bawah CSP.
+- **Revisit:** perubahan kontrak API, variasi header yang tidak dapat memenuhi perilaku lama, atau kebutuhan halaman error setelah respons HTTP terlanjur dimulai.
+
 ## Research and uncertainty
 
 - **R-03 — Apakah Google mengelola sesi aplikasi?** [Integrasi resmi Google](https://developers.google.com/identity/gsi/web/guides/integrate) menyatakan Google memberi ID token, sedangkan aplikasi mengelola sesi sendiri. `documented`, keyakinan tinggi. Dampak: WP-11 memiliki sesi backend; tombol di browser saja tidak memenuhi SSO.
