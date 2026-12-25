@@ -1,0 +1,13 @@
+
+> test:m4-wp11
+> node --test tests/m4-wp11.test.mjs
+
+✔ M4-WP11 same-origin trust and session contract (650.4771ms)
+ℹ tests 1
+ℹ suites 0
+ℹ pass 1
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 901.425
