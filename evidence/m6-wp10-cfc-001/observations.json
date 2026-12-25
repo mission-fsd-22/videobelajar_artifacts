@@ -1,0 +1,391 @@
+[
+  {
+    "scenarioId": "real-google-login",
+    "codeCommit": "60b42ae0b12a82ba8c3efa1a7aefb9796445c813",
+    "origin": "http://127.0.0.1:3000",
+    "route": "/login/",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "browserVersion": "Chrome 159.0.8154.113",
+    "headerSource": "server",
+    "policy": "default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; style-src-elem 'self' https://accounts.google.com/gsi/style 'sha256-XK7RzFyLTTNIa7i/q0MboN4v9nTZbxnn4RyrujogKrg=' 'sha256-88QphsXJQwxKP9xXR175ZSMzpaq6Swzj9u3QQ+G2Wig='; style-src-attr 'unsafe-hashes' 'sha256-T6AAKdWxO6p6GZVyzGAJDSLhOoPuuoZ6LlqMX153CvM=' 'sha256-2EA12+9d+s6rrc0rkdIjfmjbh6p2o0ZSXs4wbZuk/tA=' 'sha256-mh6g+YvXitWjQBOga+nNJ4fqJC2sJI2lufnzl3By/GY=' 'sha256-lNwrcmxZK+GWWpofi2iadUrafXq9iXdg2vKPMh1zFjM=' 'sha256-/NAzIV0UZjora6la1jgdDN9mQ1erpm0+Y2osWuSlG0Q=' 'sha256-qhuPdMIyitsie5l+rVqi1rLMM5kKX8GH2i6ece7IvkY=' 'sha256-Q/M9yVKJL2fvhvMAcN6A5UDjCQjqxQM5ZL9bwwofeQU=' 'sha256-otFtGIvUB/fTFyTec6ln9lAqHBPo2k+ye1cTWF8TQaA='; img-src 'self' data:; connect-src 'self' https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/; form-action 'self'",
+    "status": 200,
+    "googleControlHeight": 44,
+    "violations": [],
+    "failedRequests": [
+      {
+        "resource": "https://signaler-pa.googleapis.com/punctual/multi-watch/channel",
+        "reason": "net::ERR_ABORTED"
+      },
+      {
+        "resource": "http://127.0.0.1:3000/api/auth/google",
+        "reason": "net::ERR_ABORTED"
+      },
+      {
+        "resource": "http://127.0.0.1:3000/assets/instructor-avatar-02.png",
+        "reason": "net::ERR_ABORTED"
+      }
+    ],
+    "consoleFindings": [
+      {
+        "source": "http://127.0.0.1:3000/login/",
+        "kind": "provider-403"
+      },
+      {
+        "source": "http://127.0.0.1:3000/login/",
+        "kind": "gis-logger"
+      },
+      {
+        "source": "https://accounts.google.com/v3/signin/identifier",
+        "kind": "other-error"
+      },
+      {
+        "source": "https://accounts.google.com/v3/signin/identifier",
+        "kind": "other-error"
+      },
+      {
+        "source": "https://accounts.google.com/v3/signin/challenge/pwd",
+        "kind": "other-error"
+      },
+      {
+        "source": "https://accounts.google.co.id/accounts/SetSID",
+        "kind": "other-error"
+      },
+      {
+        "source": "https://accounts.google.co.id/accounts/SetSID",
+        "kind": "other-error"
+      },
+      {
+        "source": "https://accounts.google.co.id/accounts/SetSID",
+        "kind": "other-error"
+      },
+      {
+        "source": "https://accounts.google.com/gsi/transform",
+        "kind": "coop"
+      },
+      {
+        "source": "http://127.0.0.1:3000/login/",
+        "kind": "coop"
+      }
+    ],
+    "providerHttpErrors": [
+      {
+        "resource": "https://accounts.google.com/gsi/button",
+        "status": 403
+      }
+    ],
+    "popupObserved": true,
+    "coopHeader": "absent",
+    "coopWarningObserved": true,
+    "apiEvents": [
+      {
+        "method": "GET",
+        "path": "/api/session",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/auth/config",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/session",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/api/auth/google",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/session",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/session",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/session",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/api/logout",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/session",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/session",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/session",
+        "status": 200
+      }
+    ],
+    "publicBefore": true,
+    "sessionAfterGoogle": true,
+    "avatarAfterReload": true,
+    "sessionAfterLogout": false,
+    "publicAfterLogout": true,
+    "policyMatchesServer": true,
+    "googlePostSucceeded": true,
+    "logoutSucceeded": true,
+    "result": true
+  },
+  {
+    "scenarioId": "real-google-register",
+    "codeCommit": "60b42ae0b12a82ba8c3efa1a7aefb9796445c813",
+    "origin": "http://127.0.0.1:3000",
+    "route": "/register/",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "browserVersion": "Chrome 159.0.8154.113",
+    "headerSource": "server",
+    "policy": "default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; style-src-elem 'self' https://accounts.google.com/gsi/style 'sha256-XK7RzFyLTTNIa7i/q0MboN4v9nTZbxnn4RyrujogKrg=' 'sha256-88QphsXJQwxKP9xXR175ZSMzpaq6Swzj9u3QQ+G2Wig='; style-src-attr 'unsafe-hashes' 'sha256-T6AAKdWxO6p6GZVyzGAJDSLhOoPuuoZ6LlqMX153CvM=' 'sha256-2EA12+9d+s6rrc0rkdIjfmjbh6p2o0ZSXs4wbZuk/tA=' 'sha256-mh6g+YvXitWjQBOga+nNJ4fqJC2sJI2lufnzl3By/GY=' 'sha256-lNwrcmxZK+GWWpofi2iadUrafXq9iXdg2vKPMh1zFjM=' 'sha256-/NAzIV0UZjora6la1jgdDN9mQ1erpm0+Y2osWuSlG0Q=' 'sha256-qhuPdMIyitsie5l+rVqi1rLMM5kKX8GH2i6ece7IvkY=' 'sha256-Q/M9yVKJL2fvhvMAcN6A5UDjCQjqxQM5ZL9bwwofeQU=' 'sha256-otFtGIvUB/fTFyTec6ln9lAqHBPo2k+ye1cTWF8TQaA='; img-src 'self' data:; connect-src 'self' https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/; form-action 'self'",
+    "status": 200,
+    "googleControlHeight": 44,
+    "violations": [],
+    "failedRequests": [
+      {
+        "resource": "https://signaler-pa.googleapis.com/punctual/multi-watch/channel",
+        "reason": "net::ERR_ABORTED"
+      },
+      {
+        "resource": "https://signaler-pa.googleapis.com/punctual/multi-watch/channel",
+        "reason": "net::ERR_ABORTED"
+      },
+      {
+        "resource": "http://127.0.0.1:3000/api/auth/google",
+        "reason": "net::ERR_ABORTED"
+      },
+      {
+        "resource": "http://127.0.0.1:3000/assets/instructor-avatar-02.png",
+        "reason": "net::ERR_ABORTED"
+      },
+      {
+        "resource": "http://127.0.0.1:3000/assets/course-cover-02.jpg",
+        "reason": "net::ERR_ABORTED"
+      },
+      {
+        "resource": "http://127.0.0.1:3000/assets/course-cover-02.jpg",
+        "reason": "net::ERR_ABORTED"
+      }
+    ],
+    "consoleFindings": [
+      {
+        "source": "http://127.0.0.1:3000/register/",
+        "kind": "provider-403"
+      },
+      {
+        "source": "http://127.0.0.1:3000/register/",
+        "kind": "gis-logger"
+      },
+      {
+        "source": "https://accounts.google.com/v3/signin/identifier",
+        "kind": "other-error"
+      },
+      {
+        "source": "https://accounts.google.com/v3/signin/identifier",
+        "kind": "other-error"
+      },
+      {
+        "source": "https://accounts.google.com/v3/signin/challenge/pwd",
+        "kind": "other-error"
+      },
+      {
+        "source": "https://accounts.google.co.id/accounts/SetSID",
+        "kind": "other-error"
+      },
+      {
+        "source": "https://accounts.google.co.id/accounts/SetSID",
+        "kind": "other-error"
+      },
+      {
+        "source": "https://accounts.google.co.id/accounts/SetSID",
+        "kind": "other-error"
+      },
+      {
+        "source": "https://accounts.google.com/gsi/transform",
+        "kind": "coop"
+      },
+      {
+        "source": "http://127.0.0.1:3000/register/",
+        "kind": "coop"
+      }
+    ],
+    "providerHttpErrors": [
+      {
+        "resource": "https://accounts.google.com/gsi/button",
+        "status": 403
+      }
+    ],
+    "popupObserved": true,
+    "coopHeader": "absent",
+    "coopWarningObserved": true,
+    "apiEvents": [
+      {
+        "method": "GET",
+        "path": "/api/session",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/auth/config",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/session",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/api/auth/google",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/session",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/session",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/session",
+        "status": 200
+      },
+      {
+        "method": "POST",
+        "path": "/api/logout",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/session",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/session",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/session",
+        "status": 200
+      }
+    ],
+    "publicBefore": true,
+    "sessionAfterGoogle": true,
+    "avatarAfterReload": true,
+    "sessionAfterLogout": false,
+    "publicAfterLogout": true,
+    "policyMatchesServer": true,
+    "googlePostSucceeded": true,
+    "logoutSucceeded": true,
+    "result": true
+  },
+  {
+    "scenarioId": "real-google-failure",
+    "codeCommit": "60b42ae0b12a82ba8c3efa1a7aefb9796445c813",
+    "origin": "http://127.0.0.1:3000",
+    "route": "/login/",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "browserVersion": "Chrome 159.0.8154.113",
+    "headerSource": "server",
+    "policy": "default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; style-src-elem 'self' https://accounts.google.com/gsi/style 'sha256-XK7RzFyLTTNIa7i/q0MboN4v9nTZbxnn4RyrujogKrg=' 'sha256-88QphsXJQwxKP9xXR175ZSMzpaq6Swzj9u3QQ+G2Wig='; style-src-attr 'unsafe-hashes' 'sha256-T6AAKdWxO6p6GZVyzGAJDSLhOoPuuoZ6LlqMX153CvM=' 'sha256-2EA12+9d+s6rrc0rkdIjfmjbh6p2o0ZSXs4wbZuk/tA=' 'sha256-mh6g+YvXitWjQBOga+nNJ4fqJC2sJI2lufnzl3By/GY=' 'sha256-lNwrcmxZK+GWWpofi2iadUrafXq9iXdg2vKPMh1zFjM=' 'sha256-/NAzIV0UZjora6la1jgdDN9mQ1erpm0+Y2osWuSlG0Q=' 'sha256-qhuPdMIyitsie5l+rVqi1rLMM5kKX8GH2i6ece7IvkY=' 'sha256-Q/M9yVKJL2fvhvMAcN6A5UDjCQjqxQM5ZL9bwwofeQU=' 'sha256-otFtGIvUB/fTFyTec6ln9lAqHBPo2k+ye1cTWF8TQaA='; img-src 'self' data:; connect-src 'self' https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/; form-action 'self'",
+    "status": 200,
+    "googleControlHeight": 44,
+    "violations": [],
+    "failedRequests": [
+      {
+        "resource": "http://127.0.0.1:3000/assets/course-cover-03.jpg",
+        "reason": "net::ERR_ABORTED"
+      },
+      {
+        "resource": "http://127.0.0.1:3000/assets/course-cover-03.jpg",
+        "reason": "net::ERR_ABORTED"
+      }
+    ],
+    "consoleFindings": [
+      {
+        "source": "http://127.0.0.1:3000/login/",
+        "kind": "provider-403"
+      },
+      {
+        "source": "http://127.0.0.1:3000/login/",
+        "kind": "gis-logger"
+      },
+      {
+        "source": "https://accounts.google.com/v3/signin/identifier",
+        "kind": "other-error"
+      },
+      {
+        "source": "https://accounts.google.com/v3/signin/identifier",
+        "kind": "other-error"
+      }
+    ],
+    "providerHttpErrors": [
+      {
+        "resource": "https://accounts.google.com/gsi/button",
+        "status": 403
+      }
+    ],
+    "popupObserved": true,
+    "coopHeader": "absent",
+    "coopWarningObserved": false,
+    "apiEvents": [
+      {
+        "method": "GET",
+        "path": "/api/session",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/auth/config",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/session",
+        "status": 200
+      },
+      {
+        "method": "GET",
+        "path": "/api/session",
+        "status": 200
+      }
+    ],
+    "publicBefore": true,
+    "providerFailureObserved": true,
+    "sessionAfterFailure": false,
+    "publicAfterReload": true,
+    "policyMatchesServer": true,
+    "googlePostSucceeded": false,
+    "logoutSucceeded": false,
+    "result": true
+  }
+]
