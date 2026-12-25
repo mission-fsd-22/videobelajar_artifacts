@@ -7,17 +7,21 @@
 
 | Batch | Ticket | State | Direct dependency | Parallel-safe |
 | --- | --- | --- | --- | --- |
-| M5-A | [M5-WP14](../../M5-WP/M5-WP14.md) | `approved` | M4 closure; `H-M4-12-STATIC` | WP-15 and WP-16 |
+| M5-A | [M5-WP14 v2](../../M5-WP/M5-WP14-v2.md) | `ready` (AM-M5-01; v1 approved historically) | M4 closure; `H-M4-12-STATIC` | WP-15 and WP-16 |
 | M5-A | [M5-WP15](../../M5-WP/M5-WP15.md) | `approved` | M4 closure; accepted D-05 catalog/filter; `H-M4-12-STATIC` | WP-14 and WP-16 |
 | M5-A | [M5-WP16](../../M5-WP/M5-WP16.md) | `awaiting_review` | M4 closure; accepted D-05 course/assets; `H-M4-12-STATIC` | WP-14 and WP-15 |
 
 All three are eligible for GO after verifying the bound source commit and clean ownership of their edit surfaces. They have distinct user outcomes, authority and review paths: local subscription; catalog navigation; course detail. Combining them would conceal independent failures. Each adds its own browser matrix and static-check cost. They may share `main.js`, `index.html`, and `styles.css` in parallel planning, but concurrent implementation must integrate against the latest accepted source and rerun direct regressions before CK. No ticket depends on another M5 ticket's PASS.
 
+## AM-M5-01 — Newsletter feedback without browser alerts
+
+The user requested that the two `window.alert` calls be removed and committed first, then that WP-14 define the on-page message as the intended feedback. Source commit `1cc497a73da34fa8b29a85f893d2a3d01535e014` contains only those two removals; `6f408c99a3d6a4110f9fa575f8fc3d1234bd9c99` aligns the WP-14 browser test to require the exact visible success/duplicate messages and zero dialogs. [Preliminary browser verification](../../../evidence/m5-wp14/am-m5-01/manifest.md) passes at that commit. [M5-WP14 v2](../../M5-WP/M5-WP14-v2.md) is the effective ticket. This newer user decision supersedes only the alert presentation clauses in Project v6 `REQ-19`/`SC-08`, Stack v5 `CD-14`, the M5 implementation/verification text and historical scope note. Validation, exact message strings, unique `localStorage` list, reload behavior, no email send, account isolation, and other M5 tickets retain their requirements. The [v1 ticket](../../M5-WP/M5-WP14.md), its GO/CFC evidence, and CK PASS remain historical; v2 needs its own review before approval or M5 gate use.
+
 ## Activation, use paths, and handoff graph
 
 | ID | Production path and observable endpoint | Activation | Successor |
 | --- | --- | --- | --- |
-| `UP-M5-14` | `/` newsletter form submit (Subscribe/Enter) → validation and unique browser storage → alert plus stored list after reload | `active-in-this-ticket` | `H-M5-14` → M5 gate → M6 `WP-10` CSP browser check |
+| `UP-M5-14` | `/` newsletter form submit (Subscribe/Enter) → validation and unique browser storage → visible on-page message, no browser alert, plus stored list after reload | `active-in-this-ticket` | `H-M5-14` → M5 gate → M6 `WP-10` CSP browser check |
 | `UP-M5-15` | `/` validated JSON categories → tab/header/footer choice → one collection filter and selected state | `active-in-this-ticket` | `H-M5-15` → M5 gate → M6 `WP-10` |
 | `UP-M5-16` | `/` validated JSON course → rendered card activation → detail popup → close/Escape and focus return | `active-in-this-ticket` | `H-M5-16` → M5 gate → M6 `WP-10` |
 
