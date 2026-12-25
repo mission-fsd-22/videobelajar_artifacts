@@ -8,7 +8,7 @@
 | Batch | Ticket | State | Direct dependency | Parallel-safe |
 | --- | --- | --- | --- | --- |
 | M5-A | [M5-WP14 v2](../../M5-WP/M5-WP14-v2.md) | `approved` (CK-003 PASS; AM-M5-01; v1 approved historically) | M4 closure; `H-M4-12-STATIC` | WP-15 and WP-16 |
-| M5-A | [M5-WP15](../../M5-WP/M5-WP15.md) | `approved` | M4 closure; accepted D-05 catalog/filter; `H-M4-12-STATIC` | WP-14 and WP-16 |
+| M5-A | [M5-WP15](../../M5-WP/M5-WP15.md) | `awaiting_review` | M4 closure; accepted D-05 catalog/filter; `H-M4-12-STATIC` | WP-14 and WP-16 |
 | M5-A | [M5-WP16](../../M5-WP/M5-WP16.md) | `awaiting_review` | M4 closure; accepted D-05 course/assets; `H-M4-12-STATIC` | WP-14 and WP-15 |
 
 All three are eligible for GO after verifying the bound source commit and clean ownership of their edit surfaces. They have distinct user outcomes, authority and review paths: local subscription; catalog navigation; course detail. Combining them would conceal independent failures. Each adds its own browser matrix and static-check cost. They may share `main.js`, `index.html`, and `styles.css` in parallel planning, but concurrent implementation must integrate against the latest accepted source and rerun direct regressions before CK. No ticket depends on another M5 ticket's PASS.

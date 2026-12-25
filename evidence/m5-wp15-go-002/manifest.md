@@ -1,0 +1,6 @@
+# M5-WP15 GO-002 evidence
+
+Code repository https://github.com/mission-fsd-22/videobelajar.git at 93d5bda82f71ff94ff8f9ab6f30816352f6cf273.
+Actual route / on local server/app.mjs. Chrome 159.0.8154.113. Public and demo account states at 1440x900 and 390x844.
+The current Playwright run passed with one test. See browser-test.txt and observations.json. The browser test asserts header DOM and visual order, hover and pointer travel, click, keyboard, Escape, outside dismissal, selected filters, account navigation, JSON and asset failures, valid empty catalog, and recovery. Captures include four *-initial.png, four *-header-hover-open.png, four *-dropdown-open.png, selected header and footer states, failure, empty, and recovery states.
+Formatting ran with Prettier 3.10.3 using npm run format:check, exit 0. Lint ran with ESLint 10.17.0 using npm run lint, exit 0. The changed files are index.html, main.js, styles.css, and tests/m5-wp15.spec.cjs. The committed configuration is package.json blob 831ca0d1f9921baeed6ae49f6aa6380105399945, .prettierrc.json blob 554f2a3baa531082ce39a2c0710c6643d68749ef, .prettierignore blob c2b4ee31dfa849d7212078009c2ce0dfaee8b471, and eslint.config.mjs blob f023b964b9d0cbb2334d43785607095b2207dbfc. No new exception was introduced.

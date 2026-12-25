@@ -1,0 +1,5 @@
+command: npx playwright test --config=playwright.m5-wp15.config.cjs
+environment: M5_WP15_OUTPUT=test-results/m5-wp15-go-002
+code commit: 93d5bda82f71ff94ff8f9ab6f30816352f6cf273
+result: 1 passed (59.6s), exit 0
+test: WP-15 live category, interaction, failure, and account contract (58.5s)
