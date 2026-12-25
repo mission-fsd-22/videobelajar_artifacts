@@ -1,5 +1,7 @@
 # Riwayat Stack Context
 
+- [Stack Context v6](stack-v6.md) dan [Supporting Stack Context v6](supporting-stack-v6.md): baseline M5 sebelum halaman respons dan header bersama.
+
 - [Stack Context v5](stack-v5.md) dan [Supporting Stack Context v5](supporting-stack-v5.md): baseline M5 sebelum URL kanonis Beranda.
 
 - [Stack Context v4](stack-v4.md) dan [Supporting Stack Context v4](supporting-stack-v4.md): baseline SSO dan pilihan Prettier/ESLint sebelum kasus M5.

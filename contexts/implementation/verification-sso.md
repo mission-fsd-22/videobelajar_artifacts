@@ -31,16 +31,16 @@
 
 | Area | Status | Dasar |
 | --- | --- | --- |
-| Target dan scope | complete untuk planning M5 | Project v7 `OUT-03`/`REQ-19`–`REQ-23`; Stack v6 `CD-14`–`CD-18`. |
+| Target dan scope | complete untuk planning M5 | Project v8 `OUT-03`/`REQ-19`–`REQ-25`; Stack v7 `CD-14`–`CD-20`. |
 | Project state dan batas | complete | Existing-code pada `a0dadcc2`; M4 closure mengikat demo, Google, Logout, katalog, dan visual sebagai baseline. |
 | Keputusan dan tooling | complete untuk M5 | D-01–D-10 confirmed; Prettier/ESLint dan perintahnya telah ada pada commit M4. D-11 adalah usulan M6, bukan gate M5. |
 | Paket/dependensi | complete untuk sumber tiket M5 | `WP-14`–`WP-16` memiliki scope dan bukti sendiri serta paralel setelah M4. |
 | Tambahan route M5 | complete untuk ticket planning | `WP-18` memakai Project v7, Stack v6, dan D-14 confirmed pada code commit `4e8de03f`. |
-| Tambahan respons M5 | needs-review untuk ticket planning | `WP-19` dan D-15 mencatat instruksi pengguna; Project/Stack Context belum disinkronkan dengan kebutuhan baru. `H-M5-18` sudah approved. |
+| Tambahan respons M5 | complete untuk ticket planning | `WP-19` dan D-15 memakai Project v8 `REQ-24`/`REQ-25`/`SC-12`/`SC-13` serta Stack v7 `CD-19`/`CD-20`. `H-M5-18` sudah approved. |
 | Integrasi eksternal | complete untuk baseline M4 | Uji Google nyata pada origin terdaftar lulus di M4 closure; perubahan origin/integrasi memerlukan pengujian ulang. |
 | M6 | planned | `WP-09` dapat paralel dengan M5; `WP-10` menunggu `WP-09` dan gate M5. |
 
-**Implementation Context:** `needs-review` untuk sinkronisasi sumber `WP-19` dengan Project/Stack Context. **Ticket-generation readiness `WP-19`:** menunggu sinkronisasi itu sebelum tiket dibekukan; `WP-18` tetap approved dan kontrak M5 terdahulu tidak dibuka ulang. **M6:** `WP-10` tetap menunggu gate M5 termasuk `H-M5-19`, route/path akhir, dan bukti `WP-09`; policy CSP final tetap berbasis resource yang diamati.
+**Implementation Context:** `ready` untuk perencanaan `WP-19` setelah sinkronisasi Project v8/Stack v7. **Ticket-generation readiness `WP-19`:** sumber bernomor tersedia untuk perincian tiket; `WP-18` tetap approved dan kontrak M5 terdahulu tidak dibuka ulang. **M6:** `WP-10` tetap menunggu gate M5 termasuk `H-M5-19`, route/path akhir, dan bukti `WP-09`; policy CSP final tetap berbasis resource yang diamati.
 
 ## Change triggers
 
