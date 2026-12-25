@@ -1,0 +1,6 @@
+Code repository: https://github.com/mission-fsd-22/videobelajar.git
+Code commit: ab74e019bf646cbc3ef3b3c41c10c0b4c8fd4c07
+Command: $env:M5_WP15_OUTPUT='C:\Workspace\videobelajar_artifacts\evidence\m5-wp15'; npx playwright test --config=playwright.m5-wp15.config.cjs
+Result: 1 passed (46.1s); exit code 0
+Browser: Chrome, exact version and per-scenario origin recorded in observations.json
+Scenario count: 71 observations across Public/demo, 1440x900 and 390x844, all three category surfaces and five JSON categories; JSON, asset, validation failures and recovery; valid empty courses; menu and account navigation.
