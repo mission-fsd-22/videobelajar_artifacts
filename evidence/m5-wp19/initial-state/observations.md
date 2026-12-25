@@ -1,0 +1,5 @@
+# WP-19 initial-state observations
+
+Code commit `c150ac8b0e681d00ec62c5b502fe4cf5d2fb11da`; `npx playwright test --config=playwright.m5-wp19.config.cjs` [exits 0](../header/browser-test.txt). Each Public desktop/mobile case used a new browser context with no demo marker, account record, newsletter entry, or Google session. `/missing-page` returned 404 HTML with Public navigation. The test read `Object.keys(localStorage)` and observed `[]` before leaving the response view; no account or newsletter data was created.
+
+On `/beranda`, a controlled 503 catalog response left the header category hidden and cards empty. Removing that response and reloading restored the validated nine-card catalog and category selection/reset. Separate Logged in contexts used temporary demo storage, exercised avatar and Logout, then closed; the test did not write durable data or add SQL/seed files. The browser [scenario manifest](../header/observations.json) names both viewports, states, route, status, and recovery.
