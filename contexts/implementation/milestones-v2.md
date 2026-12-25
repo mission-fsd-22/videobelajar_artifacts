@@ -9,18 +9,21 @@
 | `OUT-03`, `REQ-19`, `SC-08`: langganan newsletter lokal | [M5 pengalaman Beranda](milestones/M5-newsletter-footer.md) planned | `WP-14` (usulan) | Email valid/duplikat, dua alert sesuai teks, persistensi reload, input tidak valid ditolak |
 | `OUT-03`, `REQ-20`, `SC-09`: footer dan dropdown kategori header | M5 planned | `WP-15` (usulan) | Keduanya memakai `categories` dari JSON; pilihan memfilter koleksi pada Public/Logged in, reset dan kegagalan JSON benar |
 | `OUT-03`, `REQ-21`, `SC-10`: detail kartu course | M5 planned | `WP-16` (usulan) | Popup dari data course JSON, tutup/Escape, fokus kembali, desktop/mobile |
+| `OUT-03`, `REQ-22`: keterbacaan rating dan harga kartu course | M5 planned | `WP-17` (tambahan dari komentar browser) | Rating, ulasan, dan harga tidak bertabrakan atau terpotong pada viewport 790 px, desktop, dan mobile |
 | `OUT-01`, `SC-02` | [M6 CSP lokal](milestones/M6-csp-hardening.md) planned | `WP-09` (ID lama dipertahankan) | Katalog tanpa URL gambar `blob:` dengan perilaku sama |
 | `OUT-01`/`OUT-02`, `SC-01`–`SC-07`, kebutuhan M5 | M6 planned | `WP-10` (ID lama dipertahankan) | Header CSP server pada tiga HTML route; alur M1–M5 dan Google/GIS/popup lulus |
 
 ## Urutan dan dependensi
 
 ```text
-M1–M3 achieved ──> M4 achieved ──> WP-14 ─┐
-                              ├──> WP-15 ──┼──> M5 gate ──┐
-                              └──> WP-16 ──┘              │
-M3/M4 baseline ────────────────────────────> WP-09 ────────┼──> WP-10 ──> M6 gate
-M4 WP-13 ───────────────────────────────────────────────────┘
+M1–M3 achieved ──> M4 achieved ──> WP-14 ────────┐
+                              ├──> WP-15 ─────────┼──> M5 gate ──┐
+                              └──> WP-16 → WP-17 ─┘              │
+M3/M4 baseline ─────────────────────────────> WP-09 ──────────────┼──> WP-10 ──> M6 gate
+M4 WP-13 ──────────────────────────────────────────────────────────┘
 ```
+
+Tambahan setelah persetujuan `WP-16`: [perbaikan tata letak kartu `WP-17`](milestones/M5-newsletter-footer.md#wp-17--perbaikan-rating-dan-harga-kartu-course) mengikuti hasil kartu `WP-16` dan harus selesai sebelum M5 gate.
 
 `WP-14`, `WP-15`, dan `WP-16` adalah ID perencanaan, belum tiket atau kontrak yang disetujui. Ketiganya dapat dikerjakan paralel berdasarkan Project v6/Stack v5 dan M4 closure. `WP-15` memakai master kategori yang sama dengan tab; `WP-16` memakai course dari JSON dan mekanisme gambar katalog. Bila `WP-09` mengubah mekanisme gambar yang dipakai popup, koordinasikan interface `WP-09`/`WP-16` sebelum implementasi. Tidak ada hard edge antar ketiga paket M5.
 

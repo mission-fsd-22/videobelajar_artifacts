@@ -50,7 +50,15 @@ Beranda Public dan Logged in menerima langganan newsletter simulasi, navigasi ka
 - **Evidence/handoff:** uji tiap kartu, kesesuaian field JSON, close/Escape, fokus keyboard, desktop/mobile, JSON/aset gagal, dan regresi akun. Hasil menjadi baseline M5 untuk `WP-10`.
 - **Trigger:** perubahan jalur gambar M6 `WP-09` yang memengaruhi popup memerlukan kesepakatan interface dan ulang observasi.
 
-**Dependency map:** M4 closure → `WP-14`, `WP-15`, `WP-16` → M5 gate → M6 `WP-10`. Kontrak JSON/filter yang sudah diterima → `WP-15`/`WP-16`. Tidak ada fixture-replacement package pada M5.
+### WP-17 — Perbaikan rating dan harga kartu course
+
+- **Sumber temuan:** komentar pengguna pada Beranda `/` di viewport 790 × 782; pada kartu pertama, bintang, teks rating `3.5 (86)`, dan harga `Rp 300K` saling menimpa. Ini adalah tambahan cakupan M5 setelah `WP-16` disetujui, bukan perubahan atas bukti persetujuan `WP-16`.
+- **Outcome/scope:** susun ulang baris bawah `.course-card` agar bintang, nilai/jumlah ulasan, dan harga masing-masing terbaca penuh tanpa bertabrakan, terpotong, atau keluar dari batas kartu. Tata letak boleh beralih baris saat ruang sempit. Terapkan pada seluruh kartu dan kategori, pada Beranda Public maupun Logged in.
+- **Batas:** pertahankan nilai rating/harga dari JSON, gaya visual kartu yang sudah diterima, urutan kartu, filter kategori, serta pembukaan popup detail. Tidak ada perubahan skema katalog atau data course.
+- **Verifikasi keluar:** reproduksi di lebar viewport 790 px, lalu periksa desktop dan mobile pada lebar sempit dengan inspeksi visual dan batas elemen untuk setiap kartu; pastikan rating dan harga tidak saling beririsan atau melampaui kartu. Ulangi regresi filter dan popup, serta `npm run format:check`/`npm run lint` bila berkas terkait berubah.
+- **Perencanaan:** buat tiket dan bukti baru untuk `WP-17` sebelum M5 gate. `WP-16` tetap approved pada commit dan kontrak tinjauannya sendiri.
+
+**Dependency map:** M4 closure → `WP-14`, `WP-15`, `WP-16`; hasil kartu `WP-16` → `WP-17` → M5 gate → M6 `WP-10`. Kontrak JSON/filter yang sudah diterima → `WP-15`/`WP-16`. Tidak ada fixture-replacement package pada M5.
 
 ## Disiplin kode dan verifikasi lintas paket
 

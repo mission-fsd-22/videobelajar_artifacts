@@ -17,6 +17,10 @@ All three are eligible for GO after verifying the bound source commit and clean 
 
 The user requested that the two `window.alert` calls be removed and committed first, then that WP-14 define the on-page message as the intended feedback. Source commit `1cc497a73da34fa8b29a85f893d2a3d01535e014` contains only those two removals; `6f408c99a3d6a4110f9fa575f8fc3d1234bd9c99` aligns the WP-14 browser test to require the exact visible success/duplicate messages and zero dialogs. [Preliminary browser verification](../../../evidence/m5-wp14/am-m5-01/manifest.md) passes at that commit. [M5-WP14 v2](../../M5-WP/M5-WP14-v2.md) is the effective ticket. This newer user decision supersedes only the alert presentation clauses in Project v6 `REQ-19`/`SC-08`, Stack v5 `CD-14`, the M5 implementation/verification text and historical scope note. Validation, exact message strings, unique `localStorage` list, reload behavior, no email send, account isolation, and other M5 tickets retain their requirements. The [v1 ticket](../../M5-WP/M5-WP14.md), its GO/CFC evidence, and CK PASS remain historical; v2 was approved by [CK-003](../../../feedback/M5-WP14-CK-003-6f408c9.md) for M5 gate use.
 
+## AM-M5-02 — Card rating and price overlap
+
+The user reported that rating and price overlap on the first Beranda course card at a 790 px viewport and requested the fix in M5. [M5 WP-17](../../../contexts/implementation/milestones/M5-newsletter-footer.md#wp-17--perbaikan-rating-dan-harga-kartu-course) records the additional planned package. Create its own ticket and verification before the M5 gate; test all course cards in Public and Logged in states across the reported width, desktop, and mobile. Preserve the approved `WP-16` popup result and its code-bound review; this report does not retroactively alter that approval.
+
 ## Activation, use paths, and handoff graph
 
 | ID | Production path and observable endpoint | Activation | Successor |
