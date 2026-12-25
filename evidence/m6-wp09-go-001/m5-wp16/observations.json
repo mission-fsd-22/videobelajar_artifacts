@@ -1,0 +1,1190 @@
+[
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-course-01",
+    "courseId": "course-01",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "close-button",
+    "focusTarget": "course-01",
+    "failureState": null,
+    "evidencePaths": [
+      "public-1440-course-01.png",
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-course-02",
+    "courseId": "course-02",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "Escape",
+    "focusTarget": "course-02",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-course-03",
+    "courseId": "course-03",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "close-button",
+    "focusTarget": "course-03",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-course-04",
+    "courseId": "course-04",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "Escape",
+    "focusTarget": "course-04",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-course-05",
+    "courseId": "course-05",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "close-button",
+    "focusTarget": "course-05",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-course-06",
+    "courseId": "course-06",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "Escape",
+    "focusTarget": "course-06",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-course-07",
+    "courseId": "course-07",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "close-button",
+    "focusTarget": "course-07",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-course-08",
+    "courseId": "course-08",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "Escape",
+    "focusTarget": "course-08",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-course-09",
+    "courseId": "course-09",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "close-button",
+    "focusTarget": "course-09",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "public-1440-filtered",
+    "courseId": "course-02",
+    "failureState": null,
+    "evidencePaths": [
+      "public-1440-filtered.png",
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-course-01",
+    "courseId": "course-01",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "close-button",
+    "focusTarget": "course-01",
+    "failureState": null,
+    "evidencePaths": [
+      "public-390-course-01.png",
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-course-02",
+    "courseId": "course-02",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "Escape",
+    "focusTarget": "course-02",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-course-03",
+    "courseId": "course-03",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "close-button",
+    "focusTarget": "course-03",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-course-04",
+    "courseId": "course-04",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "Escape",
+    "focusTarget": "course-04",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-course-05",
+    "courseId": "course-05",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "close-button",
+    "focusTarget": "course-05",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-course-06",
+    "courseId": "course-06",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "Escape",
+    "focusTarget": "course-06",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-course-07",
+    "courseId": "course-07",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "close-button",
+    "focusTarget": "course-07",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-course-08",
+    "courseId": "course-08",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "Escape",
+    "focusTarget": "course-08",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-course-09",
+    "courseId": "course-09",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "close-button",
+    "focusTarget": "course-09",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "public-390-filtered",
+    "courseId": "course-02",
+    "failureState": null,
+    "evidencePaths": [
+      "public-390-filtered.png",
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-course-01",
+    "courseId": "course-01",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "close-button",
+    "focusTarget": "course-01",
+    "failureState": null,
+    "evidencePaths": [
+      "demo-1440-course-01.png",
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-course-02",
+    "courseId": "course-02",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "Escape",
+    "focusTarget": "course-02",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-course-03",
+    "courseId": "course-03",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "close-button",
+    "focusTarget": "course-03",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-course-04",
+    "courseId": "course-04",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "Escape",
+    "focusTarget": "course-04",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-course-05",
+    "courseId": "course-05",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "close-button",
+    "focusTarget": "course-05",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-course-06",
+    "courseId": "course-06",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "Escape",
+    "focusTarget": "course-06",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-course-07",
+    "courseId": "course-07",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "close-button",
+    "focusTarget": "course-07",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-course-08",
+    "courseId": "course-08",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "Escape",
+    "focusTarget": "course-08",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-course-09",
+    "courseId": "course-09",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "close-button",
+    "focusTarget": "course-09",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "scenarioId": "demo-1440-filtered",
+    "courseId": "course-02",
+    "failureState": null,
+    "evidencePaths": [
+      "demo-1440-filtered.png",
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-course-01",
+    "courseId": "course-01",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "close-button",
+    "focusTarget": "course-01",
+    "failureState": null,
+    "evidencePaths": [
+      "demo-390-course-01.png",
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-course-02",
+    "courseId": "course-02",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "Escape",
+    "focusTarget": "course-02",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-course-03",
+    "courseId": "course-03",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "close-button",
+    "focusTarget": "course-03",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-course-04",
+    "courseId": "course-04",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "Escape",
+    "focusTarget": "course-04",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-course-05",
+    "courseId": "course-05",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "close-button",
+    "focusTarget": "course-05",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-course-06",
+    "courseId": "course-06",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "Escape",
+    "focusTarget": "course-06",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-course-07",
+    "courseId": "course-07",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "close-button",
+    "focusTarget": "course-07",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-course-08",
+    "courseId": "course-08",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "Escape",
+    "focusTarget": "course-08",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-course-09",
+    "courseId": "course-09",
+    "displayedFields": [
+      "cover",
+      "title",
+      "description",
+      "instructor",
+      "rating",
+      "price"
+    ],
+    "dismissalMethod": "close-button",
+    "focusTarget": "course-09",
+    "failureState": null,
+    "evidencePaths": [
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "demo-390-filtered",
+    "courseId": "course-02",
+    "failureState": null,
+    "evidencePaths": [
+      "demo-390-filtered.png",
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "failure-empty",
+    "failureState": "empty",
+    "evidencePaths": [
+      "failure-empty.png",
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "recovery-empty",
+    "courseId": "course-01",
+    "failureState": null,
+    "evidencePaths": [
+      "recovery-empty.png",
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "failure-json",
+    "failureState": "json",
+    "evidencePaths": [
+      "failure-json.png",
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "recovery-json",
+    "courseId": "course-01",
+    "failureState": null,
+    "evidencePaths": [
+      "recovery-json.png",
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "failure-invalid",
+    "failureState": "invalid",
+    "evidencePaths": [
+      "failure-invalid.png",
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "recovery-invalid",
+    "courseId": "course-01",
+    "failureState": null,
+    "evidencePaths": [
+      "recovery-invalid.png",
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "failure-asset",
+    "failureState": "asset",
+    "evidencePaths": [
+      "failure-asset.png",
+      "observations.json"
+    ]
+  },
+  {
+    "codeCommit": "1c9f13ce73ec95abc647dd9731055d95911858e2",
+    "route": "/beranda",
+    "origin": "http://127.0.0.1:54158",
+    "browser": "Chrome 159.0.8154.113",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "scenarioId": "recovery-asset",
+    "courseId": "course-01",
+    "failureState": null,
+    "evidencePaths": [
+      "recovery-asset.png",
+      "observations.json"
+    ]
+  }
+]
