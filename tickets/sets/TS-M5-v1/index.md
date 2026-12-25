@@ -7,7 +7,7 @@
 
 | Batch | Ticket | State | Direct dependency | Parallel-safe |
 | --- | --- | --- | --- | --- |
-| M5-A | [M5-WP14](../../M5-WP/M5-WP14.md) | `awaiting_review` | M4 closure; `H-M4-12-STATIC` | WP-15 and WP-16 |
+| M5-A | [M5-WP14](../../M5-WP/M5-WP14.md) | `approved` | M4 closure; `H-M4-12-STATIC` | WP-15 and WP-16 |
 | M5-A | [M5-WP15](../../M5-WP/M5-WP15.md) | `ready` | M4 closure; accepted D-05 catalog/filter; `H-M4-12-STATIC` | WP-14 and WP-16 |
 | M5-A | [M5-WP16](../../M5-WP/M5-WP16.md) | `ready` | M4 closure; accepted D-05 course/assets; `H-M4-12-STATIC` | WP-14 and WP-15 |
 
