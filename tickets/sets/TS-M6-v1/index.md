@@ -1,6 +1,6 @@
 # TS-M6-v1 — CSP lokal
 
-- Status: `ready` for ticket planning; artifact revision 1; M6 `WP-09` and `WP-10`. `M6-WP09` is `awaiting_review` after GO-001; `M6-WP10` remains planned pending approved `H-M6-09`. Ticket creation does not approve either outcome.
+- Status: `ready` for ticket planning; artifact revision 1; M6 `WP-09` and `WP-10`. `M6-WP09` is approved after CK-001 PASS; `M6-WP10` remains planned and is GO-eligible with approved `H-M6-09`. Ticket creation does not approve either outcome.
 - Code repository and planning source commit: `https://github.com/mission-fsd-22/videobelajar.git` / `d8cc75c474e3e04ecdd4e00222f58649e95f1c7f` (clean code tree). Artifact repository: `https://github.com/mission-fsd-22/videobelajar_artifacts.git`.
 - Authority: [Project v8](../../../contexts/project/project-v8.md) `OUT-01`–`OUT-03`, `SC-01`–`SC-13`; [Stack v7](../../../contexts/stack/stack-v7.md) `CD-08`, `CD-13`, `CD-17`–`CD-20` and [tool policy](../../../contexts/stack/supporting-stack-v7.md#formatting-and-linting-selection); [Implementation entry point](../../../contexts/implementation/index.md), [M6 package contract](../../../contexts/implementation/milestones/M6-csp-hardening.md), [active sequence](../../../contexts/implementation/milestones-v2.md), [D-11](../../../contexts/implementation/architecture-sso.md#d-11-csp-setelah-integrasi-google), and [M6 verification](../../../contexts/implementation/verification-sso.md#verifikasi-m6-csp).
 - Accepted predecessor outputs: [M3 closure](../../../checkpoints/M3-CLOSURE-001.md) catalog; [M4 closure](../../../checkpoints/M4-CLOSURE-001.md) `H-M4-13` real Google/session flow; [M5 closure](../../../checkpoints/M5-CLOSURE-001.md) `H-M5-14`–`H-M5-19`, especially canonical paths, error documents, and shared header. `WP-09` consumes M3/M5; `WP-10` consumes approved `WP-09`, M4, and M5.
@@ -8,7 +8,7 @@
 
 | Batch | Ticket | State | Direct dependencies | Parallel-safe work |
 | --- | --- | --- | --- | --- |
-| M6-A | [M6-WP09](../../M6-WP/M6-WP09.md) | `awaiting_review` | M3 catalog and M5 closure as preservation baselines | None within M6 |
+| M6-A | [M6-WP09](../../M6-WP/M6-WP09.md) | `approved` | M3 catalog and M5 closure as preservation baselines | None within M6 |
 | M6-B | [M6-WP10](../../M6-WP/M6-WP10.md) | `planned` | Approved `H-M6-09`; `H-M4-13`; M5 closure including `H-M5-19` | None within M6 |
 
 `WP-09` owns the client asset-validation replacement and its card/popup regression. `WP-10` owns the local server policy, exact HTTP header coverage, and browser gate. The separate owner is necessary because CSP requires a server/GIS trust boundary and a real Google sign-in gate; combining it with image validation would conceal failures across unrelated runtime boundaries. `WP-10` reuses the `H-M6-09` same-origin resource map rather than implementing a second image validator. Added validation cost is the HTTP response matrix, registered-origin Google sign-in, browser violation review, and complete M1–M5 regression under enforcement.
@@ -38,4 +38,4 @@
 - D-11 remains `proposed` as to the exact final policy. The accepted M6 package explicitly assigns evidence-driven selection and verification of the narrow allowance to `WP-10`. If that cannot be achieved without broad inline allowance, changing Google integration, or changing accepted product/runtime behavior, stop GO/CK and refresh planning; no speculative policy is frozen here.
 - The M6 context describes local report-only diagnostics from a prior working tree, but the bound code commit has no `server/csp.mjs` or `tests/csp-report.mjs`. These reports are research, not an accepted implementation handoff or gate proof. No ticket depends on their uncommitted files.
 - No SQL change or database migration is in scope. Empty catalog, absent browser storage, absent Google session, and missing resources are reviewed at the relevant ticket boundary. Host production selection and header verification are a separate later decision.
-- Next step: CK review of `M6-WP09` GO-001. `M6-WP10` becomes GO-eligible only after `H-M6-09` is approved and its code/evidence baseline is identified. There is no parallel-safe M6 batch.
+- Next step: `M6-WP10` is GO-eligible with approved `H-M6-09` and its identified code/evidence baseline. There is no parallel-safe M6 batch.
