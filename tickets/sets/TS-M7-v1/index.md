@@ -8,7 +8,7 @@
 
 | Batch | Ticket / implementation owner | State | Direct dependency | Parallel-safe work |
 | --- | --- | --- | --- | --- |
-| A | [M7-WP20 — demo contract](../../M7-WP/M7-WP20.md) | `ready` | M6 preservation baseline | WP21, WP23 |
+| A | [M7-WP20 — demo contract](../../M7-WP/M7-WP20.md) | `awaiting_review` | M6 preservation baseline | WP21, WP23 |
 | A | [M7-WP21 — session reader](../../M7-WP/M7-WP21.md) | `ready` | M6 preservation baseline | WP20, WP23 |
 | A | [M7-WP23 — color tokens](../../M7-WP/M7-WP23.md) | `ready` | M6 preservation baseline | WP20, WP21 |
 | B | [M7-WP22 — header threshold](../../M7-WP/M7-WP22.md) | `planned` | WP21 accepted `H-M7-21` because both edit `header.js` | WP20, WP23 |
