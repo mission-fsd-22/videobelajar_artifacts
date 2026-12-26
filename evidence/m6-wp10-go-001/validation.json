@@ -1,0 +1,35 @@
+{
+  "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+  "nodeVersion": "v24.19.0",
+  "format": {
+    "command": "npm run format:check",
+    "exitCode": 0,
+    "result": "All matched files use Prettier code style!",
+    "scope": "repo-wide **/*.{js,mjs,cjs,css,html}; changed server/app.mjs, server/csp.mjs, tests/m6-wp10.test.mjs, tests/m6-wp10.spec.cjs, playwright.m6-wp10.config.cjs",
+    "tool": "Prettier 3.10.3",
+    "configBlobs": {
+      ".prettierrc.json": "554f2a3baa531082ce39a2c0710c6643d68749ef",
+      ".prettierignore": "c2b4ee31dfa849d7212078009c2ce0dfaee8b471",
+      ".editorconfig": "a4b824b5d5a62c113f5c1164009f976c8f27f956"
+    }
+  },
+  "lint": {
+    "command": "npm run lint",
+    "exitCode": 0,
+    "diagnostics": [],
+    "scope": "repo-wide eslint . including changed JavaScript/CJS/MJS",
+    "tool": "ESLint 10.17.0",
+    "configBlob": "53ca1eef0c5aa7064bb58f53a73089a10ea8c2ea",
+    "severityChange": "none"
+  },
+  "behavioralCommands": [
+    { "command": "node --test tests/m6-wp10.test.mjs tests/m5-wp19.test.mjs tests/m4-wp11.test.mjs", "result": "4 passed", "exitCode": 0 },
+    { "command": "npx playwright test --config=playwright.m6-wp10.config.cjs", "result": "1 passed; 8 Firefox scenarios", "exitCode": 0 },
+    { "command": "npx playwright test --config=playwright.m5-wp14.config.cjs", "result": "1 passed", "exitCode": 0 },
+    { "command": "npx playwright test --config=playwright.m5-wp15.config.cjs", "result": "1 passed", "exitCode": 0 },
+    { "command": "npx playwright test --config=playwright.m5-wp16.config.cjs", "result": "1 passed", "exitCode": 0 },
+    { "command": "npx playwright test --config=playwright.m5-wp19.config.cjs", "result": "1 passed", "exitCode": 0 },
+    { "command": "npx playwright test --config=playwright.m6-wp09.config.cjs", "result": "1 passed", "exitCode": 0 },
+    { "command": "npm run test:m4-wp13:live with M4_WP13_LIVE_OUTPUT=test-results/m6-wp10-live-final", "result": "Login, Register, cancel passed in regular Firefox 162.0", "exitCode": 0 }
+  ]
+}

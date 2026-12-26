@@ -1,0 +1,96 @@
+{
+  "browser": "Microsoft Edge headless CDP",
+  "route": "http://127.0.0.1:8765/",
+  "desktop": {
+    "url": "http://127.0.0.1:8765/",
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1425,
+    "documentHeight": 1715,
+    "links": [
+      [
+        "Login",
+        "/login"
+      ],
+      [
+        "Register",
+        "/register"
+      ]
+    ],
+    "tabs": 0,
+    "cards": 0,
+    "status": "",
+    "heroImage": "url(\"http://127.0.0.1:8765/assets/hero.jpg\")",
+    "newsletterImage": "url(\"http://127.0.0.1:8765/assets/CTA_Banner.jpg\")"
+  },
+  "intermediate": {
+    "url": "http://127.0.0.1:8765/",
+    "viewport": [
+      820,
+      900
+    ],
+    "documentWidth": 805,
+    "documentHeight": 1921,
+    "links": [
+      [
+        "Login",
+        "/login"
+      ],
+      [
+        "Register",
+        "/register"
+      ]
+    ],
+    "tabs": 0,
+    "cards": 0,
+    "status": "",
+    "heroImage": "url(\"http://127.0.0.1:8765/assets/hero.jpg\")",
+    "newsletterImage": "url(\"http://127.0.0.1:8765/assets/CTA_Banner.jpg\")"
+  },
+  "mobile": {
+    "url": "http://127.0.0.1:8765/",
+    "viewport": [
+      390,
+      844
+    ],
+    "documentWidth": 375,
+    "documentHeight": 1794,
+    "links": [
+      [
+        "Login",
+        "/login"
+      ],
+      [
+        "Register",
+        "/register"
+      ]
+    ],
+    "tabs": 0,
+    "cards": 0,
+    "status": "",
+    "heroImage": "url(\"http://127.0.0.1:8765/assets/hero.jpg\")",
+    "newsletterImage": "url(\"http://127.0.0.1:8765/assets/CTA_Banner.jpg\")"
+  },
+  "newsletter": {
+    "url": "http://127.0.0.1:8765/",
+    "email": "test@example.com",
+    "localStorageLength": 0,
+    "sessionStorageLength": 0
+  },
+  "requestsWithEmail": [],
+  "menuOpen": {
+    "expanded": "true",
+    "hidden": false,
+    "active": "menu-toggle"
+  },
+  "firstChoice": {
+    "text": "Login",
+    "href": "/login"
+  },
+  "secondChoice": {
+    "text": "Register",
+    "href": "/register"
+  }
+}

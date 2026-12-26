@@ -1,0 +1,24 @@
+{
+  "ticket": "M4-WP12-v3",
+  "codeCommit": "106411b631ab54c010adb7adda06cb3aa01a4ef7",
+  "origin": "http://127.0.0.1:58104",
+  "nodeVersion": "v24.19.0",
+  "browserVersion": "159.0.8154.113",
+  "results": [
+    {
+      "scenarioId": "pending-double-callback",
+      "postCount": 1,
+      "loadingVisible": true,
+      "submitDisabled": true,
+      "finalHeader": "google",
+      "result": "pass"
+    },
+    {
+      "scenarioId": "mobile-space-tab-escape",
+      "opened": true,
+      "tabReachedLogout": true,
+      "escapeReturnedFocus": true,
+      "result": "pass"
+    }
+  ]
+}

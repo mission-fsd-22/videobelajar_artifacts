@@ -1,0 +1,14 @@
+# M7-WP23 visual and CSP comparison
+
+- Code repository: `https://github.com/mission-fsd-22/videobelajar.git`.
+- Original CSS: `styles.css` and `beranda/beranda.css` bytes from code commit `6a604b29f872af121668f0f73e4667dec1b2c683`, served at their same-origin stylesheet URLs by the test harness. Baseline images were captured once; the final baseline computed-style run skipped image recapture. No unchanged Figma or M6 image was regenerated.
+- Current CSS and server: code commit `a1342b0e8d642b616a95d91d882471a33991dbb0`.
+- Harness: `tests/m7-wp23-visual.mjs`; Chromium `161.0.8219.4`; local loopback server with enforced response CSP.
+- Routes: Beranda Public and demo Logged in at 390×900 and 1440×900; Login and Register Public at both widths; 404 error document Public at 390×900 and demo Logged in at 1440×900.
+- States: default, representative hover and focus, course card hover/focus, form secondary hover/field focus, invalid form border, and error/success/loading account feedback. There is no disabled-state color selector in the two migrated stylesheets.
+- `baseline/observations.json` and `current/observations.json`: 10 route/state/viewport scenarios, 54 state captures, 6,506 element-style records. Every sampled computed color, background, border, outline, and shadow value matched exactly before and after. Each current scenario recorded the code commit, viewport, browser, stylesheet link order, HTTP status, policy, CSS responses, and zero application CSP violations.
+- The ordered links remained `/styles.css` then `/beranda/beranda.css` on all ten documents, with `/error.css` third on error documents. All requested CSS responses were 200. The CSP header was present and enforced; no app violation was observed.
+- Eighteen retained screenshot pairs under `baseline/` and `current/` have identical dimensions and zero differing pixels by Pillow 12.3.0 `ImageChops.difference`. These cover the ten default route/viewport/state scenarios, Beranda desktop card hover/focus, and Login mobile form hover/focus/status samples. The current Beranda mobile image was inspected directly; layout and colors remain the existing design.
+- Existing colors in `error.css`, images, SVGs, and `rgba()` declarations were not migrated. `--color-*` references all resolve from the first-loaded stylesheet, so no literal fallback masks a missing token.
+
+The harness run used `PLAYWRIGHT_BROWSERS_PATH=C:\Users\ASUS\AppData\Local\ms-playwright` and `M7_WP23_OUTPUT` pointed to each evidence folder. The current run also set `M7_WP23_BASELINE` to `baseline/observations.json`; it exited 0. The final baseline run set `M7_WP23_ORIGINAL_CSS` to temporary files populated with `git show 6a604b2:<CSS path>` and `M7_WP23_SOURCE_COMMIT` to the original code commit; it exited 0 without recapturing baseline images. `M7_WP23_CAPTURE_ORIGINAL_IMAGES=1` is available only when a new original-image capture is explicitly needed.

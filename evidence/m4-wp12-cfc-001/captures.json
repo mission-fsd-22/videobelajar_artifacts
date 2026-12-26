@@ -1,0 +1,48 @@
+{
+  "ticket": "M4-WP12-v3",
+  "finding": "CK-001.a",
+  "codeCommit": "8b090ebb665192af09be30abfa211d06ab501430",
+  "origin": "http://127.0.0.1:3000",
+  "browser": "ChatGPT in-app browser",
+  "browserUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36",
+  "runtime": "Node v24.19.0",
+  "captureMethod": "browser tab screenshot, fullPage true; official GIS script and provider iframe loaded without interception",
+  "captures": [
+    {
+      "file": "official/login-desktop.jpg",
+      "route": "/login/",
+      "viewport": { "width": 1440, "height": 900 },
+      "imagePixels": { "width": 1424, "height": 900 },
+      "controlRect": { "left": 454.2, "top": 727.2, "width": 516.4, "height": 44 },
+      "horizontalOverflow": false,
+      "sha256": "8d1865332504a371be42dd6df5dc56cd1ee91ec5ef896363a1ab2a4a45f26c68"
+    },
+    {
+      "file": "official/login-mobile.jpg",
+      "route": "/login/",
+      "viewport": { "width": 390, "height": 844 },
+      "imagePixels": { "width": 390, "height": 844 },
+      "controlRect": { "left": 40.8, "top": 607.2, "width": 308.8, "height": 44 },
+      "horizontalOverflow": false,
+      "sha256": "d9efb9007928e4df7ef62b00cfc0994e7b89a02501398cc6fd7c8c630bfbd348"
+    },
+    {
+      "file": "official/register-desktop.jpg",
+      "route": "/register/",
+      "viewport": { "width": 1440, "height": 900 },
+      "imagePixels": { "width": 1424, "height": 1252 },
+      "controlRect": { "left": 454.2, "top": 1092, "width": 516.4, "height": 44 },
+      "horizontalOverflow": false,
+      "sha256": "196b76696ae7d06b9b93e8041917e3bbc5852b0c4c3d9cd19cf017f32d0ba9c5"
+    },
+    {
+      "file": "official/register-mobile.jpg",
+      "route": "/register/",
+      "viewport": { "width": 390, "height": 844 },
+      "imagePixels": { "width": 375, "height": 1092 },
+      "controlRect": { "left": 40.8, "top": 991.2, "width": 293.6, "height": 44 },
+      "horizontalOverflow": false,
+      "sha256": "8db410f1012e3f776654d61401f06c96022c9ae083909757f662237f1c134310"
+    }
+  ]
+}

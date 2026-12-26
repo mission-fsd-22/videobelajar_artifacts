@@ -1,0 +1,8 @@
+
+Running 1 test using 1 worker
+
+(node:19380) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\m5-wp16.spec.cjs:18:1 › WP-16 live course detail contract (27.6s)
+
+  1 passed (30.4s)

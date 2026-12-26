@@ -1,0 +1,76 @@
+{
+  "ticket": "M4-WP13",
+  "flow": "all",
+  "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+  "origin": "http://127.0.0.1:3000",
+  "nodeVersion": "v24.19.0",
+  "playwrightVersion": "1.66.1",
+  "googleLibraryVersion": "10.5.0",
+  "result": "pass",
+  "runs": [
+    {
+      "scenarioId": "real-google-login",
+      "entryRoute": "/login/",
+      "viewport": "desktop 1440x900",
+      "testKind": "real-google",
+      "officialGisObserved": true,
+      "avatarAfterReload": true,
+      "publicAfterLogout": true,
+      "registeredOriginConfirmed": true,
+      "requestOutcome": {
+        "google": true,
+        "sessionAfterGoogle": true,
+        "logout": true,
+        "sessionAfterLogout": true
+      },
+      "browserVersion": "162.0",
+      "result": "pass"
+    },
+    {
+      "scenarioId": "real-google-register",
+      "entryRoute": "/register/",
+      "viewport": "mobile 390x844",
+      "testKind": "real-google",
+      "officialGisObserved": true,
+      "avatarAfterReload": true,
+      "publicAfterLogout": true,
+      "registeredOriginConfirmed": true,
+      "requestOutcome": {
+        "google": true,
+        "sessionAfterGoogle": true,
+        "logout": true,
+        "sessionAfterLogout": true
+      },
+      "browserVersion": "162.0",
+      "result": "pass"
+    },
+    {
+      "scenarioId": "real-google-cancel",
+      "entryRoute": "/login/",
+      "testKind": "real-google",
+      "publicBeforeCancel": true,
+      "publicAfterCancel": true,
+      "requestOutcome": {
+        "noSuccessfulGooglePost": true
+      },
+      "browserVersion": "162.0",
+      "result": "pass"
+    }
+  ],
+  "resourceInventory": {
+    "scriptHosts": [
+      "accounts.google.com"
+    ],
+    "frameHosts": [
+      "accounts.google.com"
+    ],
+    "connectHosts": [
+      "accounts.google.com"
+    ],
+    "coopHeader": "absent",
+    "popupObserved": true,
+    "coopWarningObserved": false,
+    "consoleErrorObserved": true
+  },
+  "eventPath": "real-google-events.jsonl"
+}

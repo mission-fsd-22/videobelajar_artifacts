@@ -1,0 +1,2245 @@
+[
+  {
+    "scenarioId": "public-1440-subscribe",
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "origin": "http://127.0.0.1:63863",
+    "browser": "Chrome 159.0.8154.113",
+    "route": "/beranda",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "submitMethod": "Subscribe",
+    "alertText": [],
+    "storageObservation": {
+      "before": null,
+      "after": "[\"[redacted-email]\"]",
+      "first": [
+        "[redacted-email]"
+      ],
+      "reloaded": [
+        "[redacted-email]"
+      ],
+      "retryUnchanged": true,
+      "extraEvidencePaths": [
+        "public-1440-subscribe-success.png"
+      ]
+    },
+    "requestObservation": [
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/hero.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/styles.css"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda/beranda.css"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/header.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda/beranda.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/videobelajar-logo.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/menu-icon.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/profile-avatar.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/footer-arrow-right.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/CTA_Banner.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-linkedin.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-facebook.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-instagram.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-twitter.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/demo-state.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/api/session"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/data/course-catalog.json"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-03.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-03.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-01.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-01.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-01.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-01.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-02.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-02.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-02.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-02.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-03.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-03.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-04.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-04.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-04.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-04.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-05.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-05.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-05.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-05.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-06.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-06.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-06.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-06.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-07.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-07.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-07.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-07.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-08.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-08.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-08.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-08.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-10.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-10.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-full.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-half.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-empty.svg"
+      }
+    ],
+    "feedback": "Email kamu sudah terdaftar untuk menerima Newsletter dari kami.",
+    "evidencePaths": [
+      "public-1440-subscribe.png",
+      "public-1440-subscribe-success.png"
+    ]
+  },
+  {
+    "scenarioId": "public-1440-enter",
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "origin": "http://127.0.0.1:63863",
+    "browser": "Chrome 159.0.8154.113",
+    "route": "/beranda",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "submitMethod": "Enter",
+    "alertText": [],
+    "storageObservation": {
+      "before": null,
+      "after": "[\"[redacted-email]\"]",
+      "first": [
+        "[redacted-email]"
+      ],
+      "reloaded": [
+        "[redacted-email]"
+      ],
+      "retryUnchanged": true,
+      "extraEvidencePaths": [
+        "public-1440-enter-success.png"
+      ]
+    },
+    "requestObservation": [
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/hero.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/styles.css"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda/beranda.css"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/header.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda/beranda.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/videobelajar-logo.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/menu-icon.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/profile-avatar.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/footer-arrow-right.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/CTA_Banner.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-linkedin.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-facebook.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-instagram.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-twitter.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/demo-state.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/api/session"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/data/course-catalog.json"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-03.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-03.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-01.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-01.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-01.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-01.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-02.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-02.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-02.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-02.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-03.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-03.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-04.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-04.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-04.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-04.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-05.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-05.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-05.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-05.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-06.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-06.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-06.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-06.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-07.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-07.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-07.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-07.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-08.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-08.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-08.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-08.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-10.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-10.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-full.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-half.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-empty.svg"
+      }
+    ],
+    "feedback": "Email kamu sudah terdaftar untuk menerima Newsletter dari kami.",
+    "evidencePaths": [
+      "public-1440-enter.png",
+      "public-1440-enter-success.png"
+    ]
+  },
+  {
+    "scenarioId": "public-390-subscribe",
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "origin": "http://127.0.0.1:63863",
+    "browser": "Chrome 159.0.8154.113",
+    "route": "/beranda",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "submitMethod": "Subscribe",
+    "alertText": [],
+    "storageObservation": {
+      "before": null,
+      "after": "[\"[redacted-email]\"]",
+      "first": [
+        "[redacted-email]"
+      ],
+      "reloaded": [
+        "[redacted-email]"
+      ],
+      "retryUnchanged": true,
+      "extraEvidencePaths": [
+        "public-390-subscribe-success.png"
+      ]
+    },
+    "requestObservation": [
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/hero.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/styles.css"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda/beranda.css"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/header.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda/beranda.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/videobelajar-logo.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/menu-icon.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/profile-avatar.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/footer-arrow-right.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/CTA_Banner.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-linkedin.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-facebook.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-instagram.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-twitter.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/demo-state.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/api/session"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/data/course-catalog.json"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-03.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-03.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-01.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-01.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-01.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-01.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-02.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-02.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-02.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-02.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-03.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-03.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-04.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-04.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-04.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-04.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-05.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-05.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-05.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-05.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-06.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-06.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-06.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-06.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-07.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-07.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-07.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-07.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-08.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-08.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-08.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-08.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-10.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-10.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-full.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-half.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-empty.svg"
+      }
+    ],
+    "feedback": "Email kamu sudah terdaftar untuk menerima Newsletter dari kami.",
+    "evidencePaths": [
+      "public-390-subscribe.png",
+      "public-390-subscribe-success.png"
+    ]
+  },
+  {
+    "scenarioId": "public-390-enter",
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "origin": "http://127.0.0.1:63863",
+    "browser": "Chrome 159.0.8154.113",
+    "route": "/beranda",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "submitMethod": "Enter",
+    "alertText": [],
+    "storageObservation": {
+      "before": null,
+      "after": "[\"[redacted-email]\"]",
+      "first": [
+        "[redacted-email]"
+      ],
+      "reloaded": [
+        "[redacted-email]"
+      ],
+      "retryUnchanged": true,
+      "extraEvidencePaths": [
+        "public-390-enter-success.png"
+      ]
+    },
+    "requestObservation": [
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/hero.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/styles.css"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda/beranda.css"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/header.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda/beranda.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/videobelajar-logo.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/menu-icon.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/profile-avatar.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/footer-arrow-right.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/CTA_Banner.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-linkedin.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-facebook.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-instagram.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-twitter.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/demo-state.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/api/session"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/data/course-catalog.json"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-03.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-03.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-01.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-01.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-01.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-01.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-02.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-02.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-02.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-02.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-03.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-03.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-04.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-04.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-04.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-04.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-05.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-05.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-05.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-05.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-06.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-06.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-06.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-06.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-07.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-07.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-07.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-07.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-08.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-08.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-08.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-08.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-10.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-10.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-full.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-half.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-empty.svg"
+      }
+    ],
+    "feedback": "Email kamu sudah terdaftar untuk menerima Newsletter dari kami.",
+    "evidencePaths": [
+      "public-390-enter.png",
+      "public-390-enter-success.png"
+    ]
+  },
+  {
+    "scenarioId": "demo-1440-subscribe",
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "origin": "http://127.0.0.1:63863",
+    "browser": "Chrome 159.0.8154.113",
+    "route": "/beranda",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "submitMethod": "Subscribe",
+    "alertText": [],
+    "storageObservation": {
+      "before": null,
+      "after": "[\"[redacted-email]\"]",
+      "first": [
+        "[redacted-email]"
+      ],
+      "reloaded": [
+        "[redacted-email]"
+      ],
+      "retryUnchanged": true,
+      "extraEvidencePaths": [
+        "demo-1440-subscribe-success.png"
+      ]
+    },
+    "requestObservation": [
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/hero.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/styles.css"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda/beranda.css"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/header.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda/beranda.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/videobelajar-logo.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/menu-icon.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/profile-avatar.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/footer-arrow-right.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/CTA_Banner.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-linkedin.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-facebook.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-instagram.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-twitter.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/demo-state.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/api/session"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/data/course-catalog.json"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-03.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-03.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-01.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-01.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-01.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-01.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-02.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-02.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-02.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-02.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-03.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-03.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-04.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-04.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-04.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-04.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-05.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-05.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-05.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-05.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-06.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-06.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-06.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-06.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-07.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-07.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-07.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-07.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-08.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-08.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-08.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-08.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-10.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-10.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-full.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-half.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-empty.svg"
+      }
+    ],
+    "feedback": "Email kamu sudah terdaftar untuk menerima Newsletter dari kami.",
+    "evidencePaths": [
+      "demo-1440-subscribe.png",
+      "demo-1440-subscribe-success.png"
+    ]
+  },
+  {
+    "scenarioId": "demo-1440-enter",
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "origin": "http://127.0.0.1:63863",
+    "browser": "Chrome 159.0.8154.113",
+    "route": "/beranda",
+    "accountState": "demo",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "submitMethod": "Enter",
+    "alertText": [],
+    "storageObservation": {
+      "before": null,
+      "after": "[\"[redacted-email]\"]",
+      "first": [
+        "[redacted-email]"
+      ],
+      "reloaded": [
+        "[redacted-email]"
+      ],
+      "retryUnchanged": true,
+      "extraEvidencePaths": [
+        "demo-1440-enter-success.png"
+      ]
+    },
+    "requestObservation": [
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/hero.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/styles.css"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda/beranda.css"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/header.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda/beranda.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/videobelajar-logo.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/menu-icon.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/profile-avatar.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/footer-arrow-right.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/CTA_Banner.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-linkedin.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-facebook.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-instagram.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-twitter.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/demo-state.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/api/session"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/data/course-catalog.json"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-03.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-03.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-01.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-01.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-01.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-01.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-02.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-02.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-02.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-02.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-03.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-03.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-04.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-04.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-04.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-04.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-05.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-05.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-05.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-05.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-06.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-06.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-06.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-06.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-07.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-07.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-07.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-07.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-08.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-08.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-08.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-08.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-10.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-10.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-full.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-half.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-empty.svg"
+      }
+    ],
+    "feedback": "Email kamu sudah terdaftar untuk menerima Newsletter dari kami.",
+    "evidencePaths": [
+      "demo-1440-enter.png",
+      "demo-1440-enter-success.png"
+    ]
+  },
+  {
+    "scenarioId": "demo-390-subscribe",
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "origin": "http://127.0.0.1:63863",
+    "browser": "Chrome 159.0.8154.113",
+    "route": "/beranda",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "submitMethod": "Subscribe",
+    "alertText": [],
+    "storageObservation": {
+      "before": null,
+      "after": "[\"[redacted-email]\"]",
+      "first": [
+        "[redacted-email]"
+      ],
+      "reloaded": [
+        "[redacted-email]"
+      ],
+      "retryUnchanged": true,
+      "extraEvidencePaths": [
+        "demo-390-subscribe-success.png"
+      ]
+    },
+    "requestObservation": [
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/hero.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/styles.css"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda/beranda.css"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/header.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda/beranda.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/videobelajar-logo.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/menu-icon.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/profile-avatar.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/footer-arrow-right.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/CTA_Banner.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-linkedin.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-facebook.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-instagram.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-twitter.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/demo-state.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/api/session"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/data/course-catalog.json"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-03.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-03.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-01.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-01.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-01.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-01.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-02.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-02.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-02.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-02.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-03.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-03.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-04.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-04.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-04.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-04.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-05.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-05.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-05.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-05.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-06.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-06.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-06.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-06.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-07.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-07.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-07.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-07.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-08.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-08.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-08.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-08.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-10.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-10.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-full.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-half.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-empty.svg"
+      }
+    ],
+    "feedback": "Email kamu sudah terdaftar untuk menerima Newsletter dari kami.",
+    "evidencePaths": [
+      "demo-390-subscribe.png",
+      "demo-390-subscribe-success.png"
+    ]
+  },
+  {
+    "scenarioId": "demo-390-enter",
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "origin": "http://127.0.0.1:63863",
+    "browser": "Chrome 159.0.8154.113",
+    "route": "/beranda",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "submitMethod": "Enter",
+    "alertText": [],
+    "storageObservation": {
+      "before": null,
+      "after": "[\"[redacted-email]\"]",
+      "first": [
+        "[redacted-email]"
+      ],
+      "reloaded": [
+        "[redacted-email]"
+      ],
+      "retryUnchanged": true,
+      "extraEvidencePaths": [
+        "demo-390-enter-success.png"
+      ]
+    },
+    "requestObservation": [
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/hero.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/styles.css"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda/beranda.css"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/header.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda/beranda.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/videobelajar-logo.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/menu-icon.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/profile-avatar.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/footer-arrow-right.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/CTA_Banner.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-linkedin.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-facebook.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-instagram.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-twitter.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/demo-state.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/api/session"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/data/course-catalog.json"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-03.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-03.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-01.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-01.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-01.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-01.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-02.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-02.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-02.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-02.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-03.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-03.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-04.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-04.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-04.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-04.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-05.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-05.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-05.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-05.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-06.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-06.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-06.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-06.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-07.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-07.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-07.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-07.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-08.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-08.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-08.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/instructor-avatar-08.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-10.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-10.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-full.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-half.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/rating-star-empty.svg"
+      }
+    ],
+    "feedback": "Email kamu sudah terdaftar untuk menerima Newsletter dari kami.",
+    "evidencePaths": [
+      "demo-390-enter.png",
+      "demo-390-enter-success.png"
+    ]
+  },
+  {
+    "scenarioId": "invalid-public",
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "origin": "http://127.0.0.1:63863",
+    "browser": "Chrome 159.0.8154.113",
+    "route": "/beranda",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "submitMethod": "Subscribe",
+    "alertText": [],
+    "storageObservation": {
+      "before": null,
+      "after": null,
+      "invalidNoWrite": true
+    },
+    "requestObservation": [],
+    "feedback": "Masukkan alamat email yang valid.",
+    "evidencePaths": [
+      "invalid-public.png"
+    ]
+  },
+  {
+    "scenarioId": "invalid-domain-label",
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "origin": "http://127.0.0.1:63863",
+    "browser": "Chrome 159.0.8154.113",
+    "route": "/beranda",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "submitMethod": "Subscribe",
+    "alertText": [],
+    "storageObservation": {
+      "before": null,
+      "after": null,
+      "attemptedEmail": "a@b..c",
+      "invalidNoWrite": true
+    },
+    "requestObservation": [],
+    "feedback": "Masukkan alamat email yang valid.",
+    "evidencePaths": [
+      "invalid-domain-label.png"
+    ]
+  },
+  {
+    "scenarioId": "invalid-angle-brackets",
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "origin": "http://127.0.0.1:63863",
+    "browser": "Chrome 159.0.8154.113",
+    "route": "/beranda",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "submitMethod": "Subscribe",
+    "alertText": [],
+    "storageObservation": {
+      "before": null,
+      "after": null,
+      "attemptedEmail": "<x>@foo.com",
+      "invalidNoWrite": true
+    },
+    "requestObservation": [],
+    "feedback": "Masukkan alamat email yang valid.",
+    "evidencePaths": [
+      "invalid-angle-brackets.png"
+    ]
+  },
+  {
+    "scenarioId": "malformed-demo",
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "origin": "http://127.0.0.1:63863",
+    "browser": "Chrome 159.0.8154.113",
+    "route": "/beranda",
+    "accountState": "demo",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "submitMethod": "Enter",
+    "alertText": [],
+    "storageObservation": {
+      "before": null,
+      "after": "{",
+      "malformedUnchanged": true,
+      "extraEvidencePaths": [
+        "malformed-demo-error.png"
+      ]
+    },
+    "requestObservation": [
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/hero.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/styles.css"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda/beranda.css"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/header.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/beranda/beranda.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/videobelajar-logo.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/menu-icon.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/profile-avatar.png"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/footer-arrow-right.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/CTA_Banner.jpg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-linkedin.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-facebook.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-instagram.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/social-twitter.svg"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/demo-state.js"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/api/session"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/data/course-catalog.json"
+      },
+      {
+        "method": "GET",
+        "url": "http://127.0.0.1:63863/assets/course-cover-03.jpg"
+      }
+    ],
+    "feedback": "",
+    "evidencePaths": [
+      "malformed-demo.png",
+      "malformed-demo-error.png"
+    ]
+  },
+  {
+    "scenarioId": "storage-failure-public",
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "origin": "http://127.0.0.1:63863",
+    "browser": "Chrome 159.0.8154.113",
+    "route": "/beranda",
+    "accountState": "public",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "submitMethod": "Enter",
+    "alertText": [],
+    "storageObservation": {
+      "before": null,
+      "after": null,
+      "failedWriteNoEntry": true
+    },
+    "requestObservation": [],
+    "feedback": "Newsletter gagal disimpan. Coba lagi setelah penyimpanan browser tersedia.",
+    "evidencePaths": [
+      "storage-failure-public.png"
+    ]
+  }
+]

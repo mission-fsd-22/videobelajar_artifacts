@@ -1,0 +1,14 @@
+{
+  "codeCommit": "8b090ebb665192af09be30abfa211d06ab501430",
+  "origin": "http://127.0.0.1:3000",
+  "command": "node test-results/wp12-source-verify.cjs",
+  "exitCode": 0,
+  "results": [
+    { "file": "account-auth.js", "route": "/account-auth.js", "status": 200, "sameBytes": true, "sha256": "b92d779ef969ea2da28d7636ffa987b9a7b0f5ac08015f93089311e02d7f6245" },
+    { "file": "styles.css", "route": "/styles.css", "status": 200, "sameBytes": true, "sha256": "425693f17657042012c1b0def4b9a54b57a519c83795364410a364e405e88971" },
+    { "file": "login/index.html", "route": "/login/", "status": 200, "sameBytes": true, "sha256": "524077b1c0a902188b33da60d3a0b642786e9706cbe91f701e4053f37f171602" },
+    { "file": "login/login.js", "route": "/login/login.js", "status": 200, "sameBytes": true, "sha256": "680528be5f52a5c14e2f381c7106d1ae78da1ec4cc3f5e278ec3063c3bcd4fd5" },
+    { "file": "register/index.html", "route": "/register/", "status": 200, "sameBytes": true, "sha256": "f335590076a7c32ca4b30654d1b16e0bf33d21bea7e3e555eb87899bb7c74028" },
+    { "file": "register/register.js", "route": "/register/register.js", "status": 200, "sameBytes": true, "sha256": "938c7a5a91d5bec01939ced36dc11a2ff78a9ade8f365778cc8ea8be49a577cf" }
+  ]
+}

@@ -1,0 +1,549 @@
+{
+  "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+  "routeManifest": [
+    {
+      "server": "production",
+      "route": "/",
+      "method": "GET",
+      "status": 302,
+      "location": "/beranda",
+      "type": null
+    },
+    {
+      "server": "production",
+      "route": "/",
+      "method": "HEAD",
+      "status": 302,
+      "location": "/beranda",
+      "type": null
+    },
+    {
+      "server": "production",
+      "route": "/beranda/",
+      "method": "GET",
+      "status": 302,
+      "location": "/beranda",
+      "type": null
+    },
+    {
+      "server": "production",
+      "route": "/beranda/",
+      "method": "HEAD",
+      "status": 302,
+      "location": "/beranda",
+      "type": null
+    },
+    {
+      "server": "production",
+      "route": "/beranda",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/beranda",
+      "method": "HEAD",
+      "status": 200,
+      "location": null,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/index.html",
+      "method": "GET",
+      "status": 404,
+      "location": null,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/index.html",
+      "method": "HEAD",
+      "status": 404,
+      "location": null,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/main.js",
+      "method": "GET",
+      "status": 404,
+      "location": null,
+      "type": "application/json; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/main.js",
+      "method": "HEAD",
+      "status": 404,
+      "location": null,
+      "type": "application/json; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/beranda/index.html",
+      "method": "GET",
+      "status": 404,
+      "location": null,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/beranda/index.html",
+      "method": "HEAD",
+      "status": 404,
+      "location": null,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/.git/config",
+      "method": "GET",
+      "status": 404,
+      "location": null,
+      "type": "application/json; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/.git/config",
+      "method": "HEAD",
+      "status": 404,
+      "location": null,
+      "type": "application/json; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/server/app.mjs",
+      "method": "GET",
+      "status": 404,
+      "location": null,
+      "type": "application/json; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/server/app.mjs",
+      "method": "HEAD",
+      "status": 404,
+      "location": null,
+      "type": "application/json; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/assets/%2e%2e/server/app.mjs",
+      "method": "GET",
+      "status": 404,
+      "location": null,
+      "type": "application/json; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/assets/%2e%2e/server/app.mjs",
+      "method": "HEAD",
+      "status": 404,
+      "location": null,
+      "type": "application/json; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/%00",
+      "method": "GET",
+      "status": 404,
+      "location": null,
+      "type": "application/json; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/%00",
+      "method": "HEAD",
+      "status": 404,
+      "location": null,
+      "type": "application/json; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/%5cserver%5capp.mjs",
+      "method": "GET",
+      "status": 404,
+      "location": null,
+      "type": "application/json; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/%5cserver%5capp.mjs",
+      "method": "HEAD",
+      "status": 404,
+      "location": null,
+      "type": "application/json; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/unknown",
+      "method": "GET",
+      "status": 404,
+      "location": null,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/unknown",
+      "method": "HEAD",
+      "status": 404,
+      "location": null,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/styles.css",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/beranda/beranda.css",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/beranda/beranda.js",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "type": "text/javascript; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/data/course-catalog.json",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "type": "application/json; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/assets/videobelajar-logo.svg",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "type": "image/svg+xml"
+    },
+    {
+      "server": "production",
+      "route": "/login/",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/register/",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/beranda",
+      "method": "POST",
+      "status": 404,
+      "location": null,
+      "type": "application/json; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/beranda",
+      "method": "PUT",
+      "status": 404,
+      "location": null,
+      "type": "application/json; charset=utf-8"
+    },
+    {
+      "server": "harness",
+      "route": "/",
+      "method": "GET",
+      "status": 302,
+      "location": "/beranda",
+      "type": null
+    },
+    {
+      "server": "harness",
+      "route": "/",
+      "method": "HEAD",
+      "status": 302,
+      "location": "/beranda",
+      "type": null
+    },
+    {
+      "server": "harness",
+      "route": "/beranda/",
+      "method": "GET",
+      "status": 302,
+      "location": "/beranda",
+      "type": null
+    },
+    {
+      "server": "harness",
+      "route": "/beranda/",
+      "method": "HEAD",
+      "status": 302,
+      "location": "/beranda",
+      "type": null
+    },
+    {
+      "server": "harness",
+      "route": "/beranda",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "server": "harness",
+      "route": "/beranda",
+      "method": "HEAD",
+      "status": 200,
+      "location": null,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "server": "harness",
+      "route": "/index.html",
+      "method": "GET",
+      "status": 404,
+      "location": null,
+      "type": "text/plain"
+    },
+    {
+      "server": "harness",
+      "route": "/index.html",
+      "method": "HEAD",
+      "status": 404,
+      "location": null,
+      "type": "text/plain"
+    },
+    {
+      "server": "harness",
+      "route": "/main.js",
+      "method": "GET",
+      "status": 404,
+      "location": null,
+      "type": "text/plain"
+    },
+    {
+      "server": "harness",
+      "route": "/main.js",
+      "method": "HEAD",
+      "status": 404,
+      "location": null,
+      "type": "text/plain"
+    },
+    {
+      "server": "harness",
+      "route": "/beranda/index.html",
+      "method": "GET",
+      "status": 404,
+      "location": null,
+      "type": "text/plain"
+    },
+    {
+      "server": "harness",
+      "route": "/beranda/index.html",
+      "method": "HEAD",
+      "status": 404,
+      "location": null,
+      "type": "text/plain"
+    },
+    {
+      "server": "harness",
+      "route": "/.git/config",
+      "method": "GET",
+      "status": 404,
+      "location": null,
+      "type": "text/plain"
+    },
+    {
+      "server": "harness",
+      "route": "/.git/config",
+      "method": "HEAD",
+      "status": 404,
+      "location": null,
+      "type": "text/plain"
+    },
+    {
+      "server": "harness",
+      "route": "/server/app.mjs",
+      "method": "GET",
+      "status": 404,
+      "location": null,
+      "type": "text/plain"
+    },
+    {
+      "server": "harness",
+      "route": "/server/app.mjs",
+      "method": "HEAD",
+      "status": 404,
+      "location": null,
+      "type": "text/plain"
+    },
+    {
+      "server": "harness",
+      "route": "/assets/%2e%2e/server/app.mjs",
+      "method": "GET",
+      "status": 404,
+      "location": null,
+      "type": "text/plain"
+    },
+    {
+      "server": "harness",
+      "route": "/assets/%2e%2e/server/app.mjs",
+      "method": "HEAD",
+      "status": 404,
+      "location": null,
+      "type": "text/plain"
+    },
+    {
+      "server": "harness",
+      "route": "/%00",
+      "method": "GET",
+      "status": 404,
+      "location": null,
+      "type": "text/plain"
+    },
+    {
+      "server": "harness",
+      "route": "/%00",
+      "method": "HEAD",
+      "status": 404,
+      "location": null,
+      "type": "text/plain"
+    },
+    {
+      "server": "harness",
+      "route": "/%5cserver%5capp.mjs",
+      "method": "GET",
+      "status": 404,
+      "location": null,
+      "type": "text/plain"
+    },
+    {
+      "server": "harness",
+      "route": "/%5cserver%5capp.mjs",
+      "method": "HEAD",
+      "status": 404,
+      "location": null,
+      "type": "text/plain"
+    },
+    {
+      "server": "harness",
+      "route": "/unknown",
+      "method": "GET",
+      "status": 404,
+      "location": null,
+      "type": "text/plain"
+    },
+    {
+      "server": "harness",
+      "route": "/unknown",
+      "method": "HEAD",
+      "status": 404,
+      "location": null,
+      "type": "text/plain"
+    },
+    {
+      "server": "harness",
+      "route": "/styles.css",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "server": "harness",
+      "route": "/beranda/beranda.css",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "type": "text/css; charset=utf-8"
+    },
+    {
+      "server": "harness",
+      "route": "/beranda/beranda.js",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "type": "text/javascript; charset=utf-8"
+    },
+    {
+      "server": "harness",
+      "route": "/data/course-catalog.json",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "type": "application/json; charset=utf-8"
+    },
+    {
+      "server": "harness",
+      "route": "/assets/videobelajar-logo.svg",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "type": "image/svg+xml"
+    },
+    {
+      "server": "harness",
+      "route": "/login/",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "server": "harness",
+      "route": "/register/",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "server": "harness",
+      "route": "/beranda",
+      "method": "POST",
+      "status": 404,
+      "location": null,
+      "type": "text/plain"
+    },
+    {
+      "server": "harness",
+      "route": "/beranda",
+      "method": "PUT",
+      "status": 404,
+      "location": null,
+      "type": "text/plain"
+    },
+    {
+      "server": "production",
+      "route": "/api/auth/config",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "type": "application/json; charset=utf-8"
+    },
+    {
+      "server": "production",
+      "route": "/api/session",
+      "method": "GET",
+      "status": 200,
+      "location": null,
+      "type": "application/json; charset=utf-8"
+    }
+  ]
+}

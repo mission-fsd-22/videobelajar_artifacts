@@ -1,0 +1,596 @@
+{
+  "codeCommit": "a1342b0e8d642b616a95d91d882471a33991dbb0",
+  "origin": "http://127.0.0.1:60357",
+  "browser": "161.0.8219.4",
+  "observations": [
+    {
+      "id": "initial-public",
+      "public": true,
+      "readerReturn": false,
+      "requests": [
+        {
+          "method": "GET"
+        },
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        },
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store",
+        "no-store"
+      ],
+      "cspViolations": []
+    },
+    {
+      "id": "demo",
+      "avatar": "demo",
+      "requests": [
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store"
+      ],
+      "cspViolations": []
+    },
+    {
+      "id": "google-precedence-reload-logout",
+      "avatar": "google",
+      "postLogout": false,
+      "demoCleared": true,
+      "requests": [
+        {
+          "method": "GET"
+        },
+        {
+          "method": "GET"
+        },
+        {
+          "method": "GET"
+        },
+        {
+          "method": "GET"
+        },
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        },
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        },
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        },
+        {
+          "method": "POST",
+          "pathname": "/api/logout"
+        },
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        },
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store"
+      ],
+      "cspViolations": []
+    },
+    {
+      "id": "account-ready-/login/",
+      "formReady": true,
+      "requests": [
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        },
+        {
+          "method": "GET",
+          "pathname": "/api/auth/config"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store"
+      ],
+      "cspViolations": []
+    },
+    {
+      "id": "account-guard-/login/",
+      "blocked": true,
+      "requests": [
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store"
+      ],
+      "cspViolations": []
+    },
+    {
+      "id": "account-ready-/register/",
+      "formReady": true,
+      "requests": [
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        },
+        {
+          "method": "GET",
+          "pathname": "/api/auth/config"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store"
+      ],
+      "cspViolations": []
+    },
+    {
+      "id": "account-guard-/register/",
+      "blocked": true,
+      "requests": [
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store"
+      ],
+      "cspViolations": []
+    },
+    {
+      "id": "failed-credential",
+      "retry": true,
+      "requests": [
+        {
+          "method": "GET"
+        },
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        },
+        {
+          "method": "GET",
+          "pathname": "/api/auth/config"
+        },
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        },
+        {
+          "method": "POST",
+          "pathname": "/api/auth/google"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store",
+        "no-store"
+      ],
+      "cspViolations": []
+    },
+    {
+      "id": "verified-credential",
+      "navigated": true,
+      "session": true,
+      "requests": [
+        {
+          "method": "GET"
+        },
+        {
+          "method": "GET"
+        },
+        {
+          "method": "GET"
+        },
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        },
+        {
+          "method": "GET",
+          "pathname": "/api/auth/config"
+        },
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        },
+        {
+          "method": "POST",
+          "pathname": "/api/auth/google"
+        },
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        },
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store"
+      ],
+      "cspViolations": []
+    },
+    {
+      "id": "account-status",
+      "retry": true,
+      "readerError": {
+        "name": "Error",
+        "message": "session"
+      },
+      "requests": [
+        {
+          "method": "GET"
+        },
+        {
+          "method": "GET"
+        },
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        },
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        },
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        },
+        {
+          "method": "GET",
+          "pathname": "/api/auth/config"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store",
+        "no-store",
+        "no-store"
+      ],
+      "cspViolations": []
+    },
+    {
+      "id": "header-status",
+      "errorState": true,
+      "requests": [
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store"
+      ],
+      "cspViolations": []
+    },
+    {
+      "id": "account-json",
+      "retry": true,
+      "readerError": {
+        "name": "SyntaxError",
+        "message": "Expected property name or '}' in JSON at position 1 (line 1 column 2)"
+      },
+      "requests": [
+        {
+          "method": "GET"
+        },
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        },
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store",
+        "no-store"
+      ],
+      "cspViolations": []
+    },
+    {
+      "id": "header-json",
+      "errorState": true,
+      "requests": [
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store"
+      ],
+      "cspViolations": []
+    },
+    {
+      "id": "account-shape",
+      "retry": true,
+      "readerError": {
+        "name": "Error",
+        "message": "session"
+      },
+      "requests": [
+        {
+          "method": "GET"
+        },
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        },
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store",
+        "no-store"
+      ],
+      "cspViolations": []
+    },
+    {
+      "id": "header-shape",
+      "errorState": true,
+      "requests": [
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store"
+      ],
+      "cspViolations": []
+    },
+    {
+      "id": "account-null-shape",
+      "retry": true,
+      "readerError": {
+        "name": "Error",
+        "message": "session"
+      },
+      "requests": [
+        {
+          "method": "GET"
+        },
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        },
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store",
+        "no-store"
+      ],
+      "cspViolations": []
+    },
+    {
+      "id": "header-null-shape",
+      "errorState": true,
+      "requests": [
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store"
+      ],
+      "cspViolations": []
+    },
+    {
+      "id": "account-network",
+      "retry": true,
+      "readerError": {
+        "name": "TypeError",
+        "message": "Failed to fetch"
+      },
+      "requests": [
+        {
+          "method": "GET"
+        },
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        },
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store",
+        "no-store"
+      ],
+      "cspViolations": []
+    },
+    {
+      "id": "header-network",
+      "errorState": true,
+      "requests": [
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store"
+      ],
+      "cspViolations": []
+    },
+    {
+      "id": "404-document",
+      "moduleLoaded": true,
+      "requests": [
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store"
+      ],
+      "cspViolations": []
+    },
+    {
+      "id": "500-document",
+      "moduleLoaded": true,
+      "requests": [
+        {
+          "method": "GET"
+        }
+      ],
+      "apiEvents": [
+        {
+          "method": "GET",
+          "pathname": "/api/session"
+        }
+      ],
+      "cspConsole": [],
+      "fetchOptions": [
+        "no-store"
+      ],
+      "cspViolations": []
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "scenarioId": "invalid-domain-label",
+    "codeCommit": "4e9b17d9d348e4015dc350d974a449dd61b4b7cd",
+    "origin": "http://127.0.0.1:60518",
+    "browser": "Chrome 159.0.8154.113",
+    "route": "/",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "submitMethod": "Subscribe",
+    "alertText": [],
+    "storageObservation": {
+      "before": null,
+      "after": null,
+      "attemptedEmail": "a@b..c",
+      "invalidNoWrite": true
+    },
+    "requestObservation": [],
+    "feedback": "Masukkan alamat email yang valid.",
+    "evidencePaths": [
+      "invalid-domain-label.png"
+    ]
+  },
+  {
+    "scenarioId": "invalid-angle-brackets",
+    "codeCommit": "4e9b17d9d348e4015dc350d974a449dd61b4b7cd",
+    "origin": "http://127.0.0.1:60518",
+    "browser": "Chrome 159.0.8154.113",
+    "route": "/",
+    "accountState": "public",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "submitMethod": "Subscribe",
+    "alertText": [],
+    "storageObservation": {
+      "before": null,
+      "after": null,
+      "attemptedEmail": "<x>@foo.com",
+      "invalidNoWrite": true
+    },
+    "requestObservation": [],
+    "feedback": "Masukkan alamat email yang valid.",
+    "evidencePaths": [
+      "invalid-angle-brackets.png"
+    ]
+  }
+]

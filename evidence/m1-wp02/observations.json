@@ -1,0 +1,389 @@
+{
+  "login-1440": {
+    "url": "http://127.0.0.1:8765/login/",
+    "title": "Masuk | videobelajar",
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1440,
+    "documentHeight": 900,
+    "logo": "/assets/videobelajar-logo.svg",
+    "fields": [
+      {
+        "name": "email",
+        "type": "email",
+        "label": "E-Mail *",
+        "required": true,
+        "value": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "label": "Kata Sandi *",
+        "required": true,
+        "value": ""
+      }
+    ],
+    "links": [
+      {
+        "text": "",
+        "href": "/"
+      },
+      {
+        "text": "Daftar",
+        "href": "/register"
+      }
+    ],
+    "actions": [
+      {
+        "text": "Masuk",
+        "type": "button",
+        "disabled": "true"
+      },
+      {
+        "text": "Masuk dengan Google",
+        "type": "button",
+        "disabled": "true"
+      }
+    ],
+    "assets": [
+      {
+        "src": "/assets/videobelajar-logo.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/eye-off-icon.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/google-icon.svg",
+        "loaded": true
+      }
+    ],
+    "storage": {
+      "local": 0,
+      "session": 0
+    }
+  },
+  "register-1440": {
+    "url": "http://127.0.0.1:8765/register/",
+    "title": "Daftar | videobelajar",
+    "viewport": [
+      1440,
+      900
+    ],
+    "documentWidth": 1425,
+    "documentHeight": 1253,
+    "logo": "/assets/videobelajar-logo.svg",
+    "fields": [
+      {
+        "name": "name",
+        "type": "text",
+        "label": "Nama Lengkap *",
+        "required": true,
+        "value": ""
+      },
+      {
+        "name": "email",
+        "type": "email",
+        "label": "E-Mail *",
+        "required": true,
+        "value": ""
+      },
+      {
+        "name": "gender",
+        "type": "select-one",
+        "label": "Jenis Kelamin *",
+        "required": true,
+        "value": "Wanita",
+        "options": [
+          "Wanita",
+          "Pria"
+        ]
+      },
+      {
+        "name": "phone",
+        "type": "tel",
+        "label": "No. Hp *",
+        "required": true,
+        "value": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "label": "Kata Sandi *",
+        "required": true,
+        "value": ""
+      },
+      {
+        "name": "passwordConfirmation",
+        "type": "password",
+        "label": "Konfirmasi Kata Sandi *",
+        "required": true,
+        "value": ""
+      }
+    ],
+    "links": [
+      {
+        "text": "",
+        "href": "/"
+      },
+      {
+        "text": "Masuk",
+        "href": "/login"
+      }
+    ],
+    "actions": [
+      {
+        "text": "Daftar",
+        "type": "button",
+        "disabled": "true"
+      },
+      {
+        "text": "Daftar dengan Google",
+        "type": "button",
+        "disabled": "true"
+      }
+    ],
+    "assets": [
+      {
+        "src": "/assets/videobelajar-logo.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/indonesia-flag.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/dropdown-arrow.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/eye-off-icon.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/eye-off-icon.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/google-icon.svg",
+        "loaded": true
+      }
+    ],
+    "storage": {
+      "local": 0,
+      "session": 0
+    }
+  },
+  "genderKeyboard-1440": {
+    "value": "Pria",
+    "selectedIndex": 1
+  },
+  "login-390": {
+    "url": "http://127.0.0.1:8765/login/",
+    "title": "Masuk | videobelajar",
+    "viewport": [
+      390,
+      900
+    ],
+    "documentWidth": 390,
+    "documentHeight": 900,
+    "logo": "/assets/videobelajar-logo.svg",
+    "fields": [
+      {
+        "name": "email",
+        "type": "email",
+        "label": "E-Mail *",
+        "required": true,
+        "value": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "label": "Kata Sandi *",
+        "required": true,
+        "value": ""
+      }
+    ],
+    "links": [
+      {
+        "text": "",
+        "href": "/"
+      },
+      {
+        "text": "Daftar",
+        "href": "/register"
+      }
+    ],
+    "actions": [
+      {
+        "text": "Masuk",
+        "type": "button",
+        "disabled": "true"
+      },
+      {
+        "text": "Masuk dengan Google",
+        "type": "button",
+        "disabled": "true"
+      }
+    ],
+    "assets": [
+      {
+        "src": "/assets/videobelajar-logo.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/eye-off-icon.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/google-icon.svg",
+        "loaded": true
+      }
+    ],
+    "storage": {
+      "local": 0,
+      "session": 0
+    }
+  },
+  "register-390": {
+    "url": "http://127.0.0.1:8765/register/",
+    "title": "Daftar | videobelajar",
+    "viewport": [
+      390,
+      900
+    ],
+    "documentWidth": 375,
+    "documentHeight": 1093,
+    "logo": "/assets/videobelajar-logo.svg",
+    "fields": [
+      {
+        "name": "name",
+        "type": "text",
+        "label": "Nama Lengkap *",
+        "required": true,
+        "value": ""
+      },
+      {
+        "name": "email",
+        "type": "email",
+        "label": "E-Mail *",
+        "required": true,
+        "value": ""
+      },
+      {
+        "name": "gender",
+        "type": "select-one",
+        "label": "Jenis Kelamin *",
+        "required": true,
+        "value": "Wanita",
+        "options": [
+          "Wanita",
+          "Pria"
+        ]
+      },
+      {
+        "name": "phone",
+        "type": "tel",
+        "label": "No. Hp *",
+        "required": true,
+        "value": ""
+      },
+      {
+        "name": "password",
+        "type": "password",
+        "label": "Kata Sandi *",
+        "required": true,
+        "value": ""
+      },
+      {
+        "name": "passwordConfirmation",
+        "type": "password",
+        "label": "Konfirmasi Kata Sandi *",
+        "required": true,
+        "value": ""
+      }
+    ],
+    "links": [
+      {
+        "text": "",
+        "href": "/"
+      },
+      {
+        "text": "Masuk",
+        "href": "/login"
+      }
+    ],
+    "actions": [
+      {
+        "text": "Daftar",
+        "type": "button",
+        "disabled": "true"
+      },
+      {
+        "text": "Daftar dengan Google",
+        "type": "button",
+        "disabled": "true"
+      }
+    ],
+    "assets": [
+      {
+        "src": "/assets/videobelajar-logo.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/indonesia-flag.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/dropdown-arrow.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/eye-off-icon.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/eye-off-icon.svg",
+        "loaded": true
+      },
+      {
+        "src": "/assets/google-icon.svg",
+        "loaded": true
+      }
+    ],
+    "storage": {
+      "local": 0,
+      "session": 0
+    }
+  },
+  "genderKeyboard-390": {
+    "value": "Pria",
+    "selectedIndex": 1
+  },
+  "registerSubmit": {
+    "url": "http://127.0.0.1:8765/register/",
+    "storage": [
+      0,
+      0
+    ],
+    "success": false,
+    "formPresent": true
+  },
+  "registerToLogin": "http://127.0.0.1:8765/login/",
+  "loginSubmit": {
+    "url": "http://127.0.0.1:8765/login/",
+    "storage": [
+      0,
+      0
+    ],
+    "success": false,
+    "formPresent": true
+  },
+  "loginToRegister": "http://127.0.0.1:8765/register/",
+  "registerToHome": "http://127.0.0.1:8765/",
+  "homeToLogin": "http://127.0.0.1:8765/login/",
+  "homeToRegister": "http://127.0.0.1:8765/register/"
+}

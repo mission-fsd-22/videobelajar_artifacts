@@ -1,0 +1,8 @@
+
+Running 1 test using 1 worker
+
+(node:24140) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\m4-wp13.spec.cjs:17:1 › WP-13 controlled transition and clean-state matrix (5.5s)
+
+  1 passed (7.0s)

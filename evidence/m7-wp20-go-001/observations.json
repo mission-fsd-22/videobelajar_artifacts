@@ -1,0 +1,165 @@
+{
+  "origin": "http://127.0.0.1:58585",
+  "observations": [
+    {
+      "scenario": "register-empty",
+      "feedback": "Masukkan e-mail yang valid.",
+      "invalid": "true",
+      "saved": {
+        "account": null,
+        "marker": null
+      }
+    },
+    {
+      "scenario": "register-spaces",
+      "feedback": "Masukkan e-mail yang valid.",
+      "invalid": "true",
+      "saved": {
+        "account": null,
+        "marker": null
+      }
+    },
+    {
+      "scenario": "register-missing-at",
+      "feedback": "Masukkan e-mail yang valid.",
+      "invalid": "true",
+      "saved": {
+        "account": null,
+        "marker": null
+      }
+    },
+    {
+      "scenario": "register-missing-dot",
+      "feedback": "Masukkan e-mail yang valid.",
+      "invalid": "true",
+      "saved": {
+        "account": null,
+        "marker": null
+      }
+    },
+    {
+      "scenario": "register-embedded-space",
+      "feedback": "Masukkan e-mail yang valid.",
+      "invalid": "true",
+      "saved": {
+        "account": null,
+        "marker": null
+      }
+    },
+    {
+      "scenario": "register-edge-short",
+      "feedback": "Register Berhasil",
+      "invalid": null,
+      "saved": {
+        "account": "{\"version\":1,\"name\":\"Demo Siswa\",\"email\":\"a@b.c\",\"gender\":\"Wanita\",\"phone\":\"81234567890\",\"password\":\"demo-password\"}",
+        "marker": null
+      }
+    },
+    {
+      "scenario": "register-edge-plus",
+      "feedback": "Register Berhasil",
+      "invalid": null,
+      "saved": {
+        "account": "{\"version\":1,\"name\":\"Demo Siswa\",\"email\":\"a+b@c.d\",\"gender\":\"Wanita\",\"phone\":\"81234567890\",\"password\":\"demo-password\"}",
+        "marker": null
+      }
+    },
+    {
+      "scenario": "register-trimmed",
+      "feedback": "Register Berhasil",
+      "invalid": null,
+      "saved": {
+        "account": "{\"version\":1,\"name\":\"Demo Siswa\",\"email\":\"demo@example.test\",\"gender\":\"Wanita\",\"phone\":\"81234567890\",\"password\":\"demo-password\"}",
+        "marker": null
+      }
+    },
+    {
+      "scenario": "register-overwrite",
+      "accountWrites": 2,
+      "saved": {
+        "account": "{\"version\":1,\"name\":\"Demo Siswa\",\"email\":\"second@example.test\",\"gender\":\"Wanita\",\"phone\":\"81234567890\",\"password\":\"demo-password\"}",
+        "marker": null
+      }
+    },
+    {
+      "scenario": "login-no-record",
+      "feedback": "E-mail atau kata sandi tidak cocok, atau akun demo belum tersedia.",
+      "invalid": null,
+      "saved": {
+        "account": null,
+        "marker": null
+      },
+      "serverSession": {
+        "authenticated": false
+      }
+    },
+    {
+      "scenario": "login-malformed",
+      "feedback": "E-mail atau kata sandi tidak cocok, atau akun demo belum tersedia.",
+      "invalid": null,
+      "saved": {
+        "account": "{",
+        "marker": null
+      },
+      "serverSession": {
+        "authenticated": false
+      }
+    },
+    {
+      "scenario": "login-invalid-record-email",
+      "feedback": "E-mail atau kata sandi tidak cocok, atau akun demo belum tersedia.",
+      "invalid": null,
+      "saved": {
+        "account": "{\"version\":1,\"name\":\"Demo Siswa\",\"email\":\"bad-email\",\"gender\":\"Wanita\",\"phone\":\"81234567890\",\"password\":\"demo-password\"}",
+        "marker": null
+      },
+      "serverSession": {
+        "authenticated": false
+      }
+    },
+    {
+      "scenario": "login-invalid-input",
+      "feedback": "Masukkan e-mail yang valid.",
+      "invalid": "true",
+      "saved": {
+        "account": "{\"version\":1,\"name\":\"Demo Siswa\",\"email\":\"demo@example.test\",\"gender\":\"Wanita\",\"phone\":\"81234567890\",\"password\":\"demo-password\"}",
+        "marker": null
+      },
+      "serverSession": {
+        "authenticated": false
+      }
+    },
+    {
+      "scenario": "login-empty-input",
+      "feedback": "Masukkan e-mail yang valid.",
+      "invalid": "true",
+      "saved": {
+        "account": "{\"version\":1,\"name\":\"Demo Siswa\",\"email\":\"demo@example.test\",\"gender\":\"Wanita\",\"phone\":\"81234567890\",\"password\":\"demo-password\"}",
+        "marker": null
+      },
+      "serverSession": {
+        "authenticated": false
+      }
+    },
+    {
+      "scenario": "login-old-record",
+      "feedback": null,
+      "invalid": null,
+      "saved": {
+        "account": "{\"version\":1,\"name\":\"Demo Siswa\",\"email\":\"demo@example.test\",\"gender\":\"Wanita\",\"phone\":\"81234567890\",\"password\":\"demo-password\"}",
+        "marker": "{\"version\":1,\"email\":\"demo@example.test\"}"
+      },
+      "serverSession": {
+        "authenticated": false
+      }
+    },
+    {
+      "scenario": "storage-denied-/register/",
+      "feedback": "Pendaftaran belum tersimpan. Coba lagi saat penyimpanan browser tersedia."
+    },
+    {
+      "scenario": "storage-denied-/login/",
+      "feedback": "Login belum tersimpan. Coba lagi saat penyimpanan browser tersedia."
+    }
+  ]
+}

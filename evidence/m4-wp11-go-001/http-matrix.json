@@ -1,0 +1,120 @@
+{
+  "ticket": "M4-WP11",
+  "testKind": "isolated HTTP controlled verifier",
+  "nodeVersion": "v24.19.0",
+  "scenarios": [
+    {
+      "scenarioId": "config",
+      "result": "pass",
+      "status": 200,
+      "shape": "{clientId}"
+    },
+    {
+      "scenarioId": "static:/",
+      "result": "pass",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "scenarioId": "static:/login/",
+      "result": "pass",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "scenarioId": "static:/register/",
+      "result": "pass",
+      "status": 200,
+      "type": "text/html; charset=utf-8"
+    },
+    {
+      "scenarioId": "static:/assets/google-icon.svg",
+      "result": "pass",
+      "status": 200,
+      "type": "image/svg+xml"
+    },
+    {
+      "scenarioId": "static:/data/course-catalog.json",
+      "result": "pass",
+      "status": 200,
+      "type": "application/json; charset=utf-8"
+    },
+    {
+      "scenarioId": "static-boundary",
+      "result": "pass",
+      "redirects": 2,
+      "deniedPaths": 4
+    },
+    {
+      "scenarioId": "empty-and-forged",
+      "result": "pass",
+      "statuses": [
+        "false",
+        "false",
+        "false"
+      ]
+    },
+    {
+      "scenarioId": "issue-origin",
+      "result": "pass",
+      "missingOrigin": 403,
+      "hostileOrigin": 403,
+      "verifierCalls": 0
+    },
+    {
+      "scenarioId": "malformed-and-oversized",
+      "result": "pass",
+      "cases": 5,
+      "status": 400,
+      "verifierCalls": 0
+    },
+    {
+      "scenarioId": "verifier-rejections",
+      "result": "pass",
+      "cases": 6,
+      "status": 401,
+      "noSession": true,
+      "audienceBound": true
+    },
+    {
+      "scenarioId": "verified-issue-reload",
+      "result": "pass",
+      "status": 200,
+      "cookie": "opaque; HttpOnly; SameSite=Lax; Path=/; Max-Age=3600; no Secure on loopback HTTP",
+      "reloadAuthenticated": true
+    },
+    {
+      "scenarioId": "logout-origin",
+      "result": "pass",
+      "missingOrigin": 403,
+      "hostileOrigin": 403,
+      "sessionPreserved": true
+    },
+    {
+      "scenarioId": "logout-idempotent",
+      "result": "pass",
+      "status": 200,
+      "revoked": true,
+      "repeatedWithoutSession": 200,
+      "expiredCookie": true
+    },
+    {
+      "scenarioId": "absolute-expiry",
+      "result": "pass",
+      "lifetimeMinutes": 60,
+      "expiredAuthenticated": false
+    },
+    {
+      "scenarioId": "restart-orphan",
+      "result": "pass",
+      "authenticated": false
+    },
+    {
+      "scenarioId": "https-cookie",
+      "result": "pass",
+      "status": 200,
+      "secureAttribute": true
+    }
+  ],
+  "origin": "http://127.0.0.1:54351"
+}

@@ -1,0 +1,9 @@
+
+Running 1 test using 1 worker
+
+(node:11056) Warning: The 'NO_COLOR' env is ignored due to the 'FORCE_COLOR' env being set.
+(Use `node --trace-warnings ...` to show where the warning was created)
+  ok 1 tests\m5-wp17.spec.cjs:24:1 › WP-17 live card metadata contract (53.0s)
+
+  1 passed (55.2s)
+EXIT 0

@@ -1,0 +1,1274 @@
+[
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "headerSource": "server",
+    "origin": "http://127.0.0.1:65183",
+    "browser": "Firefox 162.0.1",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/beranda",
+    "accountState": "public",
+    "scenarioId": "beranda-public-1440",
+    "result": "pass",
+    "status": 200,
+    "policy": "default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; style-src-elem 'self' https://accounts.google.com/gsi/style 'sha256-XK7RzFyLTTNIa7i/q0MboN4v9nTZbxnn4RyrujogKrg='; style-src-attr 'unsafe-hashes' 'sha256-T6AAKdWxO6p6GZVyzGAJDSLhOoPuuoZ6LlqMX153CvM=' 'sha256-2EA12+9d+s6rrc0rkdIjfmjbh6p2o0ZSXs4wbZuk/tA=' 'sha256-mh6g+YvXitWjQBOga+nNJ4fqJC2sJI2lufnzl3By/GY=' 'sha256-lNwrcmxZK+GWWpofi2iadUrafXq9iXdg2vKPMh1zFjM=' 'sha256-/NAzIV0UZjora6la1jgdDN9mQ1erpm0+Y2osWuSlG0Q=' 'sha256-qhuPdMIyitsie5l+rVqi1rLMM5kKX8GH2i6ece7IvkY=' 'sha256-Q/M9yVKJL2fvhvMAcN6A5UDjCQjqxQM5ZL9bwwofeQU='; img-src 'self' data:; connect-src 'self' https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/; form-action 'self'",
+    "violations": [],
+    "failedRequests": [],
+    "resources": [
+      {
+        "resource": "http://127.0.0.1:65183/beranda",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/styles.css",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/header.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/beranda/beranda.css",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/beranda/beranda.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/hero.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/videobelajar-logo.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/menu-icon.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/profile-avatar.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/footer-arrow-right.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/demo-state.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/CTA_Banner.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/api/session",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/data/course-catalog.json",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-03.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-03.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-01.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-01.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-01.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-01.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-02.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-02.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-02.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-02.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-03.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-03.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-04.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-04.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-04.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-04.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-05.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-05.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-05.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-05.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-06.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-06.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-06.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-06.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-07.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-07.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-07.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-07.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-08.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-08.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-08.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-08.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-10.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-10.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/rating-star-full.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/rating-star-half.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/rating-star-empty.svg",
+        "status": 200
+      }
+    ],
+    "consoleFindings": [],
+    "gisAuthAssessed": false
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "headerSource": "server",
+    "origin": "http://127.0.0.1:65183",
+    "browser": "Firefox 162.0.1",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/beranda",
+    "accountState": "demo",
+    "scenarioId": "beranda-demo-1440",
+    "result": "pass",
+    "status": 200,
+    "policy": "default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; style-src-elem 'self' https://accounts.google.com/gsi/style 'sha256-XK7RzFyLTTNIa7i/q0MboN4v9nTZbxnn4RyrujogKrg='; style-src-attr 'unsafe-hashes' 'sha256-T6AAKdWxO6p6GZVyzGAJDSLhOoPuuoZ6LlqMX153CvM=' 'sha256-2EA12+9d+s6rrc0rkdIjfmjbh6p2o0ZSXs4wbZuk/tA=' 'sha256-mh6g+YvXitWjQBOga+nNJ4fqJC2sJI2lufnzl3By/GY=' 'sha256-lNwrcmxZK+GWWpofi2iadUrafXq9iXdg2vKPMh1zFjM=' 'sha256-/NAzIV0UZjora6la1jgdDN9mQ1erpm0+Y2osWuSlG0Q=' 'sha256-qhuPdMIyitsie5l+rVqi1rLMM5kKX8GH2i6ece7IvkY=' 'sha256-Q/M9yVKJL2fvhvMAcN6A5UDjCQjqxQM5ZL9bwwofeQU='; img-src 'self' data:; connect-src 'self' https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/; form-action 'self'",
+    "violations": [],
+    "failedRequests": [],
+    "resources": [
+      {
+        "resource": "http://127.0.0.1:65183/beranda",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/styles.css",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/beranda/beranda.css",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/header.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/beranda/beranda.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/videobelajar-logo.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/footer-arrow-right.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/menu-icon.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/profile-avatar.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/hero.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/CTA_Banner.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/demo-state.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/api/session",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/data/course-catalog.json",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-03.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-03.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-01.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-01.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-01.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-01.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-02.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-02.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-02.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-02.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-03.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-03.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-04.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-04.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-04.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-04.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-05.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-05.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-05.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-05.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-06.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-06.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-06.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-06.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-07.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-07.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-07.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-07.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-08.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-08.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-08.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-08.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-10.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-10.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/rating-star-empty.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/rating-star-half.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/rating-star-full.svg",
+        "status": 200
+      }
+    ],
+    "consoleFindings": [],
+    "gisAuthAssessed": false
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "headerSource": "server",
+    "origin": "http://127.0.0.1:65183",
+    "browser": "Firefox 162.0.1",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/login/",
+    "accountState": "public",
+    "scenarioId": "login-public-1440",
+    "result": "pass",
+    "status": 200,
+    "policy": "default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; style-src-elem 'self' https://accounts.google.com/gsi/style 'sha256-XK7RzFyLTTNIa7i/q0MboN4v9nTZbxnn4RyrujogKrg='; style-src-attr 'unsafe-hashes' 'sha256-T6AAKdWxO6p6GZVyzGAJDSLhOoPuuoZ6LlqMX153CvM=' 'sha256-2EA12+9d+s6rrc0rkdIjfmjbh6p2o0ZSXs4wbZuk/tA=' 'sha256-mh6g+YvXitWjQBOga+nNJ4fqJC2sJI2lufnzl3By/GY=' 'sha256-lNwrcmxZK+GWWpofi2iadUrafXq9iXdg2vKPMh1zFjM=' 'sha256-/NAzIV0UZjora6la1jgdDN9mQ1erpm0+Y2osWuSlG0Q=' 'sha256-qhuPdMIyitsie5l+rVqi1rLMM5kKX8GH2i6ece7IvkY=' 'sha256-Q/M9yVKJL2fvhvMAcN6A5UDjCQjqxQM5ZL9bwwofeQU='; img-src 'self' data:; connect-src 'self' https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/; form-action 'self'",
+    "violations": [],
+    "failedRequests": [],
+    "resources": [
+      {
+        "resource": "http://127.0.0.1:65183/login/",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/styles.css",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/beranda/beranda.css",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/header.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/login/login.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/eye-off-icon.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/videobelajar-logo.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/demo-state.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/account-auth.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/api/session",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/api/auth/config",
+        "status": 200
+      },
+      {
+        "resource": "https://accounts.google.com/gsi/client",
+        "status": 200
+      },
+      {
+        "resource": "https://accounts.google.com/gsi/style",
+        "status": 200
+      },
+      {
+        "resource": "https://accounts.google.com/gsi/button",
+        "status": 403
+      },
+      {
+        "resource": "https://ssl.gstatic.com/_/gsi/_/js/k=gsi.gsi.id.XGY5LfOL0fQ.O/am=AAAAAAAIA5h0UQ/d=1/rs=AF0KOtWqwgchSX0zXXHM1h2sOTgtmSfJnw/m=credential_button_library",
+        "status": 200
+      }
+    ],
+    "consoleFindings": [],
+    "gisAuthAssessed": false
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "headerSource": "server",
+    "origin": "http://127.0.0.1:65183",
+    "browser": "Firefox 162.0.1",
+    "viewport": {
+      "width": 1440,
+      "height": 900
+    },
+    "route": "/register/",
+    "accountState": "public",
+    "scenarioId": "register-public-1440",
+    "result": "pass",
+    "status": 200,
+    "policy": "default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; style-src-elem 'self' https://accounts.google.com/gsi/style 'sha256-XK7RzFyLTTNIa7i/q0MboN4v9nTZbxnn4RyrujogKrg='; style-src-attr 'unsafe-hashes' 'sha256-T6AAKdWxO6p6GZVyzGAJDSLhOoPuuoZ6LlqMX153CvM=' 'sha256-2EA12+9d+s6rrc0rkdIjfmjbh6p2o0ZSXs4wbZuk/tA=' 'sha256-mh6g+YvXitWjQBOga+nNJ4fqJC2sJI2lufnzl3By/GY=' 'sha256-lNwrcmxZK+GWWpofi2iadUrafXq9iXdg2vKPMh1zFjM=' 'sha256-/NAzIV0UZjora6la1jgdDN9mQ1erpm0+Y2osWuSlG0Q=' 'sha256-qhuPdMIyitsie5l+rVqi1rLMM5kKX8GH2i6ece7IvkY=' 'sha256-Q/M9yVKJL2fvhvMAcN6A5UDjCQjqxQM5ZL9bwwofeQU='; img-src 'self' data:; connect-src 'self' https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/; form-action 'self'",
+    "violations": [],
+    "failedRequests": [],
+    "resources": [
+      {
+        "resource": "http://127.0.0.1:65183/register/",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/styles.css",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/header.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/beranda/beranda.css",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/register/register.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/indonesia-flag.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/videobelajar-logo.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/dropdown-arrow.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/eye-off-icon.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/demo-state.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/account-auth.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/api/session",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/api/auth/config",
+        "status": 200
+      },
+      {
+        "resource": "https://accounts.google.com/gsi/client",
+        "status": 200
+      },
+      {
+        "resource": "https://accounts.google.com/gsi/style",
+        "status": 200
+      },
+      {
+        "resource": "https://accounts.google.com/gsi/button",
+        "status": 403
+      },
+      {
+        "resource": "https://ssl.gstatic.com/_/gsi/_/js/k=gsi.gsi.id.XGY5LfOL0fQ.O/am=AAAAAAAIA5h0UQ/d=1/rs=AF0KOtWqwgchSX0zXXHM1h2sOTgtmSfJnw/m=credential_button_library",
+        "status": 200
+      },
+      {
+        "resource": "https://ssl.gstatic.com/_/gsi/_/ss/k=gsi.gsi.NKz8ICxkOG0.L.F4.O/am=AAAAAAIIA5h0UQ/d=1/rs=AF0KOtXU9fg2BdjxhrqlT46w0ljOzeszRg/m=credential_button_library",
+        "status": 200
+      }
+    ],
+    "consoleFindings": [
+      {
+        "kind": "gis-controlled-client"
+      }
+    ],
+    "gisAuthAssessed": false
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "headerSource": "server",
+    "origin": "http://127.0.0.1:65183",
+    "browser": "Firefox 162.0.1",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/beranda",
+    "accountState": "public",
+    "scenarioId": "beranda-public-390",
+    "result": "pass",
+    "status": 200,
+    "policy": "default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; style-src-elem 'self' https://accounts.google.com/gsi/style 'sha256-XK7RzFyLTTNIa7i/q0MboN4v9nTZbxnn4RyrujogKrg='; style-src-attr 'unsafe-hashes' 'sha256-T6AAKdWxO6p6GZVyzGAJDSLhOoPuuoZ6LlqMX153CvM=' 'sha256-2EA12+9d+s6rrc0rkdIjfmjbh6p2o0ZSXs4wbZuk/tA=' 'sha256-mh6g+YvXitWjQBOga+nNJ4fqJC2sJI2lufnzl3By/GY=' 'sha256-lNwrcmxZK+GWWpofi2iadUrafXq9iXdg2vKPMh1zFjM=' 'sha256-/NAzIV0UZjora6la1jgdDN9mQ1erpm0+Y2osWuSlG0Q=' 'sha256-qhuPdMIyitsie5l+rVqi1rLMM5kKX8GH2i6ece7IvkY=' 'sha256-Q/M9yVKJL2fvhvMAcN6A5UDjCQjqxQM5ZL9bwwofeQU='; img-src 'self' data:; connect-src 'self' https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/; form-action 'self'",
+    "violations": [],
+    "failedRequests": [],
+    "resources": [
+      {
+        "resource": "http://127.0.0.1:65183/beranda",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/styles.css",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/beranda/beranda.css",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/header.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/beranda/beranda.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/hero.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/menu-icon.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/videobelajar-logo.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/profile-avatar.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/footer-arrow-right.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/CTA_Banner.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/demo-state.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/api/session",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/data/course-catalog.json",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-03.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-03.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-01.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-01.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-01.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-01.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-02.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-02.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-02.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-02.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-03.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-03.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-04.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-04.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-04.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-04.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-05.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-05.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-05.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-05.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-06.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-06.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-06.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-06.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-07.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-07.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-07.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-07.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-08.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-08.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-08.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-08.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-10.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-10.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/rating-star-full.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/rating-star-empty.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/rating-star-half.svg",
+        "status": 200
+      }
+    ],
+    "consoleFindings": [],
+    "gisAuthAssessed": false
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "headerSource": "server",
+    "origin": "http://127.0.0.1:65183",
+    "browser": "Firefox 162.0.1",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/beranda",
+    "accountState": "demo",
+    "scenarioId": "beranda-demo-390",
+    "result": "pass",
+    "status": 200,
+    "policy": "default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; style-src-elem 'self' https://accounts.google.com/gsi/style 'sha256-XK7RzFyLTTNIa7i/q0MboN4v9nTZbxnn4RyrujogKrg='; style-src-attr 'unsafe-hashes' 'sha256-T6AAKdWxO6p6GZVyzGAJDSLhOoPuuoZ6LlqMX153CvM=' 'sha256-2EA12+9d+s6rrc0rkdIjfmjbh6p2o0ZSXs4wbZuk/tA=' 'sha256-mh6g+YvXitWjQBOga+nNJ4fqJC2sJI2lufnzl3By/GY=' 'sha256-lNwrcmxZK+GWWpofi2iadUrafXq9iXdg2vKPMh1zFjM=' 'sha256-/NAzIV0UZjora6la1jgdDN9mQ1erpm0+Y2osWuSlG0Q=' 'sha256-qhuPdMIyitsie5l+rVqi1rLMM5kKX8GH2i6ece7IvkY=' 'sha256-Q/M9yVKJL2fvhvMAcN6A5UDjCQjqxQM5ZL9bwwofeQU='; img-src 'self' data:; connect-src 'self' https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/; form-action 'self'",
+    "violations": [],
+    "failedRequests": [],
+    "resources": [
+      {
+        "resource": "http://127.0.0.1:65183/beranda",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/styles.css",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/beranda/beranda.css",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/header.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/beranda/beranda.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/hero.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/menu-icon.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/videobelajar-logo.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/footer-arrow-right.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/profile-avatar.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/demo-state.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/CTA_Banner.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/api/session",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/data/course-catalog.json",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-03.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-03.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-01.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-01.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-01.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-01.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-02.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-02.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-02.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-02.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-03.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-03.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-04.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-04.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-04.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-04.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-05.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-05.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-05.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-05.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-06.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-06.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-06.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-06.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-07.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-07.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-07.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-07.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-08.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-08.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-08.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/instructor-avatar-08.png",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-10.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/course-cover-10.jpg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/rating-star-half.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/rating-star-empty.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/rating-star-full.svg",
+        "status": 200
+      }
+    ],
+    "consoleFindings": [],
+    "gisAuthAssessed": false
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "headerSource": "server",
+    "origin": "http://127.0.0.1:65183",
+    "browser": "Firefox 162.0.1",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/login/",
+    "accountState": "public",
+    "scenarioId": "login-public-390",
+    "result": "pass",
+    "status": 200,
+    "policy": "default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; style-src-elem 'self' https://accounts.google.com/gsi/style 'sha256-XK7RzFyLTTNIa7i/q0MboN4v9nTZbxnn4RyrujogKrg='; style-src-attr 'unsafe-hashes' 'sha256-T6AAKdWxO6p6GZVyzGAJDSLhOoPuuoZ6LlqMX153CvM=' 'sha256-2EA12+9d+s6rrc0rkdIjfmjbh6p2o0ZSXs4wbZuk/tA=' 'sha256-mh6g+YvXitWjQBOga+nNJ4fqJC2sJI2lufnzl3By/GY=' 'sha256-lNwrcmxZK+GWWpofi2iadUrafXq9iXdg2vKPMh1zFjM=' 'sha256-/NAzIV0UZjora6la1jgdDN9mQ1erpm0+Y2osWuSlG0Q=' 'sha256-qhuPdMIyitsie5l+rVqi1rLMM5kKX8GH2i6ece7IvkY=' 'sha256-Q/M9yVKJL2fvhvMAcN6A5UDjCQjqxQM5ZL9bwwofeQU='; img-src 'self' data:; connect-src 'self' https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/; form-action 'self'",
+    "violations": [],
+    "failedRequests": [],
+    "resources": [
+      {
+        "resource": "http://127.0.0.1:65183/login/",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/styles.css",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/header.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/beranda/beranda.css",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/login/login.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/videobelajar-logo.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/eye-off-icon.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/demo-state.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/account-auth.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/api/session",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/api/auth/config",
+        "status": 200
+      },
+      {
+        "resource": "https://accounts.google.com/gsi/client",
+        "status": 200
+      },
+      {
+        "resource": "https://accounts.google.com/gsi/style",
+        "status": 200
+      },
+      {
+        "resource": "https://accounts.google.com/gsi/button",
+        "status": 403
+      },
+      {
+        "resource": "https://ssl.gstatic.com/_/gsi/_/js/k=gsi.gsi.id.XGY5LfOL0fQ.O/am=AAAAAAAIA5h2UQ/d=1/rs=AF0KOtVajFJs4B79ydw4FK8C7aNad67BZg/m=credential_button_library",
+        "status": 200
+      },
+      {
+        "resource": "https://ssl.gstatic.com/_/gsi/_/ss/k=gsi.gsi.NKz8ICxkOG0.L.F4.O/am=AAAAAAIIA5h2UQ/d=1/rs=AF0KOtXUmjnGffLIE1XBsyqJ0Ji5rhQqhg/m=credential_button_library",
+        "status": 200
+      }
+    ],
+    "consoleFindings": [
+      {
+        "kind": "gis-controlled-client"
+      }
+    ],
+    "gisAuthAssessed": false
+  },
+  {
+    "codeCommit": "4df38b6d9cf5f8ceb019fe528c44ae091bfd2e1f",
+    "headerSource": "server",
+    "origin": "http://127.0.0.1:65183",
+    "browser": "Firefox 162.0.1",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "route": "/register/",
+    "accountState": "public",
+    "scenarioId": "register-public-390",
+    "result": "pass",
+    "status": 200,
+    "policy": "default-src 'self'; base-uri 'self'; object-src 'none'; script-src 'self' https://accounts.google.com/gsi/client; style-src-elem 'self' https://accounts.google.com/gsi/style 'sha256-XK7RzFyLTTNIa7i/q0MboN4v9nTZbxnn4RyrujogKrg='; style-src-attr 'unsafe-hashes' 'sha256-T6AAKdWxO6p6GZVyzGAJDSLhOoPuuoZ6LlqMX153CvM=' 'sha256-2EA12+9d+s6rrc0rkdIjfmjbh6p2o0ZSXs4wbZuk/tA=' 'sha256-mh6g+YvXitWjQBOga+nNJ4fqJC2sJI2lufnzl3By/GY=' 'sha256-lNwrcmxZK+GWWpofi2iadUrafXq9iXdg2vKPMh1zFjM=' 'sha256-/NAzIV0UZjora6la1jgdDN9mQ1erpm0+Y2osWuSlG0Q=' 'sha256-qhuPdMIyitsie5l+rVqi1rLMM5kKX8GH2i6ece7IvkY=' 'sha256-Q/M9yVKJL2fvhvMAcN6A5UDjCQjqxQM5ZL9bwwofeQU='; img-src 'self' data:; connect-src 'self' https://accounts.google.com/gsi/; frame-src https://accounts.google.com/gsi/; form-action 'self'",
+    "violations": [],
+    "failedRequests": [],
+    "resources": [
+      {
+        "resource": "http://127.0.0.1:65183/register/",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/styles.css",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/beranda/beranda.css",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/register/register.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/header.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/videobelajar-logo.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/indonesia-flag.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/dropdown-arrow.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/assets/eye-off-icon.svg",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/account-auth.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/demo-state.js",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/api/session",
+        "status": 200
+      },
+      {
+        "resource": "http://127.0.0.1:65183/api/auth/config",
+        "status": 200
+      },
+      {
+        "resource": "https://accounts.google.com/gsi/client",
+        "status": 200
+      },
+      {
+        "resource": "https://accounts.google.com/gsi/style",
+        "status": 200
+      },
+      {
+        "resource": "https://accounts.google.com/gsi/button",
+        "status": 403
+      },
+      {
+        "resource": "https://ssl.gstatic.com/_/gsi/_/ss/k=gsi.gsi.NKz8ICxkOG0.L.F4.O/am=AAAAAAIIA5h0UQ/d=1/rs=AF0KOtXU9fg2BdjxhrqlT46w0ljOzeszRg/m=credential_button_library",
+        "status": 200
+      },
+      {
+        "resource": "https://ssl.gstatic.com/_/gsi/_/js/k=gsi.gsi.id.XGY5LfOL0fQ.O/am=AAAAAAAIA5h0UQ/d=1/rs=AF0KOtWqwgchSX0zXXHM1h2sOTgtmSfJnw/m=credential_button_library",
+        "status": 200
+      }
+    ],
+    "consoleFindings": [
+      {
+        "kind": "gis-controlled-client"
+      }
+    ],
+    "gisAuthAssessed": false
+  }
+]

@@ -1,0 +1,1810 @@
+{
+  "desktop": {
+    "initial": {
+      "tabs": [
+        {
+          "id": "semua-kelas",
+          "pressed": "true",
+          "current": "true"
+        },
+        {
+          "id": "pemasaran",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "desain",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "pengembangan-diri",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "bisnis",
+          "pressed": "false",
+          "current": "false"
+        }
+      ],
+      "cards": [
+        {
+          "id": "course-01",
+          "kategori": "pemasaran",
+          "mobileOrder": 3
+        },
+        {
+          "id": "course-02",
+          "kategori": "desain",
+          "mobileOrder": 2
+        },
+        {
+          "id": "course-03",
+          "kategori": "pengembangan-diri",
+          "mobileOrder": 1
+        },
+        {
+          "id": "course-04",
+          "kategori": "bisnis",
+          "mobileOrder": 6
+        },
+        {
+          "id": "course-05",
+          "kategori": "pemasaran",
+          "mobileOrder": 4
+        },
+        {
+          "id": "course-06",
+          "kategori": "desain",
+          "mobileOrder": 5
+        },
+        {
+          "id": "course-07",
+          "kategori": "pengembangan-diri",
+          "mobileOrder": 9
+        },
+        {
+          "id": "course-08",
+          "kategori": "bisnis",
+          "mobileOrder": 8
+        },
+        {
+          "id": "course-09",
+          "kategori": "pemasaran",
+          "mobileOrder": 7
+        }
+      ],
+      "visible": [
+        "course-01",
+        "course-02",
+        "course-03",
+        "course-04",
+        "course-05",
+        "course-06",
+        "course-07",
+        "course-08",
+        "course-09"
+      ],
+      "status": "",
+      "width": 1425,
+      "viewport": 1440
+    },
+    "categories": {
+      "pemasaran": {
+        "tabs": [
+          {
+            "id": "semua-kelas",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "pemasaran",
+            "pressed": "true",
+            "current": "true"
+          },
+          {
+            "id": "desain",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "pengembangan-diri",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "bisnis",
+            "pressed": "false",
+            "current": "false"
+          }
+        ],
+        "cards": [
+          {
+            "id": "course-01",
+            "kategori": "pemasaran",
+            "mobileOrder": 3
+          },
+          {
+            "id": "course-05",
+            "kategori": "pemasaran",
+            "mobileOrder": 4
+          },
+          {
+            "id": "course-09",
+            "kategori": "pemasaran",
+            "mobileOrder": 7
+          }
+        ],
+        "visible": [
+          "course-01",
+          "course-05",
+          "course-09"
+        ],
+        "status": "",
+        "width": 1425,
+        "viewport": 1440
+      },
+      "desain": {
+        "tabs": [
+          {
+            "id": "semua-kelas",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "pemasaran",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "desain",
+            "pressed": "true",
+            "current": "true"
+          },
+          {
+            "id": "pengembangan-diri",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "bisnis",
+            "pressed": "false",
+            "current": "false"
+          }
+        ],
+        "cards": [
+          {
+            "id": "course-02",
+            "kategori": "desain",
+            "mobileOrder": 2
+          },
+          {
+            "id": "course-06",
+            "kategori": "desain",
+            "mobileOrder": 5
+          }
+        ],
+        "visible": [
+          "course-02",
+          "course-06"
+        ],
+        "status": "",
+        "width": 1425,
+        "viewport": 1440
+      },
+      "pengembangan-diri": {
+        "tabs": [
+          {
+            "id": "semua-kelas",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "pemasaran",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "desain",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "pengembangan-diri",
+            "pressed": "true",
+            "current": "true"
+          },
+          {
+            "id": "bisnis",
+            "pressed": "false",
+            "current": "false"
+          }
+        ],
+        "cards": [
+          {
+            "id": "course-03",
+            "kategori": "pengembangan-diri",
+            "mobileOrder": 1
+          },
+          {
+            "id": "course-07",
+            "kategori": "pengembangan-diri",
+            "mobileOrder": 9
+          }
+        ],
+        "visible": [
+          "course-03",
+          "course-07"
+        ],
+        "status": "",
+        "width": 1425,
+        "viewport": 1440
+      },
+      "bisnis": {
+        "tabs": [
+          {
+            "id": "semua-kelas",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "pemasaran",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "desain",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "pengembangan-diri",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "bisnis",
+            "pressed": "true",
+            "current": "true"
+          }
+        ],
+        "cards": [
+          {
+            "id": "course-04",
+            "kategori": "bisnis",
+            "mobileOrder": 6
+          },
+          {
+            "id": "course-08",
+            "kategori": "bisnis",
+            "mobileOrder": 8
+          }
+        ],
+        "visible": [
+          "course-04",
+          "course-08"
+        ],
+        "status": "",
+        "width": 1425,
+        "viewport": 1440
+      }
+    },
+    "sourceBefore": {
+      "categories": [
+        {
+          "id": "semua-kelas",
+          "label": "Semua Kelas"
+        },
+        {
+          "id": "pemasaran",
+          "label": "Pemasaran"
+        },
+        {
+          "id": "desain",
+          "label": "Desain"
+        },
+        {
+          "id": "pengembangan-diri",
+          "label": "Pengembangan Diri"
+        },
+        {
+          "id": "bisnis",
+          "label": "Bisnis"
+        }
+      ],
+      "courses": [
+        {
+          "id": "course-01",
+          "kategori": "pemasaran",
+          "mobileOrder": 3,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-03.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-01.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-02",
+          "kategori": "desain",
+          "mobileOrder": 2,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-01.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-02.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-03",
+          "kategori": "pengembangan-diri",
+          "mobileOrder": 1,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-02.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-03.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-04",
+          "kategori": "bisnis",
+          "mobileOrder": 6,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-04.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-04.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-05",
+          "kategori": "pemasaran",
+          "mobileOrder": 4,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-05.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-05.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-06",
+          "kategori": "desain",
+          "mobileOrder": 5,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-06.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-06.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-07",
+          "kategori": "pengembangan-diri",
+          "mobileOrder": 9,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-07.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-07.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-08",
+          "kategori": "bisnis",
+          "mobileOrder": 8,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-08.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-08.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-09",
+          "kategori": "pemasaran",
+          "mobileOrder": 7,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-10.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-03.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        }
+      ],
+      "cardIds": [
+        "course-01",
+        "course-02",
+        "course-03",
+        "course-04",
+        "course-05",
+        "course-06",
+        "course-07",
+        "course-08",
+        "course-09"
+      ]
+    },
+    "selectedCapture": {
+      "tabs": [
+        {
+          "id": "semua-kelas",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "pemasaran",
+          "pressed": "true",
+          "current": "true"
+        },
+        {
+          "id": "desain",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "pengembangan-diri",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "bisnis",
+          "pressed": "false",
+          "current": "false"
+        }
+      ],
+      "cards": [
+        {
+          "id": "course-01",
+          "kategori": "pemasaran",
+          "mobileOrder": 3
+        },
+        {
+          "id": "course-05",
+          "kategori": "pemasaran",
+          "mobileOrder": 4
+        },
+        {
+          "id": "course-09",
+          "kategori": "pemasaran",
+          "mobileOrder": 7
+        }
+      ],
+      "visible": [
+        "course-01",
+        "course-05",
+        "course-09"
+      ],
+      "status": "",
+      "width": 1425,
+      "viewport": 1440
+    },
+    "restored": {
+      "tabs": [
+        {
+          "id": "semua-kelas",
+          "pressed": "true",
+          "current": "true"
+        },
+        {
+          "id": "pemasaran",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "desain",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "pengembangan-diri",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "bisnis",
+          "pressed": "false",
+          "current": "false"
+        }
+      ],
+      "cards": [
+        {
+          "id": "course-01",
+          "kategori": "pemasaran",
+          "mobileOrder": 3
+        },
+        {
+          "id": "course-02",
+          "kategori": "desain",
+          "mobileOrder": 2
+        },
+        {
+          "id": "course-03",
+          "kategori": "pengembangan-diri",
+          "mobileOrder": 1
+        },
+        {
+          "id": "course-04",
+          "kategori": "bisnis",
+          "mobileOrder": 6
+        },
+        {
+          "id": "course-05",
+          "kategori": "pemasaran",
+          "mobileOrder": 4
+        },
+        {
+          "id": "course-06",
+          "kategori": "desain",
+          "mobileOrder": 5
+        },
+        {
+          "id": "course-07",
+          "kategori": "pengembangan-diri",
+          "mobileOrder": 9
+        },
+        {
+          "id": "course-08",
+          "kategori": "bisnis",
+          "mobileOrder": 8
+        },
+        {
+          "id": "course-09",
+          "kategori": "pemasaran",
+          "mobileOrder": 7
+        }
+      ],
+      "visible": [
+        "course-01",
+        "course-02",
+        "course-03",
+        "course-04",
+        "course-05",
+        "course-06",
+        "course-07",
+        "course-08",
+        "course-09"
+      ],
+      "status": "",
+      "width": 1425,
+      "viewport": 1440
+    },
+    "keyboard": {
+      "tabs": [
+        {
+          "id": "semua-kelas",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "pemasaran",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "desain",
+          "pressed": "true",
+          "current": "true"
+        },
+        {
+          "id": "pengembangan-diri",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "bisnis",
+          "pressed": "false",
+          "current": "false"
+        }
+      ],
+      "cards": [
+        {
+          "id": "course-02",
+          "kategori": "desain",
+          "mobileOrder": 2
+        },
+        {
+          "id": "course-06",
+          "kategori": "desain",
+          "mobileOrder": 5
+        }
+      ],
+      "visible": [
+        "course-02",
+        "course-06"
+      ],
+      "status": "",
+      "focused": "desain",
+      "width": 1425,
+      "viewport": 1440
+    },
+    "unknown": {
+      "tabs": [
+        {
+          "id": "semua-kelas",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "pemasaran",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "unknown",
+          "pressed": "true",
+          "current": "true"
+        },
+        {
+          "id": "pengembangan-diri",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "bisnis",
+          "pressed": "false",
+          "current": "false"
+        }
+      ],
+      "cards": [
+        {
+          "id": "course-02",
+          "kategori": "desain",
+          "mobileOrder": 2
+        },
+        {
+          "id": "course-06",
+          "kategori": "desain",
+          "mobileOrder": 5
+        }
+      ],
+      "visible": [
+        "course-02",
+        "course-06"
+      ],
+      "status": "",
+      "focused": "unknown",
+      "width": 1425,
+      "viewport": 1440
+    },
+    "sourceAfter": {
+      "categories": [
+        {
+          "id": "semua-kelas",
+          "label": "Semua Kelas"
+        },
+        {
+          "id": "pemasaran",
+          "label": "Pemasaran"
+        },
+        {
+          "id": "desain",
+          "label": "Desain"
+        },
+        {
+          "id": "pengembangan-diri",
+          "label": "Pengembangan Diri"
+        },
+        {
+          "id": "bisnis",
+          "label": "Bisnis"
+        }
+      ],
+      "courses": [
+        {
+          "id": "course-01",
+          "kategori": "pemasaran",
+          "mobileOrder": 3,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-03.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-01.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-02",
+          "kategori": "desain",
+          "mobileOrder": 2,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-01.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-02.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-03",
+          "kategori": "pengembangan-diri",
+          "mobileOrder": 1,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-02.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-03.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-04",
+          "kategori": "bisnis",
+          "mobileOrder": 6,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-04.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-04.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-05",
+          "kategori": "pemasaran",
+          "mobileOrder": 4,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-05.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-05.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-06",
+          "kategori": "desain",
+          "mobileOrder": 5,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-06.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-06.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-07",
+          "kategori": "pengembangan-diri",
+          "mobileOrder": 9,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-07.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-07.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-08",
+          "kategori": "bisnis",
+          "mobileOrder": 8,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-08.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-08.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-09",
+          "kategori": "pemasaran",
+          "mobileOrder": 7,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-10.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-03.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        }
+      ],
+      "cardIds": [
+        "course-01",
+        "course-02",
+        "course-03",
+        "course-04",
+        "course-05",
+        "course-06",
+        "course-07",
+        "course-08",
+        "course-09"
+      ]
+    }
+  },
+  "mobile": {
+    "initial": {
+      "tabs": [
+        {
+          "id": "semua-kelas",
+          "pressed": "true",
+          "current": "true"
+        },
+        {
+          "id": "pemasaran",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "desain",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "pengembangan-diri",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "bisnis",
+          "pressed": "false",
+          "current": "false"
+        }
+      ],
+      "cards": [
+        {
+          "id": "course-01",
+          "kategori": "pemasaran",
+          "mobileOrder": 3
+        },
+        {
+          "id": "course-02",
+          "kategori": "desain",
+          "mobileOrder": 2
+        },
+        {
+          "id": "course-03",
+          "kategori": "pengembangan-diri",
+          "mobileOrder": 1
+        },
+        {
+          "id": "course-04",
+          "kategori": "bisnis",
+          "mobileOrder": 6
+        },
+        {
+          "id": "course-05",
+          "kategori": "pemasaran",
+          "mobileOrder": 4
+        },
+        {
+          "id": "course-06",
+          "kategori": "desain",
+          "mobileOrder": 5
+        },
+        {
+          "id": "course-07",
+          "kategori": "pengembangan-diri",
+          "mobileOrder": 9
+        },
+        {
+          "id": "course-08",
+          "kategori": "bisnis",
+          "mobileOrder": 8
+        },
+        {
+          "id": "course-09",
+          "kategori": "pemasaran",
+          "mobileOrder": 7
+        }
+      ],
+      "visible": [
+        "course-03",
+        "course-02",
+        "course-01",
+        "course-05",
+        "course-06",
+        "course-04",
+        "course-09",
+        "course-08",
+        "course-07"
+      ],
+      "status": "",
+      "width": 375,
+      "viewport": 390
+    },
+    "categories": {
+      "pemasaran": {
+        "tabs": [
+          {
+            "id": "semua-kelas",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "pemasaran",
+            "pressed": "true",
+            "current": "true"
+          },
+          {
+            "id": "desain",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "pengembangan-diri",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "bisnis",
+            "pressed": "false",
+            "current": "false"
+          }
+        ],
+        "cards": [
+          {
+            "id": "course-01",
+            "kategori": "pemasaran",
+            "mobileOrder": 3
+          },
+          {
+            "id": "course-05",
+            "kategori": "pemasaran",
+            "mobileOrder": 4
+          },
+          {
+            "id": "course-09",
+            "kategori": "pemasaran",
+            "mobileOrder": 7
+          }
+        ],
+        "visible": [
+          "course-01",
+          "course-05",
+          "course-09"
+        ],
+        "status": "",
+        "width": 375,
+        "viewport": 390
+      },
+      "desain": {
+        "tabs": [
+          {
+            "id": "semua-kelas",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "pemasaran",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "desain",
+            "pressed": "true",
+            "current": "true"
+          },
+          {
+            "id": "pengembangan-diri",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "bisnis",
+            "pressed": "false",
+            "current": "false"
+          }
+        ],
+        "cards": [
+          {
+            "id": "course-02",
+            "kategori": "desain",
+            "mobileOrder": 2
+          },
+          {
+            "id": "course-06",
+            "kategori": "desain",
+            "mobileOrder": 5
+          }
+        ],
+        "visible": [
+          "course-02",
+          "course-06"
+        ],
+        "status": "",
+        "width": 375,
+        "viewport": 390
+      },
+      "pengembangan-diri": {
+        "tabs": [
+          {
+            "id": "semua-kelas",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "pemasaran",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "desain",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "pengembangan-diri",
+            "pressed": "true",
+            "current": "true"
+          },
+          {
+            "id": "bisnis",
+            "pressed": "false",
+            "current": "false"
+          }
+        ],
+        "cards": [
+          {
+            "id": "course-03",
+            "kategori": "pengembangan-diri",
+            "mobileOrder": 1
+          },
+          {
+            "id": "course-07",
+            "kategori": "pengembangan-diri",
+            "mobileOrder": 9
+          }
+        ],
+        "visible": [
+          "course-03",
+          "course-07"
+        ],
+        "status": "",
+        "width": 375,
+        "viewport": 390
+      },
+      "bisnis": {
+        "tabs": [
+          {
+            "id": "semua-kelas",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "pemasaran",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "desain",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "pengembangan-diri",
+            "pressed": "false",
+            "current": "false"
+          },
+          {
+            "id": "bisnis",
+            "pressed": "true",
+            "current": "true"
+          }
+        ],
+        "cards": [
+          {
+            "id": "course-04",
+            "kategori": "bisnis",
+            "mobileOrder": 6
+          },
+          {
+            "id": "course-08",
+            "kategori": "bisnis",
+            "mobileOrder": 8
+          }
+        ],
+        "visible": [
+          "course-04",
+          "course-08"
+        ],
+        "status": "",
+        "width": 375,
+        "viewport": 390
+      }
+    },
+    "sourceBefore": {
+      "categories": [
+        {
+          "id": "semua-kelas",
+          "label": "Semua Kelas"
+        },
+        {
+          "id": "pemasaran",
+          "label": "Pemasaran"
+        },
+        {
+          "id": "desain",
+          "label": "Desain"
+        },
+        {
+          "id": "pengembangan-diri",
+          "label": "Pengembangan Diri"
+        },
+        {
+          "id": "bisnis",
+          "label": "Bisnis"
+        }
+      ],
+      "courses": [
+        {
+          "id": "course-01",
+          "kategori": "pemasaran",
+          "mobileOrder": 3,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-03.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-01.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-02",
+          "kategori": "desain",
+          "mobileOrder": 2,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-01.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-02.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-03",
+          "kategori": "pengembangan-diri",
+          "mobileOrder": 1,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-02.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-03.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-04",
+          "kategori": "bisnis",
+          "mobileOrder": 6,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-04.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-04.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-05",
+          "kategori": "pemasaran",
+          "mobileOrder": 4,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-05.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-05.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-06",
+          "kategori": "desain",
+          "mobileOrder": 5,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-06.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-06.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-07",
+          "kategori": "pengembangan-diri",
+          "mobileOrder": 9,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-07.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-07.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-08",
+          "kategori": "bisnis",
+          "mobileOrder": 8,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-08.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-08.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-09",
+          "kategori": "pemasaran",
+          "mobileOrder": 7,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-10.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-03.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        }
+      ],
+      "cardIds": [
+        "course-01",
+        "course-02",
+        "course-03",
+        "course-04",
+        "course-05",
+        "course-06",
+        "course-07",
+        "course-08",
+        "course-09"
+      ]
+    },
+    "selectedCapture": {
+      "tabs": [
+        {
+          "id": "semua-kelas",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "pemasaran",
+          "pressed": "true",
+          "current": "true"
+        },
+        {
+          "id": "desain",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "pengembangan-diri",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "bisnis",
+          "pressed": "false",
+          "current": "false"
+        }
+      ],
+      "cards": [
+        {
+          "id": "course-01",
+          "kategori": "pemasaran",
+          "mobileOrder": 3
+        },
+        {
+          "id": "course-05",
+          "kategori": "pemasaran",
+          "mobileOrder": 4
+        },
+        {
+          "id": "course-09",
+          "kategori": "pemasaran",
+          "mobileOrder": 7
+        }
+      ],
+      "visible": [
+        "course-01",
+        "course-05",
+        "course-09"
+      ],
+      "status": "",
+      "width": 375,
+      "viewport": 390
+    },
+    "restored": {
+      "tabs": [
+        {
+          "id": "semua-kelas",
+          "pressed": "true",
+          "current": "true"
+        },
+        {
+          "id": "pemasaran",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "desain",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "pengembangan-diri",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "bisnis",
+          "pressed": "false",
+          "current": "false"
+        }
+      ],
+      "cards": [
+        {
+          "id": "course-01",
+          "kategori": "pemasaran",
+          "mobileOrder": 3
+        },
+        {
+          "id": "course-02",
+          "kategori": "desain",
+          "mobileOrder": 2
+        },
+        {
+          "id": "course-03",
+          "kategori": "pengembangan-diri",
+          "mobileOrder": 1
+        },
+        {
+          "id": "course-04",
+          "kategori": "bisnis",
+          "mobileOrder": 6
+        },
+        {
+          "id": "course-05",
+          "kategori": "pemasaran",
+          "mobileOrder": 4
+        },
+        {
+          "id": "course-06",
+          "kategori": "desain",
+          "mobileOrder": 5
+        },
+        {
+          "id": "course-07",
+          "kategori": "pengembangan-diri",
+          "mobileOrder": 9
+        },
+        {
+          "id": "course-08",
+          "kategori": "bisnis",
+          "mobileOrder": 8
+        },
+        {
+          "id": "course-09",
+          "kategori": "pemasaran",
+          "mobileOrder": 7
+        }
+      ],
+      "visible": [
+        "course-03",
+        "course-02",
+        "course-01",
+        "course-05",
+        "course-06",
+        "course-04",
+        "course-09",
+        "course-08",
+        "course-07"
+      ],
+      "status": "",
+      "width": 375,
+      "viewport": 390
+    },
+    "keyboard": {
+      "tabs": [
+        {
+          "id": "semua-kelas",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "pemasaran",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "desain",
+          "pressed": "true",
+          "current": "true"
+        },
+        {
+          "id": "pengembangan-diri",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "bisnis",
+          "pressed": "false",
+          "current": "false"
+        }
+      ],
+      "cards": [
+        {
+          "id": "course-02",
+          "kategori": "desain",
+          "mobileOrder": 2
+        },
+        {
+          "id": "course-06",
+          "kategori": "desain",
+          "mobileOrder": 5
+        }
+      ],
+      "visible": [
+        "course-02",
+        "course-06"
+      ],
+      "status": "",
+      "focused": "desain",
+      "width": 375,
+      "viewport": 390
+    },
+    "unknown": {
+      "tabs": [
+        {
+          "id": "semua-kelas",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "pemasaran",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "unknown",
+          "pressed": "true",
+          "current": "true"
+        },
+        {
+          "id": "pengembangan-diri",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "bisnis",
+          "pressed": "false",
+          "current": "false"
+        }
+      ],
+      "cards": [
+        {
+          "id": "course-02",
+          "kategori": "desain",
+          "mobileOrder": 2
+        },
+        {
+          "id": "course-06",
+          "kategori": "desain",
+          "mobileOrder": 5
+        }
+      ],
+      "visible": [
+        "course-02",
+        "course-06"
+      ],
+      "status": "",
+      "focused": "unknown",
+      "width": 375,
+      "viewport": 390
+    },
+    "sourceAfter": {
+      "categories": [
+        {
+          "id": "semua-kelas",
+          "label": "Semua Kelas"
+        },
+        {
+          "id": "pemasaran",
+          "label": "Pemasaran"
+        },
+        {
+          "id": "desain",
+          "label": "Desain"
+        },
+        {
+          "id": "pengembangan-diri",
+          "label": "Pengembangan Diri"
+        },
+        {
+          "id": "bisnis",
+          "label": "Bisnis"
+        }
+      ],
+      "courses": [
+        {
+          "id": "course-01",
+          "kategori": "pemasaran",
+          "mobileOrder": 3,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-03.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-01.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-02",
+          "kategori": "desain",
+          "mobileOrder": 2,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-01.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-02.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-03",
+          "kategori": "pengembangan-diri",
+          "mobileOrder": 1,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-02.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-03.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-04",
+          "kategori": "bisnis",
+          "mobileOrder": 6,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-04.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-04.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-05",
+          "kategori": "pemasaran",
+          "mobileOrder": 4,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-05.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-05.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-06",
+          "kategori": "desain",
+          "mobileOrder": 5,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-06.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-06.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-07",
+          "kategori": "pengembangan-diri",
+          "mobileOrder": 9,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-07.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-07.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-08",
+          "kategori": "bisnis",
+          "mobileOrder": 8,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-08.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-08.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        },
+        {
+          "id": "course-09",
+          "kategori": "pemasaran",
+          "mobileOrder": 7,
+          "title": "Big 4 Auditor Financial Analyst",
+          "description": "Mulai transformasi dengan instruktur profesional, harga yang terjangkau.",
+          "cover": "assets/course-cover-10.jpg",
+          "instructorName": "Jenna Ortega",
+          "instructorRole": "Senior Accountant di Gojek",
+          "instructorAvatar": "assets/instructor-avatar-03.png",
+          "rating": 3.5,
+          "reviewCount": 86,
+          "priceLabel": "Rp 300K"
+        }
+      ],
+      "cardIds": [
+        "course-01",
+        "course-02",
+        "course-03",
+        "course-04",
+        "course-05",
+        "course-06",
+        "course-07",
+        "course-08",
+        "course-09"
+      ]
+    }
+  },
+  "noMatch": {
+    "selected": {
+      "tabs": [
+        {
+          "id": "semua-kelas",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "pemasaran",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "desain",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "pengembangan-diri",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "bisnis",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "tanpa-course",
+          "pressed": "true",
+          "current": "true"
+        }
+      ],
+      "cards": [],
+      "visible": [],
+      "status": "Belum ada course dalam kategori ini.",
+      "width": 375,
+      "viewport": 390
+    },
+    "repeated": {
+      "tabs": [
+        {
+          "id": "semua-kelas",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "pemasaran",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "desain",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "pengembangan-diri",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "bisnis",
+          "pressed": "false",
+          "current": "false"
+        },
+        {
+          "id": "tanpa-course",
+          "pressed": "true",
+          "current": "true"
+        }
+      ],
+      "cards": [],
+      "visible": [],
+      "status": "Belum ada course dalam kategori ini.",
+      "width": 375,
+      "viewport": 390
+    }
+  },
+  "failedLoad": {
+    "tabs": [],
+    "cards": [],
+    "visible": [],
+    "status": "Koleksi course tidak dapat dimuat.",
+    "width": 375,
+    "viewport": 390
+  }
+}

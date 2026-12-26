@@ -1,0 +1,67 @@
+{
+  "ticket": "M4-WP13",
+  "codeCommit": "60b44239d06537e5d13651618a0bc5ea772eb5d9",
+  "origin": "http://127.0.0.1:3000",
+  "nodeVersion": "v24.19.0",
+  "playwrightVersion": "1.66.1",
+  "googleLibraryVersion": "10.5.0",
+  "result": "fail",
+  "runs": [
+    {
+      "scenarioId": "real-google-login",
+      "entryRoute": "/login/",
+      "viewport": "desktop 1440x900",
+      "testKind": "real-google",
+      "officialGisObserved": true,
+      "avatarAfterReload": true,
+      "publicAfterLogout": true,
+      "registeredOriginConfirmed": true,
+      "requestOutcome": {
+        "google": true,
+        "sessionAfterGoogle": true,
+        "logout": true,
+        "sessionAfterLogout": true
+      },
+      "browserVersion": "162.0",
+      "result": "pass"
+    },
+    {
+      "scenarioId": "real-google-register",
+      "entryRoute": "/register/",
+      "viewport": "mobile 390x844",
+      "testKind": "real-google",
+      "officialGisObserved": true,
+      "avatarAfterReload": true,
+      "publicAfterLogout": true,
+      "registeredOriginConfirmed": true,
+      "requestOutcome": {
+        "google": true,
+        "sessionAfterGoogle": true,
+        "logout": true,
+        "sessionAfterLogout": true
+      },
+      "browserVersion": "162.0",
+      "result": "pass"
+    },
+    {
+      "scenarioId": "real-google-cancel",
+      "entryRoute": "/login/",
+      "testKind": "real-google",
+      "publicAfterCancel": true,
+      "requestOutcome": {
+        "noSuccessfulGooglePost": false
+      },
+      "result": "fail"
+    }
+  ],
+  "resourceInventory": {
+    "scriptHosts": [],
+    "frameHosts": [],
+    "connectHosts": [],
+    "coopHeader": "absent",
+    "popupObserved": false,
+    "coopWarningObserved": false,
+    "consoleErrorObserved": false
+  },
+  "eventPath": "real-google-events.jsonl"
+}
