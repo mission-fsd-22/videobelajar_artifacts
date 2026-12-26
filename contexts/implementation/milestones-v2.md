@@ -1,8 +1,8 @@
-# Peta milestone aktif — M5 pengalaman Beranda, M6 CSP
+# Peta milestone aktif — M5 pengalaman Beranda, M6 CSP, M7 maintainability
 
 **Baseline aktif:** [Project v8](../project/project-v8.md), [Stack v7](../stack/stack-v7.md), source commit M6 `60b42ae0b12a82ba8c3efa1a7aefb9796445c813`, [M4 closure](../../checkpoints/M4-CLOSURE-001.md), [M5 closure](../../checkpoints/M5-CLOSURE-001.md), dan [M6 closure](../../checkpoints/M6-CLOSURE-001.md). [Catatan kebutuhan M5](milestones/M5-newsletter-footer-scope-note.md), Project v6/Stack v5, [peta awal](milestones.md), dan [rencana M5 CSP lama](milestones/M5-csp-hardening.md) merekam asal rencana, bukan status saat ini.
 
-**Status saat ini:** M5 `achieved` pada [M5 closure](../../checkpoints/M5-CLOSURE-001.md); M6 `achieved` pada [M6 closure](../../checkpoints/M6-CLOSURE-001.md). `WP-09` dan `WP-10` approved. Uraian urutan dan kesiapan paket di bawah merekam rencana sebelum penutupan. Hasil CSP M6 berlaku untuk server lokal yang diuji, bukan host produksi.
+**Status saat ini:** M5 `achieved` pada [M5 closure](../../checkpoints/M5-CLOSURE-001.md); M6 `achieved` pada [M6 closure](../../checkpoints/M6-CLOSURE-001.md). M7 [shared contracts dan design tokens](milestones/M7-shared-contracts-design-tokens.md) `planned` pada source commit M6 atas permintaan pengguna. `WP-09` dan `WP-10` approved. Uraian urutan dan kesiapan paket M5/M6 di bawah merekam rencana sebelum penutupan. Hasil CSP M6 berlaku untuk server lokal yang diuji, bukan host produksi.
 
 | Outcome | Milestone | Paket rencana | Bukti akhir |
 | --- | --- | --- | --- |
@@ -16,6 +16,7 @@
 | `OUT-03`, `REQ-24`/`REQ-25`, `SC-12`/`SC-13`; preservasi halaman M5 | M5 achieved | `WP-19` approved | Satu halaman respons dokumen 4xx/5xx memetakan kode asli ke judul/deskripsi Bahasa Indonesia dengan fallback, tombol `/beranda`, dan header dari satu sumber |
 | `OUT-01`, `SC-02` | [M6 CSP lokal](milestones/M6-csp-hardening.md) achieved | `WP-09` approved | `beranda/beranda.js` memvalidasi aset tanpa URL gambar `blob:`; katalog dan popup tetap bekerja; [closure](../../checkpoints/M6-CLOSURE-001.md) |
 | `OUT-01`–`OUT-03`, `SC-01`–`SC-13` | M6 achieved | `WP-10` approved | Header CSP enforced dari server pada `/beranda`, Login/Register, dan respons 4xx/5xx; status redirect/HEAD/API/aset terjaga; alur M1–M5 dan Google nyata lulus pada server lokal |
+| Permintaan pengguna M7; preservasi `OUT-01`–`OUT-03` / `SC-01`–`SC-13` | [M7](milestones/M7-shared-contracts-design-tokens.md) planned | `M7-P1`, `M7-P2` kandidat paralel | Kontrak browser bersama, token warna semantik, dan gate regresi perilaku/visual tanpa mengubah produk |
 
 ## Urutan dan dependensi
 
@@ -40,3 +41,7 @@ Adjacency keras untuk M6 pada kondisi sekarang: M3 dan M5 closure → `WP-09` (p
 **Fixture dan handoff:** JSON kategori/course serta aset lokal tetap sumber Beranda. `WP-15` dan `WP-16` mengonsumsi sumber itu; `WP-09` mengganti jalur gambar sementara tanpa mengubah skema atau perilaku gagal. Newsletter menyimpan email di `localStorage` browser sebagai simulasi, tanpa layanan pengiriman. `WP-10` membuktikan UI baru, katalog, demo, dan Google tetap bekerja di bawah policy server. Data akun demo tidak bermigrasi ke backend.
 
 **Readiness:** M4–M6 achieved. `WP-09`/`WP-10` approved dan [gate M6](../../checkpoints/M6-CLOSURE-001.md) telah lulus pada source commit `60b42ae0b12a82ba8c3efa1a7aefb9796445c813`. Bukti report-only awal tetap hanya diagnosis historis; bukti closure menggunakan header enforced dari server dan alur Google nyata. Klaim CSP hanya untuk server lokal sampai host produksi dipilih dan headernya diverifikasi.
+
+## M7 — urutan dan gerbang berikutnya
+
+[M7-P1](milestones/M7-shared-contracts-design-tokens.md#m7-p1--shared-browser-contracts-and-breakpoint-consistency) dan [M7-P2](milestones/M7-shared-contracts-design-tokens.md#m7-p2--semantic-css-color-tokens) sama-sama mengikuti [M6 closure](../../checkpoints/M6-CLOSURE-001.md) sebagai baseline preservasi; tidak ada edge keras antarkeduanya. Keduanya masuk gate M7 yang memeriksa kontrak demo/sesi, breakpoint, warna terhitung, CSP server lokal, format, dan lint. Peta paket, keputusan D-16–D-18, serta kondisi perubahan ada di [dokumen M7](milestones/M7-shared-contracts-design-tokens.md).

@@ -2,20 +2,22 @@
 
 | Metadata | Nilai |
 | --- | --- |
-| Context ID / revisi | `IC-v5` |
-| Format / status | `implementation-context-creation@v1` / M1–M6 achieved; [M6 closure](../../checkpoints/M6-CLOSURE-001.md) |
+| Context ID / revisi | `IC-v6` |
+| Format / status | `implementation-context-creation@v1` / `ready`; M1–M6 achieved, M7 planned |
 | Project state | `existing-code` pada source commit aktif; `greenfield` hanya baseline sejarah M1 |
-| Ticket-generation readiness | `WP-09`/`WP-10` approved; gate M6 lulus untuk server lokal; host produksi memerlukan keputusan dan verifikasi terpisah |
+| Ticket-generation readiness | M7 `M7-P1`/`M7-P2` ready sebagai paket kandidat paralel; belum menjadi tiket |
 | Code repository / source commit | `https://github.com/mission-fsd-22/videobelajar.git` / `60b42ae0b12a82ba8c3efa1a7aefb9796445c813` (M6 closure; planning source `75e2b4bdd4b2d721a9eefd47016c2e50395e16f6`) |
 | Sumber aktif | [Project v8](../project/project-v8.md), [supporting v8](../project/supporting-project-v8.md), [Stack v7](../stack/stack-v7.md), [supporting v7](../stack/supporting-stack-v7.md) |
 
 ## Read first
 
-Untuk urutan aktif, baca [peta milestone](milestones-v2.md), [M5 pengalaman Beranda](milestones/M5-newsletter-footer.md), dan [M6 CSP](milestones/M6-csp-hardening.md). Untuk `WP-19`, baca [daftar teks respons](milestones/M5-WP19-response-map.md), [D-15](architecture-sso.md#d-15-header-bersama-dan-respons-kesalahan-halaman), dan [verifikasi M5](verification-sso.md#verifikasi-m5-dan-handoff-m6); [D-14](architecture-sso.md#d-14-route-kanonis-dan-batas-berkas-beranda) tetap mengatur route `/beranda`, dan [D-13](architecture-sso.md#d-13-batas-data-dan-interaksi-m5-beranda) mengatur data/interaksi Beranda. Untuk baseline SSO, baca [M4 Google SSO](milestones/M4-google-sso.md), [arsitektur SSO](architecture-sso.md), dan [verifikasi SSO](verification-sso.md). [Aturan visual Figma](visual-rules.md) tetap menjadi acuan UI. [Arsitektur awal](architecture.md), [peta awal](milestones.md), [verifikasi awal](verification.md), [rencana M4 CSP lama](milestones/M4-csp-hardening.md), dan [rencana M5 CSP lama](milestones/M5-csp-hardening.md) adalah riwayat.
+Untuk pekerjaan berikutnya, baca [M7 shared contracts dan design tokens](milestones/M7-shared-contracts-design-tokens.md), [peta milestone](milestones-v2.md), [M6 closure](../../checkpoints/M6-CLOSURE-001.md), [arsitektur SSO](architecture-sso.md), dan [verifikasi SSO](verification-sso.md). [Aturan visual Figma](visual-rules.md) tetap menjadi acuan UI. Untuk pekerjaan M5/M6 historis, ikuti baris milestone terkait di bawah; [arsitektur awal](architecture.md), [peta awal](milestones.md), [verifikasi awal](verification.md), [rencana M4 CSP lama](milestones/M4-csp-hardening.md), dan [rencana M5 CSP lama](milestones/M5-csp-hardening.md) adalah riwayat.
 
 ## Current execution
 
 Kebutuhan [M5 Newsletter & Footer](milestones/M5-newsletter-footer-scope-note.md) telah diwujudkan melalui `WP-14`–`WP-19` dan [M5 closure](../../checkpoints/M5-CLOSURE-001.md). Route `/beranda`, respons dokumen 4xx/5xx, serta header bersama menjadi baseline M6 bersama M4 closure. D-15 confirmed; Project v8/Stack v7 tetap sumber kebutuhan.
+
+M7 **planned** atas permintaan pengguna untuk menghilangkan duplikasi kontrak browser dan memperkenalkan token warna CSS tanpa regresi. `M7-P1` dan `M7-P2` eligible sebagai kandidat paralel setelah M6 closure; tidak ada keputusan pemblokir. D-16/D-17 menetapkan batas preservasi, sementara D-18 adalah konvensi breakpoint yang diselesaikan saat desain `M7-P1`. Baca [paket dan gate M7](milestones/M7-shared-contracts-design-tokens.md).
 
 - M1 **achieved** pada code commit `8d253d6b90a7ff96a1ca0531fb10779734caa4de`; [closure](../../checkpoints/M1-CLOSURE-001.md), `WP-01`/`WP-02`/`WP-07`/`WP-08` approved.
 - M2 **achieved** pada code commit `9018b69790f0f7d1daace2dd6eabc190381e4394`; [closure](../../checkpoints/M2-CLOSURE-001.md), `WP-03`/`WP-04` approved. Demo `localStorage` tetap berlaku.
@@ -34,6 +36,7 @@ Kebutuhan [M5 Newsletter & Footer](milestones/M5-newsletter-footer-scope-note.md
 | M4 | achieved | [M4](milestones/M4-google-sso.md) / [closure](../../checkpoints/M4-CLOSURE-001.md) | M3; `WP-11`–`WP-13` approved |
 | M5 | achieved | [M5 pengalaman Beranda](milestones/M5-newsletter-footer.md) / [closure](../../checkpoints/M5-CLOSURE-001.md) | M4; `WP-14`–`WP-19` approved |
 | M6 | achieved | [M6 CSP](milestones/M6-csp-hardening.md) / [closure](../../checkpoints/M6-CLOSURE-001.md) | M3/M5 → `WP-09`; `WP-09`, M4 `WP-13`, dan M5 → `WP-10`; server lokal saja |
+| M7 | planned | [M7 shared contracts dan design tokens](milestones/M7-shared-contracts-design-tokens.md) | [M6 closure](../../checkpoints/M6-CLOSURE-001.md); `M7-P1`/`M7-P2` paralel; baca D-16–D-18 dan gate M7 |
 
 ## Decision registry
 
@@ -48,6 +51,9 @@ Kebutuhan [M5 Newsletter & Footer](milestones/M5-newsletter-footer-scope-note.md
 | D-13 | confirmed | [Batas M5 Beranda](architecture-sso.md#d-13-batas-data-dan-interaksi-m5-beranda) | M5 `WP-14`–`WP-16`; M6 `WP-10` |
 | D-14 | confirmed | [Route Beranda](architecture-sso.md#d-14-route-kanonis-dan-batas-berkas-beranda) | M5 `WP-18`; M6 `WP-10`; alias/status redirect ditetapkan |
 | D-15 | confirmed | [Header dan halaman error](architecture-sso.md#d-15-header-bersama-dan-respons-kesalahan-halaman) | M5 `WP-19`; M6 `WP-10`; Project v8/Stack v7 sudah sinkron |
+| D-16 | confirmed for M7 planning | [Shared browser contracts](milestones/M7-shared-contracts-design-tokens.md#architecture-overview-and-decisions) | M7 `M7-P1`; demo, sesi, storage key |
+| D-17 | confirmed for M7 planning | [CSS color tokens](milestones/M7-shared-contracts-design-tokens.md#architecture-overview-and-decisions) | M7 `M7-P2`; preservasi warna |
+| D-18 | proposed convention | [Breakpoint](milestones/M7-shared-contracts-design-tokens.md#architecture-overview-and-decisions) | M7 `M7-P1`; verifikasi 767px/768px |
 
 ## Change routing
 
@@ -55,4 +61,5 @@ Kebutuhan [M5 Newsletter & Footer](milestones/M5-newsletter-footer-scope-note.md
 - Perubahan antarmuka atau urutan: perbarui paket terkait dan seluruh edge di peta sebelum membuat tiket berikutnya.
 - M4 telah ditutup dengan bukti Google nyata pada origin terdaftar; perubahan origin atau integrasi Google memerlukan verifikasi ulang.
 - Bila source code material berubah, periksa baseline dan status `stale` lalu ikat ulang context ke commit yang benar.
+- Untuk M7, perubahan pada validasi demo/newsletter, `/api/session`, breakpoint, atau nilai warna mengharuskan rekonsiliasi [paket M7](milestones/M7-shared-contracts-design-tokens.md), D-16–D-18, dan gate sebelum tiket berikutnya dibuat.
 - Untuk M5, gunakan konfigurasi Prettier/ESLint pada commit baseline M4; bila konfigurasi, severity, atau cakupan legacy berubah, perbarui disiplin kode dan verifikasi sebelum membekukan tiket.
