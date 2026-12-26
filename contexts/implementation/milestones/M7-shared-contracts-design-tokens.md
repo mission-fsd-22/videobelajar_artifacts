@@ -2,10 +2,14 @@
 
 | Metadata | Value |
 | --- | --- |
-| Status | `planned`; Implementation Context `IC-v6`, `ready` for candidate ticket generation |
-| Source code commit | `60b42ae0b12a82ba8c3efa1a7aefb9796445c813` |
+| Status | `achieved`; [M7 closure](../../../checkpoints/M7-CLOSURE-001.md), `WP20`–`WP23` approved |
+| Source code commit | `a1342b0e8d642b616a95d91d882471a33991dbb0` (closure); planning baseline `60b42ae0b12a82ba8c3efa1a7aefb9796445c813` |
 | Source of intent | User request to record and fix the verified duplication and hardcoded colors; [Project v8](../../project/project-v8.md) and [Stack v7](../../stack/stack-v7.md) remain the accepted product and technology baseline |
 | Predecessor | [M6 closure](../../../checkpoints/M6-CLOSURE-001.md); preserve the accepted M1–M6 behavior |
+
+## Closure
+
+The [M7 gate](../../../checkpoints/M7-CLOSURE-001.md) passed with all four handoffs approved. D-18 is confirmed at 768px. The planning sections below retain the original baseline and scope.
 
 ## Claim discipline and target product
 
@@ -34,7 +38,7 @@ Browser modules can share pure demo validation and storage contracts, while sess
 | --- | --- | --- | --- |
 | D-16 | confirmed for M7 planning | Share the identical demo validator, account key, and server-session retrieval contract across their present consumers; retain existing inputs, storage format, response handling, and error semantics. Evidence: source files above and accepted M2/M4/M6 flows. | `M7-P1`; revisit if demo validation requirements, storage version, or `/api/session` contract changes. |
 | D-17 | confirmed for M7 planning | Introduce semantic CSS color tokens with exact existing color values as the migration baseline. Preserve component-specific variants and CSS load order; avoid changing the visual design as part of deduplication. Evidence: the 109-occurrence inventory and page stylesheet links. | `M7-P2`; revisit if visual requirements or theming scope changes. |
-| D-18 | proposed implementation convention | Make the header breakpoint agree across JavaScript and CSS at the 768px boundary and verify behavior on both sides. Choose the precise representation during `M7-P1` design after inspecting browser behavior; a CSS custom property is not assumed to drive a media-query condition. | `M7-P1` and gate; revisit if root font sizing, responsive design, or supported browsers change. |
+| D-18 | confirmed at 768px | Make the header breakpoint agree across JavaScript and CSS at the 768px boundary and verify behavior on both sides. Choose the precise representation during `M7-P1` design after inspecting browser behavior; a CSS custom property is not assumed to drive a media-query condition. | `M7-P1` and gate; revisit if root font sizing, responsive design, or supported browsers change. |
 
 Existing D-02/D-03 (demo), D-10 (two login paths), D-11 (local CSP), D-12 (format/lint), and D-15 (shared header) continue to govern M7. M7 does not supersede them.
 

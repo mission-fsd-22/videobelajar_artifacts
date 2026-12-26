@@ -2,7 +2,7 @@
 
 **Baseline aktif:** [Project v8](../project/project-v8.md), [Stack v7](../stack/stack-v7.md), source commit M6 `60b42ae0b12a82ba8c3efa1a7aefb9796445c813`, [M4 closure](../../checkpoints/M4-CLOSURE-001.md), [M5 closure](../../checkpoints/M5-CLOSURE-001.md), dan [M6 closure](../../checkpoints/M6-CLOSURE-001.md). [Catatan kebutuhan M5](milestones/M5-newsletter-footer-scope-note.md), Project v6/Stack v5, [peta awal](milestones.md), dan [rencana M5 CSP lama](milestones/M5-csp-hardening.md) merekam asal rencana, bukan status saat ini.
 
-**Status saat ini:** M5 `achieved` pada [M5 closure](../../checkpoints/M5-CLOSURE-001.md); M6 `achieved` pada [M6 closure](../../checkpoints/M6-CLOSURE-001.md). M7 [shared contracts dan design tokens](milestones/M7-shared-contracts-design-tokens.md) `planned` pada source commit M6 atas permintaan pengguna. `WP-09` dan `WP-10` approved. Uraian urutan dan kesiapan paket M5/M6 di bawah merekam rencana sebelum penutupan. Hasil CSP M6 berlaku untuk server lokal yang diuji, bukan host produksi.
+**Status saat ini:** M5 `achieved` pada [M5 closure](../../checkpoints/M5-CLOSURE-001.md); M6 `achieved` pada [M6 closure](../../checkpoints/M6-CLOSURE-001.md). M7 [shared contracts dan design tokens](milestones/M7-shared-contracts-design-tokens.md) `achieved` pada [M7 closure](../../checkpoints/M7-CLOSURE-001.md), commit `a1342b0e8d642b616a95d91d882471a33991dbb0`. `WP-09` dan `WP-10` approved. Uraian urutan dan kesiapan paket M5/M6 di bawah merekam rencana sebelum penutupan. Hasil CSP M6 berlaku untuk server lokal yang diuji, bukan host produksi.
 
 | Outcome | Milestone | Paket rencana | Bukti akhir |
 | --- | --- | --- | --- |
@@ -16,7 +16,7 @@
 | `OUT-03`, `REQ-24`/`REQ-25`, `SC-12`/`SC-13`; preservasi halaman M5 | M5 achieved | `WP-19` approved | Satu halaman respons dokumen 4xx/5xx memetakan kode asli ke judul/deskripsi Bahasa Indonesia dengan fallback, tombol `/beranda`, dan header dari satu sumber |
 | `OUT-01`, `SC-02` | [M6 CSP lokal](milestones/M6-csp-hardening.md) achieved | `WP-09` approved | `beranda/beranda.js` memvalidasi aset tanpa URL gambar `blob:`; katalog dan popup tetap bekerja; [closure](../../checkpoints/M6-CLOSURE-001.md) |
 | `OUT-01`–`OUT-03`, `SC-01`–`SC-13` | M6 achieved | `WP-10` approved | Header CSP enforced dari server pada `/beranda`, Login/Register, dan respons 4xx/5xx; status redirect/HEAD/API/aset terjaga; alur M1–M5 dan Google nyata lulus pada server lokal |
-| Permintaan pengguna M7; preservasi `OUT-01`–`OUT-03` / `SC-01`–`SC-13` | [M7](milestones/M7-shared-contracts-design-tokens.md) planned | `M7-P1`, `M7-P2` kandidat paralel | Kontrak browser bersama, token warna semantik, dan gate regresi perilaku/visual tanpa mengubah produk |
+| Permintaan pengguna M7; preservasi `OUT-01`–`OUT-03` / `SC-01`–`SC-13` | [M7](milestones/M7-shared-contracts-design-tokens.md) achieved | `WP20`–`WP23` approved; [closure](../../checkpoints/M7-CLOSURE-001.md) | Kontrak browser bersama, token warna semantik, dan gate regresi perilaku/visual tanpa mengubah produk |
 
 ## Urutan dan dependensi
 

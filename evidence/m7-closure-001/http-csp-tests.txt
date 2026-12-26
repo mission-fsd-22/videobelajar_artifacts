@@ -1,0 +1,12 @@
+✔ M4-WP11 same-origin trust and session contract (1615.9927ms)
+✔ the complete accepted response map and class fallbacks (10.0485ms)
+✔ production handler keeps document, API, asset and started-response boundaries (496.7172ms)
+✔ the local server enforces CSP on document responses without changing other response types (610.037ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2581.3239

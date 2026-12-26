@@ -3,10 +3,10 @@
 | Metadata | Nilai |
 | --- | --- |
 | Context ID / revisi | `IC-v6` |
-| Format / status | `implementation-context-creation@v1` / `ready`; M1–M6 achieved, M7 planned |
+| Format / status | `implementation-context-creation@v1` / `ready`; M1–M7 achieved |
 | Project state | `existing-code` pada source commit aktif; `greenfield` hanya baseline sejarah M1 |
-| Ticket-generation readiness | M7 `M7-P1`/`M7-P2` ready sebagai paket kandidat paralel; belum menjadi tiket |
-| Code repository / source commit | `https://github.com/mission-fsd-22/videobelajar.git` / `60b42ae0b12a82ba8c3efa1a7aefb9796445c813` (M6 closure; planning source `75e2b4bdd4b2d721a9eefd47016c2e50395e16f6`) |
+| Ticket-generation readiness | M7 `M7-P1`/`M7-P2` selesai; `WP20`–`WP23` approved |
+| Code repository / source commit | `https://github.com/mission-fsd-22/videobelajar.git` / `a1342b0e8d642b616a95d91d882471a33991dbb0` (M7 closure) |
 | Sumber aktif | [Project v8](../project/project-v8.md), [supporting v8](../project/supporting-project-v8.md), [Stack v7](../stack/stack-v7.md), [supporting v7](../stack/supporting-stack-v7.md) |
 
 ## Read first
@@ -17,7 +17,7 @@ Untuk pekerjaan berikutnya, baca [M7 shared contracts dan design tokens](milesto
 
 Kebutuhan [M5 Newsletter & Footer](milestones/M5-newsletter-footer-scope-note.md) telah diwujudkan melalui `WP-14`–`WP-19` dan [M5 closure](../../checkpoints/M5-CLOSURE-001.md). Route `/beranda`, respons dokumen 4xx/5xx, serta header bersama menjadi baseline M6 bersama M4 closure. D-15 confirmed; Project v8/Stack v7 tetap sumber kebutuhan.
 
-M7 **planned** atas permintaan pengguna untuk menghilangkan duplikasi kontrak browser dan memperkenalkan token warna CSS tanpa regresi. `M7-P1` dan `M7-P2` eligible sebagai kandidat paralel setelah M6 closure; tidak ada keputusan pemblokir. D-16/D-17 menetapkan batas preservasi, sementara D-18 adalah konvensi breakpoint yang diselesaikan saat desain `M7-P1`. Baca [paket dan gate M7](milestones/M7-shared-contracts-design-tokens.md).
+M7 **achieved** pada commit `a1342b0e8d642b616a95d91d882471a33991dbb0`. [M7 closure](../../checkpoints/M7-CLOSURE-001.md) mencatat `WP20`–`WP23` approved, kontrak browser bersama, breakpoint 768px dan token warna dengan regresi lulus.
 
 - M1 **achieved** pada code commit `8d253d6b90a7ff96a1ca0531fb10779734caa4de`; [closure](../../checkpoints/M1-CLOSURE-001.md), `WP-01`/`WP-02`/`WP-07`/`WP-08` approved.
 - M2 **achieved** pada code commit `9018b69790f0f7d1daace2dd6eabc190381e4394`; [closure](../../checkpoints/M2-CLOSURE-001.md), `WP-03`/`WP-04` approved. Demo `localStorage` tetap berlaku.
@@ -36,7 +36,7 @@ M7 **planned** atas permintaan pengguna untuk menghilangkan duplikasi kontrak br
 | M4 | achieved | [M4](milestones/M4-google-sso.md) / [closure](../../checkpoints/M4-CLOSURE-001.md) | M3; `WP-11`–`WP-13` approved |
 | M5 | achieved | [M5 pengalaman Beranda](milestones/M5-newsletter-footer.md) / [closure](../../checkpoints/M5-CLOSURE-001.md) | M4; `WP-14`–`WP-19` approved |
 | M6 | achieved | [M6 CSP](milestones/M6-csp-hardening.md) / [closure](../../checkpoints/M6-CLOSURE-001.md) | M3/M5 → `WP-09`; `WP-09`, M4 `WP-13`, dan M5 → `WP-10`; server lokal saja |
-| M7 | planned | [M7 shared contracts dan design tokens](milestones/M7-shared-contracts-design-tokens.md) | [M6 closure](../../checkpoints/M6-CLOSURE-001.md); `M7-P1`/`M7-P2` paralel; baca D-16–D-18 dan gate M7 |
+| M7 | achieved | [M7](milestones/M7-shared-contracts-design-tokens.md) / [closure](../../checkpoints/M7-CLOSURE-001.md) | `WP20`–`WP23` approved; D-16–D-18 |
 
 ## Decision registry
 
@@ -53,7 +53,7 @@ M7 **planned** atas permintaan pengguna untuk menghilangkan duplikasi kontrak br
 | D-15 | confirmed | [Header dan halaman error](architecture-sso.md#d-15-header-bersama-dan-respons-kesalahan-halaman) | M5 `WP-19`; M6 `WP-10`; Project v8/Stack v7 sudah sinkron |
 | D-16 | confirmed for M7 planning | [Shared browser contracts](milestones/M7-shared-contracts-design-tokens.md#architecture-overview-and-decisions) | M7 `M7-P1`; demo, sesi, storage key |
 | D-17 | confirmed for M7 planning | [CSS color tokens](milestones/M7-shared-contracts-design-tokens.md#architecture-overview-and-decisions) | M7 `M7-P2`; preservasi warna |
-| D-18 | proposed convention | [Breakpoint](milestones/M7-shared-contracts-design-tokens.md#architecture-overview-and-decisions) | M7 `M7-P1`; verifikasi 767px/768px |
+| D-18 | confirmed at 768px | [Breakpoint](milestones/M7-shared-contracts-design-tokens.md#architecture-overview-and-decisions) | M7 `M7-P1`; verifikasi 767px/768px |
 
 ## Change routing
 
