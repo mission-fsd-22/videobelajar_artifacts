@@ -10,7 +10,7 @@
 | --- | --- | --- | --- | --- |
 | A | [M7-WP20 — demo contract](../../M7-WP/M7-WP20.md) | `approved` | M6 preservation baseline | WP21, WP23 |
 | A | [M7-WP21 — session reader](../../M7-WP/M7-WP21.md) | `approved` | M6 preservation baseline | WP20, WP23 |
-| A | [M7-WP23 — color tokens](../../M7-WP/M7-WP23.md) | `awaiting_review` | M6 preservation baseline | WP20, WP21 |
+| A | [M7-WP23 — color tokens](../../M7-WP/M7-WP23.md) | `approved` | M6 preservation baseline | WP20, WP21 |
 | B | [M7-WP22 — header threshold](../../M7-WP/M7-WP22.md) | `approved` | WP21 accepted `H-M7-21` because both edit `header.js` | WP20, WP23 |
 
 `WP20` owns demo email validation and the account key in one existing demo module; the same account-record invariant and Register/Login flow supply one proof boundary. `WP21` owns the no-cache server-session reader across account pages and header. `WP22` owns the separate responsive header threshold, after WP21's `header.js` edit; its additional cost is viewport-boundary observation. `WP23` owns the CSS color vocabulary and migration; its additional cost is a color inventory and computed-style comparison. These are distinct demo-storage, server-session, responsive-UI, and style-cascade outcomes. The smallest valid owner for each is its listed ticket; consumers import or use that owner's output instead of repeating implementation. No separate setup ticket is justified: committed Prettier/ESLint configuration already supplies both checks. Each code ticket runs `npm run format:check`; each JS ticket also runs `npm run lint`; WP23 runs the project lint gate but does not claim CSS linting.
